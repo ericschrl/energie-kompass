@@ -253,7 +253,7 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-19"
+      "news-22"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btd/21/077/2107734.pdf",
@@ -506,8 +506,8 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-16",
-      "news-19"
+      "news-19",
+      "news-22"
     ],
     "quelle": {
       "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260527_Agnes.html",
@@ -520,6 +520,28 @@ const GESETZE = [
 const NEWS = [
   {
     "id": "news-1",
+    "titel": "Joint Statement",
+    "quelle": "Bundesregierung",
+    "quelleColor": "#444",
+    "datum": "Heute, 15:00",
+    "tags": [],
+    "zusammenfassung": "On the occasion of the meeting of Federal Chancellor Friedrich Merz and the President of the Council of Ministers Giorgia Meloni in Rome on 30 November 2026, held in the framework of celebrating 75 years of re-established diplomatic relations between the Federal Republic of Germany and the Italian Republic, both Heads…",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/joint-statement-2463170",
+    "gelesen": false
+  },
+  {
+    "id": "news-2",
+    "titel": "Handelsbeziehungen diversifizieren und Wirtschaftssicherheit stärken – Staatssekretär Steffen beim Handelsrat in Brüssel",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Heute, 10:45",
+    "tags": [],
+    "zusammenfassung": "Handelsbeziehungen diversifizieren und Wirtschaftssicherheit stärken – Staatssekretär Steffen beim Handelsrat in Brüssel",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261130-handelsbeziehungen-wirtschaftssicherheit.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-3",
     "titel": "Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -530,7 +552,18 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-2",
+    "id": "news-4",
+    "titel": "Kulturbauten-Initiative: 29,26 Mio. Euro für Burg Hohnstein – Bund und Freistaat Sachsen sichern historisches Erbe",
+    "quelle": "Bundesregierung",
+    "quelleColor": "#444",
+    "datum": "27.11.2026",
+    "tags": [],
+    "zusammenfassung": "Im Rahmen der Kulturbauten-Initiative hat Burg Hohenstein heute Fördermittel in Höhe von 29,26 Millionen Euro erhalten für die denkmalgerechte Sanierung der Burganlage und die Errichtung einer Dauerausstellung über die wechselvolle Geschichte der Burg. In Vertretung von Kulturstaatsminister Wolfram Weimer überreichte…",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/kulturbauten-initiative-29-26-mio-euro-fuer-burg-hohnstein-bund-und-freistaat-sachsen-sichern-historisches-erbe-2463052",
+    "gelesen": false
+  },
+  {
+    "id": "news-5",
     "titel": "Bundeskanzler Merz reist vom 29. bis 30. November nach Rom",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -541,7 +574,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-3",
+    "id": "news-6",
     "titel": "Strategiepapier Resilienz der Telekommunikationsnetze: Bundesnetzagentur veröffentlicht Fortschreibung",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -552,7 +585,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-4",
+    "id": "news-7",
     "titel": "„Europa muss die Systemfrage zu TikTok stellen“ – Staatsminister Weimer und Staatssekretär Pröll treiben Allianz für europäische Lösung wei…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -563,7 +596,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-5",
+    "id": "news-8",
     "titel": "Österreich und Deutschland verleihen erstmals gemeinsamen Lyrikpreis: Esther Kinsky und Ann Cotten ausgezeichnet",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -574,7 +607,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-6",
+    "id": "news-9",
     "titel": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -585,7 +618,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-7",
+    "id": "news-10",
     "titel": "25 Jahre deutsch-französisches Filmabkommen – Staatsminister Weimer: „Minitraité verleiht europäischer Filmkultur eigene Stimme auf interna…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -596,7 +629,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-8",
+    "id": "news-11",
     "titel": "1,5 Millionen Euro für den Sound von morgen – APPLAUS-Award 2026: Staatsminister Weimer stellt Deutsche Clubszene ins Rampenlicht",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -607,7 +640,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-9",
+    "id": "news-12",
     "titel": "Industriekonferenz 2026: „Die industrielle Zukunft gestalten“",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -618,7 +651,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-10",
+    "id": "news-13",
     "titel": "Verordnung zur Konkretisierung der Regelungen zur Anrechenbarkeit von Investitionen auf das Erreichen der Mindestinvestitionsschwellen bei…",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -629,7 +662,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-11",
+    "id": "news-14",
     "titel": "Konjunkturschlaglicht",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -640,7 +673,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-12",
+    "id": "news-15",
     "titel": "Aktueller Ausblick des Deutschen Wetterdienstes auf den Winter 2026/2027 in Deutschland",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -651,7 +684,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-13",
+    "id": "news-16",
     "titel": "Reformierter Nationaler Wasserstoffrat nimmt Arbeit auf und berät Bundesregierung für effiziente Wasserstoffpolitik",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -664,7 +697,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-14",
+    "id": "news-17",
     "titel": "Drittes Deutsch-Italienisches Ministerforum: Deutschland und Italien setzen gemeinsam Impulse für mehr Wettbewerbsfähigkeit und Zukunftstec…",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -675,7 +708,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-15",
+    "id": "news-18",
     "titel": "Erklärung von Bundeskanzler Friedrich Merz zum Mehrjährigen Finanzrahmen 2028-2034",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -686,7 +719,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-16",
+    "id": "news-19",
     "titel": "Nach Beitritt Spaniens: Europäisierung von ARTE entschlossen voranbringen – Staatsminister Weimer: „Eine Blaupause für weitere europäische…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -697,7 +730,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-17",
+    "id": "news-20",
     "titel": "Bundeskanzler Friedrich Merz zur Erklärung der dänischen Ministerpräsidentin Mette Frederiksen",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -708,7 +741,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-18",
+    "id": "news-21",
     "titel": "Bundeskanzler Merz empfängt den Emir von Katar: 15 Milliarden Euro Investitionen in Deutschland",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -719,7 +752,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-19",
+    "id": "news-22",
     "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes zur Gewährung eines Zuschusses zu den Übertragungsnetzkosten für die Jahre 2027 bis 2029",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
@@ -733,7 +766,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-20",
+    "id": "news-23",
     "titel": "14 EU-Staaten schließen sich deutscher Initiative zum Schutz des digitalen Raums an – Staatsminister Weimer: „Starkes Urheberrecht und Juge…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -744,7 +777,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-21",
+    "id": "news-24",
     "titel": "Bundeskanzler Merz empfängt NATO-Generalsekretär Rutte",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -755,7 +788,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-22",
+    "id": "news-25",
     "titel": "Bundesministerin Reiche auf dem 9. Deutsch-Ukrainischen Wirtschaftsforum",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -766,7 +799,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-23",
+    "id": "news-26",
     "titel": "Erstes Treffen mit neuer französischer Amtskollegin Catherine Pégard in Paris – Staatsminister Weimer: „Deutsch-französische Kulturbeziehun…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -777,7 +810,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-24",
+    "id": "news-27",
     "titel": "Staatsminister Weimer zum vierten weltweiten Religionsbericht: „Religionsfreiheit auch in Deutschland verteidigen“",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -788,7 +821,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-25",
+    "id": "news-28",
     "titel": "Bundeskanzler Merz gratuliert dem Ministerpräsidenten der Republik Lettland, Andris Kulbergs",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -799,7 +832,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-26",
+    "id": "news-29",
     "titel": "Gesetz zur unionsrechtskonformen Präzisierung des Begriffs der Kundenanlage im Energiewirtschaftsgesetz",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
@@ -810,7 +843,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-27",
+    "id": "news-30",
     "titel": "Bundesministerin für Wirtschaft und Energie Katherina Reiche anlässlich des Handelskongresses des Handelsverband Deutschlands (HDE)",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -818,39 +851,6 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Bundesministerin für Wirtschaft und Energie Katherina Reiche anlässlich des Handelskongresses des Handelsverband Deutschlands (HDE)",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261119-zitat-reiche-handelskongress-hde.html",
-    "gelesen": true
-  },
-  {
-    "id": "news-28",
-    "titel": "TikTok europäisch denken: Start für eine europäische Initiative aus Deutschland und Österreich",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "18.11.2026",
-    "tags": [],
-    "zusammenfassung": "Medienstaatsminister Wolfram Weimer und der österreichische Staatssekretär für Digitalisierung, Alexander Pröll, haben heute eine gemeinsame Erklärung zur europäischen Debatte über TikTok und die Souveränität unserer digitalen Öffentlichkeit veröffentlicht. Im Mittelpunkt steht die Frage, wie Europa mehr Kontrolle übe…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/tiktok-europaeisch-denken-start-fuer-eine-europaeische-initiative-aus-deutschland-und-oesterreich-2461632",
-    "gelesen": true
-  },
-  {
-    "id": "news-29",
-    "titel": "Verschollenes Le Brun-Meisterwerk kehrt nach über 80 Jahren nach Sanssouci zurück – Staatsminister Weimer: „Diese Rückkehr ist eine kulturh…",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "18.11.2026",
-    "tags": [],
-    "zusammenfassung": "Ein verloren geglaubtes Meisterwerk ist zurück in Potsdam. Charles Le Bruns Gemälde „Heilige Familie“ ist nach mehr als 80 Jahren an seinen historischen Platz im Neuen Palais zurückgekehrt. Das Werk des französischen Barockmalers und Hofmalers Ludwigs XIV. war nach dem Zweiten Weltkrieg aus den preußischen Sammlungen…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/verschollenes-le-brun-meisterwerk-kehrt-nach-ueber-80-jahren-nach-sanssouci-zurueck-staatsminister-weimer-diese-rueckkehr-ist-eine-kulturhistorische-sensation--2461558",
-    "gelesen": true
-  },
-  {
-    "id": "news-30",
-    "titel": "Kabinett beschließt Sonntagsöffnung von Bibliotheken – Staatsminister Weimer: „Wir schaffen mehr Zeit für Bildung, Begegnung und kulturelle…",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "18.11.2026",
-    "tags": [],
-    "zusammenfassung": "Das Kabinett hat heute ein Arbeitsrechtspaket beschlossen, das den öffentlichen Bibliotheken künftig die Öffnung an Sonn- und Feiertagen ermöglichen soll. Damit werden die Beschlüsse des Koalitionsausschusses vom 1. Juli 2026 umgesetzt, die die Sonntagsöffnung öffentlicher Bibliotheken vorsehen. Bibliotheken werden da…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/kabinett-beschliesst-sonntagsoeffnung-von-bibliotheken-staatsminister-weimer-wir-schaffen-mehr-zeit-fuer-bildung-begegnung-und-kulturelle-teilhabe--2461544",
     "gelesen": true
   }
 ];
