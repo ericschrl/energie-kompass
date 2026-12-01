@@ -253,7 +253,7 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-22"
+      "news-4"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btd/21/077/2107734.pdf",
@@ -506,8 +506,7 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-19",
-      "news-22"
+      "news-30"
     ],
     "quelle": {
       "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260527_Agnes.html",
@@ -520,28 +519,75 @@ const GESETZE = [
 const NEWS = [
   {
     "id": "news-1",
+    "titel": "Kulturbauten-Initiative: Staatsminister Weimer gibt Förderzusage für das Museum für Sepulkralkultur – Staatsminister Weimer „Essentieller T…",
+    "quelle": "Bundesregierung",
+    "quelleColor": "#444",
+    "datum": "Heute, 16:43",
+    "tags": [],
+    "zusammenfassung": "Kulturstaatsminister Wolfram Weimer hat heute im Rahmen seiner Kulturbauten-Reise das Museum für Sepulkralkultur in Kassel besucht. Er übergab einen symbolischen Förderbescheid in Höhe von 7 Millionen Euro Fördermittel. Hiermit unterstützt der Bund die Sanierung und Neukonzeption des Museums. Das Museum für Sepulkralk…",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/kulturbauten-initiative-staatsminister-weimer-gibt-foerderzusage-fuer-das-museum-fuer-sepulkralkultur-staatsminister-weimer-essentieller-teil-unserer-kulturgeschichte--2463356",
+    "gelesen": false
+  },
+  {
+    "id": "news-2",
+    "titel": "Kulturbauten-Initiative: Staatsminister Weimer besucht Kyffhäuser-Denkmal in Thüringen. Modernisierung startet: „Denkmal gehört in die Mitt…",
+    "quelle": "Bundesregierung",
+    "quelleColor": "#444",
+    "datum": "Heute, 14:41",
+    "tags": [],
+    "zusammenfassung": "Kulturstaatsminister Wolfram Weimer hat heute im Rahmen seiner Kulturbauten-Reise den Start der geplanten Modernisierungsarbeiten am Kyffhäuser-Denkmal in Thüringen begleitet. Dort sollen unter anderem das Denkmalplateau umgestaltet und ein neues Ausstellungskonzept erarbeitet werden. Mit dem Beschluss des Deutschen B…",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/kulturbauten-initiative-staatsminister-weimer-besucht-kyffhaeuser-denkmal-in-thueringen-modernisierung-startet-denkmal-gehoert-in-die-mitte-unserer-demokratischen-erinnerungskultur--2463354",
+    "gelesen": false
+  },
+  {
+    "id": "news-3",
+    "titel": "Starker Wettbewerb bei der Aus­schrei­bung für Wind an Land zum 1. November 2026",
+    "quelle": "Bundesnetzagentur",
+    "quelleColor": "#004B87",
+    "datum": "Heute, 13:00",
+    "tags": [],
+    "zusammenfassung": "Starker Wettbewerb bei der Aus­schrei­bung für Wind an Land zum 1. November 2026",
+    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261201_Wind.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-4",
+    "titel": "Gesetz zur Optimierung und Absicherung des Ausbaus der Windenergie auf See",
+    "quelle": "Bundestag DIP",
+    "quelleColor": "#3f6e8c",
+    "datum": "Heute, 12:50",
+    "tags": [
+      "eeg",
+      "markt"
+    ],
+    "zusammenfassung": "Überwiesen — Überarbeitung der Regelungen zum Ausbau der Windenergie auf See: Anpassung des jährlichen Ausschreibungskorridors auf 2.000 bis 4.800 Megawatt zur Ermöglichung flächenspezifischer Überbauungsgrade und flexiblen Anrechnung grenzüberschreitender Kooperationsprojekte, Maßnahmen zur Senkung der Systemkosten u…",
+    "link": "https://dip.bundestag.de/vorgang/338788",
+    "gelesen": false
+  },
+  {
+    "id": "news-5",
     "titel": "Joint Statement",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
-    "datum": "Heute, 15:00",
+    "datum": "Gestern, 15:00",
     "tags": [],
     "zusammenfassung": "On the occasion of the meeting of Federal Chancellor Friedrich Merz and the President of the Council of Ministers Giorgia Meloni in Rome on 30 November 2026, held in the framework of celebrating 75 years of re-established diplomatic relations between the Federal Republic of Germany and the Italian Republic, both Heads…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/joint-statement-2463170",
     "gelesen": false
   },
   {
-    "id": "news-2",
+    "id": "news-6",
     "titel": "Handelsbeziehungen diversifizieren und Wirtschaftssicherheit stärken – Staatssekretär Steffen beim Handelsrat in Brüssel",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Heute, 10:45",
+    "datum": "Gestern, 10:45",
     "tags": [],
     "zusammenfassung": "Handelsbeziehungen diversifizieren und Wirtschaftssicherheit stärken – Staatssekretär Steffen beim Handelsrat in Brüssel",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261130-handelsbeziehungen-wirtschaftssicherheit.html",
     "gelesen": false
   },
   {
-    "id": "news-3",
+    "id": "news-7",
     "titel": "Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -552,7 +598,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-4",
+    "id": "news-8",
     "titel": "Kulturbauten-Initiative: 29,26 Mio. Euro für Burg Hohnstein – Bund und Freistaat Sachsen sichern historisches Erbe",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -563,7 +609,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-5",
+    "id": "news-9",
     "titel": "Bundeskanzler Merz reist vom 29. bis 30. November nach Rom",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -574,7 +620,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-6",
+    "id": "news-10",
     "titel": "Strategiepapier Resilienz der Telekommunikationsnetze: Bundesnetzagentur veröffentlicht Fortschreibung",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -585,7 +631,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-7",
+    "id": "news-11",
     "titel": "„Europa muss die Systemfrage zu TikTok stellen“ – Staatsminister Weimer und Staatssekretär Pröll treiben Allianz für europäische Lösung wei…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -596,7 +642,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-8",
+    "id": "news-12",
     "titel": "Österreich und Deutschland verleihen erstmals gemeinsamen Lyrikpreis: Esther Kinsky und Ann Cotten ausgezeichnet",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -607,7 +653,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-9",
+    "id": "news-13",
     "titel": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -618,7 +664,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-10",
+    "id": "news-14",
     "titel": "25 Jahre deutsch-französisches Filmabkommen – Staatsminister Weimer: „Minitraité verleiht europäischer Filmkultur eigene Stimme auf interna…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -629,7 +675,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-11",
+    "id": "news-15",
     "titel": "1,5 Millionen Euro für den Sound von morgen – APPLAUS-Award 2026: Staatsminister Weimer stellt Deutsche Clubszene ins Rampenlicht",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -640,7 +686,73 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-12",
+    "id": "news-16",
+    "titel": "Gesamtwirtschaftliche Bedeutung des Wohnungsmarkts",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "24.11.2026",
+    "tags": [],
+    "zusammenfassung": "Gesamtwirtschaftliche Bedeutung des Wohnungsmarkts",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2026/12/02-gesamtwirtschaftliche-bedeutung-wohnungsmarkt.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-17",
+    "titel": "Stärkung der Investitionsförderung in Algerien: Erfolgreiches EU-Twinning-Projekt abgeschlossen",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "24.11.2026",
+    "tags": [],
+    "zusammenfassung": "Stärkung der Investitionsförderung in Algerien: Erfolgreiches EU-Twinning-Projekt abgeschlossen",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2026/12/03-algerien-twinning-projekt.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-18",
+    "titel": "Im Fokus: Chips, Macht und Wettbewerbsfähigkeit: Europas Strategie für das globale Technologierennen",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "24.11.2026",
+    "tags": [],
+    "zusammenfassung": "Im Fokus: Chips, Macht und Wettbewerbsfähigkeit: Europas Strategie für das globale Technologierennen",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2026/12/01-chips.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-19",
+    "titel": "Die wirtschaftliche Lage in Deutschland im November 20261",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "24.11.2026",
+    "tags": [],
+    "zusammenfassung": "Die wirtschaftliche Lage in Deutschland im November 20261",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2026/12/05-wirtschaftliche-lage.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-20",
+    "titel": "BIP Nowcast für das vierte Quartal 2026",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "24.11.2026",
+    "tags": [],
+    "zusammenfassung": "BIP Nowcast für das vierte Quartal 2026",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2026/12/06-bip-nowcast.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-21",
+    "titel": "Zwischen Energiekrise und KI-Boom: Die Weltwirtschaft im Stresstest",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "24.11.2026",
+    "tags": [],
+    "zusammenfassung": "Zwischen Energiekrise und KI-Boom: Die Weltwirtschaft im Stresstest",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2026/12/07-weltwirtschaft-im-stresstest.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-22",
     "titel": "Industriekonferenz 2026: „Die industrielle Zukunft gestalten“",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -651,7 +763,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-13",
+    "id": "news-23",
     "titel": "Verordnung zur Konkretisierung der Regelungen zur Anrechenbarkeit von Investitionen auf das Erreichen der Mindestinvestitionsschwellen bei…",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -662,7 +774,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-14",
+    "id": "news-24",
     "titel": "Konjunkturschlaglicht",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -673,7 +785,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-15",
+    "id": "news-25",
     "titel": "Aktueller Ausblick des Deutschen Wetterdienstes auf den Winter 2026/2027 in Deutschland",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -684,7 +796,18 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-16",
+    "id": "news-26",
+    "titel": "Energiekostenvergleich für Pkw",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "23.11.2026",
+    "tags": [],
+    "zusammenfassung": "Energiekostenvergleich für Pkw",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Energie/2021-08-pkw-energiekostenvergleich.html",
+    "gelesen": true
+  },
+  {
+    "id": "news-27",
     "titel": "Reformierter Nationaler Wasserstoffrat nimmt Arbeit auf und berät Bundesregierung für effiziente Wasserstoffpolitik",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -697,7 +820,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-17",
+    "id": "news-28",
     "titel": "Drittes Deutsch-Italienisches Ministerforum: Deutschland und Italien setzen gemeinsam Impulse für mehr Wettbewerbsfähigkeit und Zukunftstec…",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -708,7 +831,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-18",
+    "id": "news-29",
     "titel": "Erklärung von Bundeskanzler Friedrich Merz zum Mehrjährigen Finanzrahmen 2028-2034",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -719,7 +842,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-19",
+    "id": "news-30",
     "titel": "Nach Beitritt Spaniens: Europäisierung von ARTE entschlossen voranbringen – Staatsminister Weimer: „Eine Blaupause für weitere europäische…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -728,130 +851,6 @@ const NEWS = [
     "zusammenfassung": "Staatsminister Wolfram Weimer hat gemeinsam mit dem spanischen Kulturminister, Ernest Urtasun, und der französischen Kulturministerin, Catherine Pégard, die Europäisierung von ARTE in Spanien im Kreise der europäischen Kultur- und Medienministerinnen und -minister vorgestellt. ARTE und der spanische öffentlich-rechtli…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/nach-beitritt-spaniens-europaeisierung-von-arte-entschlossen-voranbringen-staatsminister-weimer-eine-blaupause-fuer-weitere-europaeische-senderzusammenarbeit--2462244",
     "gelesen": false
-  },
-  {
-    "id": "news-20",
-    "titel": "Bundeskanzler Friedrich Merz zur Erklärung der dänischen Ministerpräsidentin Mette Frederiksen",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "20.11.2026",
-    "tags": [],
-    "zusammenfassung": "Unsere dänischen Freunde haben heute einen versuchten Anschlag auf einen US-amerikanisch-ukrainischen Staatsangehörigen in Dänemark den russischen Sicherheitsbehörden zugeordnet. Wir stehen solidarisch an der Seite Dänemarks. Wir werden jeden Versuch Russlands unterbinden, Europa durch Attentate, Anschläge oder Sabota…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-friedrich-merz-zur-erklaerung-der-daenischen-ministerpraesidentin-mette-frederiksen-2462242",
-    "gelesen": false
-  },
-  {
-    "id": "news-21",
-    "titel": "Bundeskanzler Merz empfängt den Emir von Katar: 15 Milliarden Euro Investitionen in Deutschland",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "20.11.2026",
-    "tags": [],
-    "zusammenfassung": "Bundeskanzler Friedrich Merz hat heute den Emir von Katar, Scheich Tamim bin Hamad Al Thani, anlässlich seines Staatsbesuchs in Deutschland im Bundeskanzleramt empfangen. Zentrales Ergebnis des Treffens ist eine gemeinsame Erklärung, in der Katar Investitionen in Höhe von 15 Milliarden Euro in Deutschland in den nächs…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-empfaengt-den-emir-von-katar-15-milliarden-euro-investitionen-in-deutschland-2462194",
-    "gelesen": false
-  },
-  {
-    "id": "news-22",
-    "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes zur Gewährung eines Zuschusses zu den Übertragungsnetzkosten für die Jahre 2027 bis 2029",
-    "quelle": "Bundestag DIP",
-    "quelleColor": "#3f6e8c",
-    "datum": "20.11.2026",
-    "tags": [
-      "eeg",
-      "netz"
-    ],
-    "zusammenfassung": "Bundesrat hat Vermittlungsausschuss nicht angerufen — Dämpfung der Kostenbelastungen für stromverbrauchende Unternehmen und Haushalte durch die ansteigenden Übertragungsnetzentgelte und Verteilernetzentgelte infolge der Maßnahmen zur Integration der Erneuerbaren Energien sowie vor dem Hintergrund der steigenden Energi…",
-    "link": "https://dip.bundestag.de/vorgang/338789",
-    "gelesen": true
-  },
-  {
-    "id": "news-23",
-    "titel": "14 EU-Staaten schließen sich deutscher Initiative zum Schutz des digitalen Raums an – Staatsminister Weimer: „Starkes Urheberrecht und Juge…",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "20.11.2026",
-    "tags": [],
-    "zusammenfassung": "Kulturstaatsminister Wolfram Weimer hat sich heute beim Rat der Europäischen Union für Bildung, Jugend, Sport und Kultur in Brüssel als Vertreter Deutschlands mit den europäischen Kultur- und Medienministerinnen und -ministern über die Stärkung des Urheberrechts und den Schutz junger Menschen im digitalen Raum ausgeta…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/14-eu-staaten-schliessen-sich-deutscher-initiative-zum-schutz-des-digitalen-raums-an-staatsminister-weimer-starkes-urheberrecht-und-jugendmedienschutz-haben-hoechste-prioritaet--2462122",
-    "gelesen": false
-  },
-  {
-    "id": "news-24",
-    "titel": "Bundeskanzler Merz empfängt NATO-Generalsekretär Rutte",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "20.11.2026",
-    "tags": [],
-    "zusammenfassung": "Der stellvertretende Sprecher der Bundesregierung, Sebastian Hille, teilt mit:",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-empfaengt-nato-generalsekretaer-rutte-2462104",
-    "gelesen": true
-  },
-  {
-    "id": "news-25",
-    "titel": "Bundesministerin Reiche auf dem 9. Deutsch-Ukrainischen Wirtschaftsforum",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "20.11.2026",
-    "tags": [],
-    "zusammenfassung": "Bundesministerin Reiche auf dem 9. Deutsch-Ukrainischen Wirtschaftsforum",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261120-deutsch-ukrainisches-wirtschaftsforum.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-26",
-    "titel": "Erstes Treffen mit neuer französischer Amtskollegin Catherine Pégard in Paris – Staatsminister Weimer: „Deutsch-französische Kulturbeziehun…",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "19.11.2026",
-    "tags": [],
-    "zusammenfassung": "Kulturstaatsminister Wolfram Weimer traf heute die neue französische Kulturministerin, Catherine Pégard, zu einem ersten gemeinsamen Gespräch in Paris. Im Mittelpunkt standen die deutsch-französische Zusammenarbeit zu Kultur und Medien sowie gemeinsame europäische Vorhaben. Beide tauschten sich über die Europäisierung…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/erstes-treffen-mit-neuer-franzoesischer-amtskollegin-catherine-p%C3%A9gard-in-paris-staatsminister-weimer-deutsch-franzoesische-kulturbeziehungen-sind-das-pulsierende-herz-europas--2461946",
-    "gelesen": true
-  },
-  {
-    "id": "news-27",
-    "titel": "Staatsminister Weimer zum vierten weltweiten Religionsbericht: „Religionsfreiheit auch in Deutschland verteidigen“",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "19.11.2026",
-    "tags": [],
-    "zusammenfassung": "Das Bundeskabinett hat gestern den vierten Bericht der Bundesregierung zur weltweiten Lage der Religions- und Weltanschauungsfreiheit beschlossen. Der Bericht macht deutlich, dass die Religions- und Weltanschauungsfreiheit zunehmend bedroht ist. Anlässlich des Berichts betonte Staatsminister für Kultur und Medien Wolf…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/staatsminister-weimer-zum-vierten-weltweiten-religionsbericht-religionsfreiheit-auch-in-deutschland-verteidigen--2461940",
-    "gelesen": true
-  },
-  {
-    "id": "news-28",
-    "titel": "Bundeskanzler Merz gratuliert dem Ministerpräsidenten der Republik Lettland, Andris Kulbergs",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "19.11.2026",
-    "tags": [],
-    "zusammenfassung": "Sehr geehrter Herr Ministerpräsident, zu Ihrer Wiederwahl gratuliere ich Ihnen sehr herzlich. Ich schätze unsere enge und vertrauensvolle Zusammenarbeit als Partner in der Europäischen Union und Verbündete in der NATO und freue mich darauf, diesen Weg gemeinsam mit Ihnen fortzusetzen. Ich wünsche Ihnen für Ihre weiter…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-gratuliert-dem-ministerpraesidenten-der-republik-lettland-andris-kulbergs-2461866",
-    "gelesen": true
-  },
-  {
-    "id": "news-29",
-    "titel": "Gesetz zur unionsrechtskonformen Präzisierung des Begriffs der Kundenanlage im Energiewirtschaftsgesetz",
-    "quelle": "Bundestag DIP",
-    "quelleColor": "#3f6e8c",
-    "datum": "19.11.2026",
-    "tags": [],
-    "zusammenfassung": "Beschlussempfehlung liegt vor — Beseitigung von Rechtsunsicherheiten durch eine EU-rechtskonforme Präzisierung der Definition der Kundenanlage im nationalen Recht: systematische Abgrenzung einer Kundenanlage von Energieanlagen mit Merkmalen eines Elektrizitätsverteilernetzes und den damit einhergehenden netzregulatori…",
-    "link": "https://dip.bundestag.de/vorgang/333340",
-    "gelesen": true
-  },
-  {
-    "id": "news-30",
-    "titel": "Bundesministerin für Wirtschaft und Energie Katherina Reiche anlässlich des Handelskongresses des Handelsverband Deutschlands (HDE)",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "19.11.2026",
-    "tags": [],
-    "zusammenfassung": "Bundesministerin für Wirtschaft und Energie Katherina Reiche anlässlich des Handelskongresses des Handelsverband Deutschlands (HDE)",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261119-zitat-reiche-handelskongress-hde.html",
-    "gelesen": true
   }
 ];
 
