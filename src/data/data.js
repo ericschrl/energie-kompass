@@ -253,7 +253,7 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-4"
+      "news-8"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btd/21/077/2107734.pdf",
@@ -505,9 +505,7 @@ const GESETZE = [
         "kommentar": "Eigenes Konsultationsverfahren parallel"
       }
     ],
-    "news": [
-      "news-30"
-    ],
+    "news": [],
     "quelle": {
       "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260527_Agnes.html",
       "datum": "2026-05-27",
@@ -519,43 +517,89 @@ const GESETZE = [
 const NEWS = [
   {
     "id": "news-1",
+    "titel": "Bundesregierung beschließt Kraftstoffhöchstpreisgesetz und zugehörige Verordnung",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Gestern, 10:45",
+    "tags": [],
+    "zusammenfassung": "Bundesregierung beschließt Kraftstoffhöchstpreisgesetz und zugehörige Verordnung",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261202-kraftstoffhoechstpreisgesetz.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-2",
+    "titel": "Öffentliche Beschaffung wird einfacher und schneller – Bundeskabinett beschließ Reform der Unterschwellenvergabeordnung",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Gestern, 10:45",
+    "tags": [],
+    "zusammenfassung": "Öffentliche Beschaffung wird einfacher und schneller – Bundeskabinett beschließ Reform der Unterschwellenvergabeordnung",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261202-unterschwellenvergabeordnung.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-3",
+    "titel": "Verordnung zur Festlegung von Höchstpreisen für Kraftstoffe an öffentlichen Tankstellen",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Gestern, 10:00",
+    "tags": [],
+    "zusammenfassung": "Verordnung zur Festlegung von Höchstpreisen für Kraftstoffe an öffentlichen Tankstellen",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Service/Gesetzesvorhaben/2026/20261202-kraftstoffhoechstpreisgesetz.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-4",
+    "titel": "Bundesregierung stärkt Realisierung von Windenergie auf See mit gezieltem Maßnahmenpaket",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Gestern, 02:00",
+    "tags": [
+      "eeg"
+    ],
+    "zusammenfassung": "Bundesregierung stärkt Realisierung von Windenergie auf See mit gezieltem Maßnahmenpaket",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261202-windenergie.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-5",
     "titel": "Kulturbauten-Initiative: Staatsminister Weimer gibt Förderzusage für das Museum für Sepulkralkultur – Staatsminister Weimer „Essentieller T…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
-    "datum": "Heute, 16:43",
+    "datum": "01.12.2026",
     "tags": [],
     "zusammenfassung": "Kulturstaatsminister Wolfram Weimer hat heute im Rahmen seiner Kulturbauten-Reise das Museum für Sepulkralkultur in Kassel besucht. Er übergab einen symbolischen Förderbescheid in Höhe von 7 Millionen Euro Fördermittel. Hiermit unterstützt der Bund die Sanierung und Neukonzeption des Museums. Das Museum für Sepulkralk…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/kulturbauten-initiative-staatsminister-weimer-gibt-foerderzusage-fuer-das-museum-fuer-sepulkralkultur-staatsminister-weimer-essentieller-teil-unserer-kulturgeschichte--2463356",
     "gelesen": false
   },
   {
-    "id": "news-2",
+    "id": "news-6",
     "titel": "Kulturbauten-Initiative: Staatsminister Weimer besucht Kyffhäuser-Denkmal in Thüringen. Modernisierung startet: „Denkmal gehört in die Mitt…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
-    "datum": "Heute, 14:41",
+    "datum": "01.12.2026",
     "tags": [],
     "zusammenfassung": "Kulturstaatsminister Wolfram Weimer hat heute im Rahmen seiner Kulturbauten-Reise den Start der geplanten Modernisierungsarbeiten am Kyffhäuser-Denkmal in Thüringen begleitet. Dort sollen unter anderem das Denkmalplateau umgestaltet und ein neues Ausstellungskonzept erarbeitet werden. Mit dem Beschluss des Deutschen B…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/kulturbauten-initiative-staatsminister-weimer-besucht-kyffhaeuser-denkmal-in-thueringen-modernisierung-startet-denkmal-gehoert-in-die-mitte-unserer-demokratischen-erinnerungskultur--2463354",
     "gelesen": false
   },
   {
-    "id": "news-3",
+    "id": "news-7",
     "titel": "Starker Wettbewerb bei der Aus­schrei­bung für Wind an Land zum 1. November 2026",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
-    "datum": "Heute, 13:00",
+    "datum": "01.12.2026",
     "tags": [],
     "zusammenfassung": "Starker Wettbewerb bei der Aus­schrei­bung für Wind an Land zum 1. November 2026",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261201_Wind.html",
     "gelesen": false
   },
   {
-    "id": "news-4",
+    "id": "news-8",
     "titel": "Gesetz zur Optimierung und Absicherung des Ausbaus der Windenergie auf See",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
-    "datum": "Heute, 12:50",
+    "datum": "01.12.2026",
     "tags": [
       "eeg",
       "markt"
@@ -565,29 +609,29 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-5",
+    "id": "news-9",
     "titel": "Joint Statement",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
-    "datum": "Gestern, 15:00",
+    "datum": "30.11.2026",
     "tags": [],
     "zusammenfassung": "On the occasion of the meeting of Federal Chancellor Friedrich Merz and the President of the Council of Ministers Giorgia Meloni in Rome on 30 November 2026, held in the framework of celebrating 75 years of re-established diplomatic relations between the Federal Republic of Germany and the Italian Republic, both Heads…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/joint-statement-2463170",
     "gelesen": false
   },
   {
-    "id": "news-6",
+    "id": "news-10",
     "titel": "Handelsbeziehungen diversifizieren und Wirtschaftssicherheit stärken – Staatssekretär Steffen beim Handelsrat in Brüssel",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Gestern, 10:45",
+    "datum": "30.11.2026",
     "tags": [],
     "zusammenfassung": "Handelsbeziehungen diversifizieren und Wirtschaftssicherheit stärken – Staatssekretär Steffen beim Handelsrat in Brüssel",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261130-handelsbeziehungen-wirtschaftssicherheit.html",
     "gelesen": false
   },
   {
-    "id": "news-7",
+    "id": "news-11",
     "titel": "Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -598,7 +642,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-8",
+    "id": "news-12",
     "titel": "Kulturbauten-Initiative: 29,26 Mio. Euro für Burg Hohnstein – Bund und Freistaat Sachsen sichern historisches Erbe",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -609,7 +653,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-9",
+    "id": "news-13",
     "titel": "Bundeskanzler Merz reist vom 29. bis 30. November nach Rom",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -620,7 +664,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-10",
+    "id": "news-14",
     "titel": "Strategiepapier Resilienz der Telekommunikationsnetze: Bundesnetzagentur veröffentlicht Fortschreibung",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -631,7 +675,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-11",
+    "id": "news-15",
     "titel": "„Europa muss die Systemfrage zu TikTok stellen“ – Staatsminister Weimer und Staatssekretär Pröll treiben Allianz für europäische Lösung wei…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -642,7 +686,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-12",
+    "id": "news-16",
     "titel": "Österreich und Deutschland verleihen erstmals gemeinsamen Lyrikpreis: Esther Kinsky und Ann Cotten ausgezeichnet",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -653,7 +697,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-13",
+    "id": "news-17",
     "titel": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -664,7 +708,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-14",
+    "id": "news-18",
     "titel": "25 Jahre deutsch-französisches Filmabkommen – Staatsminister Weimer: „Minitraité verleiht europäischer Filmkultur eigene Stimme auf interna…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -675,7 +719,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-15",
+    "id": "news-19",
     "titel": "1,5 Millionen Euro für den Sound von morgen – APPLAUS-Award 2026: Staatsminister Weimer stellt Deutsche Clubszene ins Rampenlicht",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -686,7 +730,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-16",
+    "id": "news-20",
     "titel": "Gesamtwirtschaftliche Bedeutung des Wohnungsmarkts",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -697,7 +741,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-17",
+    "id": "news-21",
     "titel": "Stärkung der Investitionsförderung in Algerien: Erfolgreiches EU-Twinning-Projekt abgeschlossen",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -708,7 +752,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-18",
+    "id": "news-22",
     "titel": "Im Fokus: Chips, Macht und Wettbewerbsfähigkeit: Europas Strategie für das globale Technologierennen",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -719,7 +763,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-19",
+    "id": "news-23",
     "titel": "Die wirtschaftliche Lage in Deutschland im November 20261",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -730,7 +774,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-20",
+    "id": "news-24",
     "titel": "BIP Nowcast für das vierte Quartal 2026",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -741,7 +785,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-21",
+    "id": "news-25",
     "titel": "Zwischen Energiekrise und KI-Boom: Die Weltwirtschaft im Stresstest",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -752,7 +796,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-22",
+    "id": "news-26",
     "titel": "Industriekonferenz 2026: „Die industrielle Zukunft gestalten“",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -763,7 +807,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-23",
+    "id": "news-27",
     "titel": "Verordnung zur Konkretisierung der Regelungen zur Anrechenbarkeit von Investitionen auf das Erreichen der Mindestinvestitionsschwellen bei…",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -774,7 +818,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-24",
+    "id": "news-28",
     "titel": "Konjunkturschlaglicht",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -785,7 +829,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-25",
+    "id": "news-29",
     "titel": "Aktueller Ausblick des Deutschen Wetterdienstes auf den Winter 2026/2027 in Deutschland",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -796,7 +840,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-26",
+    "id": "news-30",
     "titel": "Energiekostenvergleich für Pkw",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -805,52 +849,6 @@ const NEWS = [
     "zusammenfassung": "Energiekostenvergleich für Pkw",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Energie/2021-08-pkw-energiekostenvergleich.html",
     "gelesen": true
-  },
-  {
-    "id": "news-27",
-    "titel": "Reformierter Nationaler Wasserstoffrat nimmt Arbeit auf und berät Bundesregierung für effiziente Wasserstoffpolitik",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "23.11.2026",
-    "tags": [
-      "markt"
-    ],
-    "zusammenfassung": "Reformierter Nationaler Wasserstoffrat nimmt Arbeit auf und berät Bundesregierung für effiziente Wasserstoffpolitik",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261123-reformierter-nationaler-wasserstoffrat.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-28",
-    "titel": "Drittes Deutsch-Italienisches Ministerforum: Deutschland und Italien setzen gemeinsam Impulse für mehr Wettbewerbsfähigkeit und Zukunftstec…",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "23.11.2026",
-    "tags": [],
-    "zusammenfassung": "Drittes Deutsch-Italienisches Ministerforum: Deutschland und Italien setzen gemeinsam Impulse für mehr Wettbewerbsfähigkeit und Zukunftstechnologien",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261123-deutsch-italienisches-ministerforum.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-29",
-    "titel": "Erklärung von Bundeskanzler Friedrich Merz zum Mehrjährigen Finanzrahmen 2028-2034",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "21.11.2026",
-    "tags": [],
-    "zusammenfassung": "Seit Beginn der Verhandlungen vor mehr als einem Jahr setzt sich Deutschland für einen modernisierten, realistischen und bezahlbaren Haushalt für die Europäische Union ein. Es liegt in unserer gemeinsamen Verantwortung, hierfür jetzt die Weichen zu stellen. Für ein handlungsfähiges Europa, nach innen wie nach außen. D…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/erklaerung-von-bundeskanzler-friedrich-merz-zum-mehrjaehrigen-finanzrahmen-2028-2034-2462246",
-    "gelesen": false
-  },
-  {
-    "id": "news-30",
-    "titel": "Nach Beitritt Spaniens: Europäisierung von ARTE entschlossen voranbringen – Staatsminister Weimer: „Eine Blaupause für weitere europäische…",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "21.11.2026",
-    "tags": [],
-    "zusammenfassung": "Staatsminister Wolfram Weimer hat gemeinsam mit dem spanischen Kulturminister, Ernest Urtasun, und der französischen Kulturministerin, Catherine Pégard, die Europäisierung von ARTE in Spanien im Kreise der europäischen Kultur- und Medienministerinnen und -minister vorgestellt. ARTE und der spanische öffentlich-rechtli…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/nach-beitritt-spaniens-europaeisierung-von-arte-entschlossen-voranbringen-staatsminister-weimer-eine-blaupause-fuer-weitere-europaeische-senderzusammenarbeit--2462244",
-    "gelesen": false
   }
 ];
 
