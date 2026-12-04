@@ -133,7 +133,9 @@ const GESETZE = [
         "kommentar": "Systemwirtschaftliche Bedenken beim Ausbautempo"
       }
     ],
-    "news": [],
+    "news": [
+      "news-7"
+    ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btp/21/21083.pdf#P.10051",
       "datum": "2026-06-11",
@@ -253,7 +255,8 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-8"
+      "news-3",
+      "news-13"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btd/21/077/2107734.pdf",
@@ -505,7 +508,9 @@ const GESETZE = [
         "kommentar": "Eigenes Konsultationsverfahren parallel"
       }
     ],
-    "news": [],
+    "news": [
+      "news-3"
+    ],
     "quelle": {
       "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260527_Agnes.html",
       "datum": "2026-05-27",
@@ -517,43 +522,104 @@ const GESETZE = [
 const NEWS = [
   {
     "id": "news-1",
+    "titel": "Deutschland und Italien stärken gemeinsamen kulturellen Austausch – Weimer: „Wir bauen kulturelle Brücken zwischen unseren Ländern“",
+    "quelle": "Bundesregierung",
+    "quelleColor": "#444",
+    "datum": "Gestern, 15:05",
+    "tags": [],
+    "zusammenfassung": "Deutschland und Italien vertiefen ihre bereits enge kulturelle Zusammenarbeit. Neue gemeinsame Projekte stärken den Austausch beider Länder und machen deutsche und italienische Kultur für ein breites Publikum erlebbar. Goethes berühmte Italienreise (1786 – 1788) ist der thematische Schwerpunkt der Vorhaben. 1. Eröffnu…",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/deutschland-und-italien-staerken-gemeinsamen-kulturellen-austausch-weimer-wir-bauen-kulturelle-bruecken-zwischen-unseren-laendern--2463714",
+    "gelesen": false
+  },
+  {
+    "id": "news-2",
+    "titel": "Pitch Night der Bundesregierung gibt Startups eine Bühne",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Gestern, 06:00",
+    "tags": [],
+    "zusammenfassung": "Pitch Night der Bundesregierung gibt Startups eine Bühne",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261203-pitch-night.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-3",
+    "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes zur Gewährung eines Zuschusses zu den Übertragungsnetzkosten für die Jahre 2027 bis 2029",
+    "quelle": "Bundestag DIP",
+    "quelleColor": "#3f6e8c",
+    "datum": "02.12.2026",
+    "tags": [
+      "eeg",
+      "netz"
+    ],
+    "zusammenfassung": "Verkündet — Dämpfung der Kostenbelastungen für stromverbrauchende Unternehmen und Haushalte durch die ansteigenden Übertragungsnetzentgelte und Verteilernetzentgelte infolge der Maßnahmen zur Integration der Erneuerbaren Energien sowie vor dem Hintergrund der steigenden Energiepreise infolge des Iran-Krieges: Fortschr…",
+    "link": "https://dip.bundestag.de/vorgang/338789",
+    "gelesen": true
+  },
+  {
+    "id": "news-4",
+    "titel": "Kinoprogramm- und Verleihprogrammpreise 2026 im Kölner Schauspiel verliehen – Staatsminister Weimer: „Garanten für die Vielfalt der Kinokul…",
+    "quelle": "Bundesregierung",
+    "quelleColor": "#444",
+    "datum": "02.12.2026",
+    "tags": [],
+    "zusammenfassung": "Im Schauspiel Köln wurden heute die Kinoprogramm- und Verleihprogrammpreise des Bundes verliehen. Kinos und Verleihfirmen aus dem gesamten Bundesgebiet wurden mit Preisgeldern von insgesamt rund zwei Millionen Euro für ihre herausragende Programmarbeit im Jahr 2025 geehrt. In Vertretung von Kulturstaatsminister Wolfra…",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/kinoprogramm-und-verleihprogrammpreise-2026-im-koelner-schauspiel-verliehen-staatsminister-weimer-garanten-fuer-die-vielfalt-der-kinokultur--2463456",
+    "gelesen": false
+  },
+  {
+    "id": "news-5",
     "titel": "Bundesregierung beschließt Kraftstoffhöchstpreisgesetz und zugehörige Verordnung",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Gestern, 10:45",
+    "datum": "02.12.2026",
     "tags": [],
     "zusammenfassung": "Bundesregierung beschließt Kraftstoffhöchstpreisgesetz und zugehörige Verordnung",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261202-kraftstoffhoechstpreisgesetz.html",
     "gelesen": false
   },
   {
-    "id": "news-2",
+    "id": "news-6",
     "titel": "Öffentliche Beschaffung wird einfacher und schneller – Bundeskabinett beschließ Reform der Unterschwellenvergabeordnung",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Gestern, 10:45",
+    "datum": "02.12.2026",
     "tags": [],
     "zusammenfassung": "Öffentliche Beschaffung wird einfacher und schneller – Bundeskabinett beschließ Reform der Unterschwellenvergabeordnung",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261202-unterschwellenvergabeordnung.html",
     "gelesen": false
   },
   {
-    "id": "news-3",
+    "id": "news-7",
+    "titel": "Gesetz zur Änderung des Erneuerbare-Energien-Gesetzes und weiterer Vorschriften zur Umsetzung unionsrechtlicher Vorgaben im Stromsektor",
+    "quelle": "Bundestag DIP",
+    "quelleColor": "#3f6e8c",
+    "datum": "02.12.2026",
+    "tags": [
+      "eeg",
+      "markt"
+    ],
+    "zusammenfassung": "Abgelehnt — Umsetzung unionsrechtlicher Vorgaben zur Abschöpfung von Mehrerlösen von geförderten Erneuerbare-Energien-Anlagen in Hochpreisphasen durch Einführung eines Finanzierungsmodells in Form von zweiseitigen Differenzverträgen (&quot;Contracts for Difference&quot;, CfDs): Ergänzung des vorhandenen Systems der ge…",
+    "link": "https://dip.bundestag.de/vorgang/336979",
+    "gelesen": true
+  },
+  {
+    "id": "news-8",
     "titel": "Verordnung zur Festlegung von Höchstpreisen für Kraftstoffe an öffentlichen Tankstellen",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Gestern, 10:00",
+    "datum": "02.12.2026",
     "tags": [],
     "zusammenfassung": "Verordnung zur Festlegung von Höchstpreisen für Kraftstoffe an öffentlichen Tankstellen",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Service/Gesetzesvorhaben/2026/20261202-kraftstoffhoechstpreisgesetz.html",
     "gelesen": false
   },
   {
-    "id": "news-4",
+    "id": "news-9",
     "titel": "Bundesregierung stärkt Realisierung von Windenergie auf See mit gezieltem Maßnahmenpaket",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Gestern, 02:00",
+    "datum": "02.12.2026",
     "tags": [
       "eeg"
     ],
@@ -562,7 +628,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-5",
+    "id": "news-10",
     "titel": "Kulturbauten-Initiative: Staatsminister Weimer gibt Förderzusage für das Museum für Sepulkralkultur – Staatsminister Weimer „Essentieller T…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -573,7 +639,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-6",
+    "id": "news-11",
     "titel": "Kulturbauten-Initiative: Staatsminister Weimer besucht Kyffhäuser-Denkmal in Thüringen. Modernisierung startet: „Denkmal gehört in die Mitt…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -584,7 +650,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-7",
+    "id": "news-12",
     "titel": "Starker Wettbewerb bei der Aus­schrei­bung für Wind an Land zum 1. November 2026",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -595,7 +661,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-8",
+    "id": "news-13",
     "titel": "Gesetz zur Optimierung und Absicherung des Ausbaus der Windenergie auf See",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
@@ -609,7 +675,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-9",
+    "id": "news-14",
     "titel": "Joint Statement",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -620,7 +686,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-10",
+    "id": "news-15",
     "titel": "Handelsbeziehungen diversifizieren und Wirtschaftssicherheit stärken – Staatssekretär Steffen beim Handelsrat in Brüssel",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -631,7 +697,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-11",
+    "id": "news-16",
     "titel": "Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -642,7 +708,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-12",
+    "id": "news-17",
     "titel": "Kulturbauten-Initiative: 29,26 Mio. Euro für Burg Hohnstein – Bund und Freistaat Sachsen sichern historisches Erbe",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -653,7 +719,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-13",
+    "id": "news-18",
     "titel": "Bundeskanzler Merz reist vom 29. bis 30. November nach Rom",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -664,7 +730,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-14",
+    "id": "news-19",
     "titel": "Strategiepapier Resilienz der Telekommunikationsnetze: Bundesnetzagentur veröffentlicht Fortschreibung",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -675,7 +741,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-15",
+    "id": "news-20",
     "titel": "„Europa muss die Systemfrage zu TikTok stellen“ – Staatsminister Weimer und Staatssekretär Pröll treiben Allianz für europäische Lösung wei…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -686,7 +752,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-16",
+    "id": "news-21",
     "titel": "Österreich und Deutschland verleihen erstmals gemeinsamen Lyrikpreis: Esther Kinsky und Ann Cotten ausgezeichnet",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -697,7 +763,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-17",
+    "id": "news-22",
     "titel": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -708,7 +774,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-18",
+    "id": "news-23",
     "titel": "25 Jahre deutsch-französisches Filmabkommen – Staatsminister Weimer: „Minitraité verleiht europäischer Filmkultur eigene Stimme auf interna…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -719,7 +785,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-19",
+    "id": "news-24",
     "titel": "1,5 Millionen Euro für den Sound von morgen – APPLAUS-Award 2026: Staatsminister Weimer stellt Deutsche Clubszene ins Rampenlicht",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -730,7 +796,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-20",
+    "id": "news-25",
     "titel": "Gesamtwirtschaftliche Bedeutung des Wohnungsmarkts",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -741,7 +807,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-21",
+    "id": "news-26",
     "titel": "Stärkung der Investitionsförderung in Algerien: Erfolgreiches EU-Twinning-Projekt abgeschlossen",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -752,7 +818,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-22",
+    "id": "news-27",
     "titel": "Im Fokus: Chips, Macht und Wettbewerbsfähigkeit: Europas Strategie für das globale Technologierennen",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -763,7 +829,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-23",
+    "id": "news-28",
     "titel": "Die wirtschaftliche Lage in Deutschland im November 20261",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -774,7 +840,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-24",
+    "id": "news-29",
     "titel": "BIP Nowcast für das vierte Quartal 2026",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -785,7 +851,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-25",
+    "id": "news-30",
     "titel": "Zwischen Energiekrise und KI-Boom: Die Weltwirtschaft im Stresstest",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -794,61 +860,6 @@ const NEWS = [
     "zusammenfassung": "Zwischen Energiekrise und KI-Boom: Die Weltwirtschaft im Stresstest",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2026/12/07-weltwirtschaft-im-stresstest.html",
     "gelesen": false
-  },
-  {
-    "id": "news-26",
-    "titel": "Industriekonferenz 2026: „Die industrielle Zukunft gestalten“",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "24.11.2026",
-    "tags": [],
-    "zusammenfassung": "Industriekonferenz 2026: „Die industrielle Zukunft gestalten“",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261124-industriekonferenz-2026.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-27",
-    "titel": "Verordnung zur Konkretisierung der Regelungen zur Anrechenbarkeit von Investitionen auf das Erreichen der Mindestinvestitionsschwellen bei…",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "24.11.2026",
-    "tags": [],
-    "zusammenfassung": "Verordnung zur Konkretisierung der Regelungen zur Anrechenbarkeit von Investitionen auf das Erreichen der Mindestinvestitionsschwellen bei Brennstoffwechselprojekten",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Service/Gesetzesvorhaben/2026/20261124-brennstoffwechselanrechnungsverordnung.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-28",
-    "titel": "Konjunkturschlaglicht",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "24.11.2026",
-    "tags": [],
-    "zusammenfassung": "Fortgesetzte Erholung im dritten Quartal",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2026/12/00-konjunkturschlaglicht.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-29",
-    "titel": "Aktueller Ausblick des Deutschen Wetterdienstes auf den Winter 2026/2027 in Deutschland",
-    "quelle": "Bundesnetzagentur",
-    "quelleColor": "#004B87",
-    "datum": "23.11.2026",
-    "tags": [],
-    "zusammenfassung": "Deutscher Wetterdienst erwartet einen vergleichsweise milden Winter in Deutschland",
-    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261123_DWD.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-30",
-    "titel": "Energiekostenvergleich für Pkw",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "23.11.2026",
-    "tags": [],
-    "zusammenfassung": "Energiekostenvergleich für Pkw",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Energie/2021-08-pkw-energiekostenvergleich.html",
-    "gelesen": true
   }
 ];
 
