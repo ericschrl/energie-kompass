@@ -525,7 +525,7 @@ const NEWS = [
     "titel": "E5/NATO/EU/Ukraine Statement on Today's Ukraine Peace and Security Consultation",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
-    "datum": "Gestern, 22:23",
+    "datum": "04.12.2026",
     "tags": [],
     "zusammenfassung": "Today, we joined a virtual meeting as part of ongoing efforts to end the war in Ukraine. National Security Advisors from France, Germany, Italy, Poland, and the United Kingdom, Ukrainian negotiators and senior representatives of the European Union and NATO, took part in talks with Special Envoy Steve Witkoff, Jared Ku…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/e5-nato-eu-ukraine-statement-on-today-s-ukraine-peace-and-security-consultation-2463910",
