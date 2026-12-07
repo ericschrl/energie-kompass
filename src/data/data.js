@@ -134,7 +134,7 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-9"
+      "news-11"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btp/21/21083.pdf#P.10051",
@@ -255,8 +255,8 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-5",
-      "news-15"
+      "news-7",
+      "news-17"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btd/21/077/2107734.pdf",
@@ -509,7 +509,7 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-5"
+      "news-7"
     ],
     "quelle": {
       "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260527_Agnes.html",
@@ -522,6 +522,28 @@ const GESETZE = [
 const NEWS = [
   {
     "id": "news-1",
+    "titel": "Entwicklung der Auftragseingänge im Verarbeitenden Gewerbe Berichtsmonat Oktober 2026",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Heute, 08:30",
+    "tags": [],
+    "zusammenfassung": "Entwicklung der Auftragseingänge im Verarbeitenden Gewerbe Berichtsmonat Oktober 2026",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/Verarbeitendes-Gewerbe/2026/20261207-entwicklung-verarbeitendes-gewerbe-okt.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-2",
+    "titel": "Mit industrieller KI neues Wachstum schaffen: Konferenz zu „Industrie neu denken – Vorsprung durch KI“",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Heute, 02:00",
+    "tags": [],
+    "zusammenfassung": "Mit industrieller KI neues Wachstum schaffen: Konferenz zu „Industrie neu denken – Vorsprung durch KI“",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261207-industrielle-ki-neues-wachstum-schaffen.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-3",
     "titel": "E5/NATO/EU/Ukraine Statement on Today's Ukraine Peace and Security Consultation",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -532,7 +554,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-2",
+    "id": "news-4",
     "titel": "Deutschland und Italien stärken gemeinsamen kulturellen Austausch – Weimer: „Wir bauen kulturelle Brücken zwischen unseren Ländern“",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -543,7 +565,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-3",
+    "id": "news-5",
     "titel": "Entwurf eines Gesetzes zur Änderung des Kraft-Wärme-Kopplungsge-setzes und zur Änderung weiterer energierechtlicher Vorschriften",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -554,7 +576,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-4",
+    "id": "news-6",
     "titel": "Pitch Night der Bundesregierung gibt Startups eine Bühne",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -565,7 +587,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-5",
+    "id": "news-7",
     "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes zur Gewährung eines Zuschusses zu den Übertragungsnetzkosten für die Jahre 2027 bis 2029",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
@@ -579,7 +601,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-6",
+    "id": "news-8",
     "titel": "Kinoprogramm- und Verleihprogrammpreise 2026 im Kölner Schauspiel verliehen – Staatsminister Weimer: „Garanten für die Vielfalt der Kinokul…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -590,7 +612,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-7",
+    "id": "news-9",
     "titel": "Bundesregierung beschließt Kraftstoffhöchstpreisgesetz und zugehörige Verordnung",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -601,7 +623,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-8",
+    "id": "news-10",
     "titel": "Öffentliche Beschaffung wird einfacher und schneller – Bundeskabinett beschließ Reform der Unterschwellenvergabeordnung",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -612,7 +634,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-9",
+    "id": "news-11",
     "titel": "Gesetz zur Änderung des Erneuerbare-Energien-Gesetzes und weiterer Vorschriften zur Umsetzung unionsrechtlicher Vorgaben im Stromsektor",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
@@ -626,7 +648,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-10",
+    "id": "news-12",
     "titel": "Verordnung zur Festlegung von Höchstpreisen für Kraftstoffe an öffentlichen Tankstellen",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -637,7 +659,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-11",
+    "id": "news-13",
     "titel": "Bundesregierung stärkt Realisierung von Windenergie auf See mit gezieltem Maßnahmenpaket",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -650,7 +672,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-12",
+    "id": "news-14",
     "titel": "Kulturbauten-Initiative: Staatsminister Weimer gibt Förderzusage für das Museum für Sepulkralkultur – Staatsminister Weimer „Essentieller T…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -661,7 +683,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-13",
+    "id": "news-15",
     "titel": "Kulturbauten-Initiative: Staatsminister Weimer besucht Kyffhäuser-Denkmal in Thüringen. Modernisierung startet: „Denkmal gehört in die Mitt…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -672,7 +694,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-14",
+    "id": "news-16",
     "titel": "Starker Wettbewerb bei der Aus­schrei­bung für Wind an Land zum 1. November 2026",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -683,7 +705,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-15",
+    "id": "news-17",
     "titel": "Gesetz zur Optimierung und Absicherung des Ausbaus der Windenergie auf See",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
@@ -697,7 +719,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-16",
+    "id": "news-18",
     "titel": "Joint Statement",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -708,7 +730,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-17",
+    "id": "news-19",
     "titel": "Handelsbeziehungen diversifizieren und Wirtschaftssicherheit stärken – Staatssekretär Steffen beim Handelsrat in Brüssel",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -719,7 +741,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-18",
+    "id": "news-20",
     "titel": "Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -730,7 +752,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-19",
+    "id": "news-21",
     "titel": "Kulturbauten-Initiative: 29,26 Mio. Euro für Burg Hohnstein – Bund und Freistaat Sachsen sichern historisches Erbe",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -741,7 +763,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-20",
+    "id": "news-22",
     "titel": "Bundeskanzler Merz reist vom 29. bis 30. November nach Rom",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -752,7 +774,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-21",
+    "id": "news-23",
     "titel": "Strategiepapier Resilienz der Telekommunikationsnetze: Bundesnetzagentur veröffentlicht Fortschreibung",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -763,7 +785,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-22",
+    "id": "news-24",
     "titel": "„Europa muss die Systemfrage zu TikTok stellen“ – Staatsminister Weimer und Staatssekretär Pröll treiben Allianz für europäische Lösung wei…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -774,7 +796,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-23",
+    "id": "news-25",
     "titel": "Österreich und Deutschland verleihen erstmals gemeinsamen Lyrikpreis: Esther Kinsky und Ann Cotten ausgezeichnet",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -785,7 +807,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-24",
+    "id": "news-26",
     "titel": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -796,7 +818,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-25",
+    "id": "news-27",
     "titel": "25 Jahre deutsch-französisches Filmabkommen – Staatsminister Weimer: „Minitraité verleiht europäischer Filmkultur eigene Stimme auf interna…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -807,7 +829,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-26",
+    "id": "news-28",
     "titel": "1,5 Millionen Euro für den Sound von morgen – APPLAUS-Award 2026: Staatsminister Weimer stellt Deutsche Clubszene ins Rampenlicht",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -818,7 +840,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-27",
+    "id": "news-29",
     "titel": "Gesamtwirtschaftliche Bedeutung des Wohnungsmarkts",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -829,7 +851,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-28",
+    "id": "news-30",
     "titel": "Stärkung der Investitionsförderung in Algerien: Erfolgreiches EU-Twinning-Projekt abgeschlossen",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -837,28 +859,6 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Stärkung der Investitionsförderung in Algerien: Erfolgreiches EU-Twinning-Projekt abgeschlossen",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2026/12/03-algerien-twinning-projekt.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-29",
-    "titel": "Im Fokus: Chips, Macht und Wettbewerbsfähigkeit: Europas Strategie für das globale Technologierennen",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "24.11.2026",
-    "tags": [],
-    "zusammenfassung": "Im Fokus: Chips, Macht und Wettbewerbsfähigkeit: Europas Strategie für das globale Technologierennen",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2026/12/01-chips.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-30",
-    "titel": "Die wirtschaftliche Lage in Deutschland im November 20261",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "24.11.2026",
-    "tags": [],
-    "zusammenfassung": "Die wirtschaftliche Lage in Deutschland im November 20261",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2026/12/05-wirtschaftliche-lage.html",
     "gelesen": false
   }
 ];
