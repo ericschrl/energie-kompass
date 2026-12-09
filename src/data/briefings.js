@@ -3,6 +3,425 @@
 const BRIEFINGS = {
   "all": [
     {
+      "date": "2026-12-09",
+      "title": "Energie-Kompass Briefing — 09.12.2026",
+      "sections": [
+        {
+          "heading": "Neu seit gestern",
+          "level": 2,
+          "blocks": []
+        },
+        {
+          "heading": "BMWE",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Statustagung Maritime Technologien 2026: Bundeswirtschaftsministerium setzt erfolgreiche Förderung für die maritime Wirtschaft fort",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261208-statustagung-maritime-technologien-2026.html"
+                },
+                {
+                  "text": " — Gestern, 12:00"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Entwicklung der Produktion im Produzierenden Gewerbe Berichtsmonat Oktober 2026",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/Produzierendes-Gewerbe/2026/20261208-entwicklung-produzierendes-gewerbe-okt.html"
+                },
+                {
+                  "text": " — Gestern, 08:00"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Entwicklung der Auftragseingänge im Verarbeitenden Gewerbe Berichtsmonat Oktober 2026",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/Verarbeitendes-Gewerbe/2026/20261207-entwicklung-verarbeitendes-gewerbe-okt.html"
+                },
+                {
+                  "text": " — 07.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Mit industrieller KI neues Wachstum schaffen: Konferenz zu „Industrie neu denken – Vorsprung durch KI“",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261207-industrielle-ki-neues-wachstum-schaffen.html"
+                },
+                {
+                  "text": " — 07.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Entwurf eines Gesetzes zur Änderung des Kraft-Wärme-Kopplungsgesetzes und zur Änderung weiterer energierechtlicher Vorschriften",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Service/Gesetzesvorhaben/2026/20261203-kwkg.html"
+                },
+                {
+                  "text": " — 03.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Pitch Night der Bundesregierung gibt Startups eine Bühne",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261203-pitch-night.html"
+                },
+                {
+                  "text": " — 03.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundesregierung beschließt Kraftstoffhöchstpreisgesetz und zugehörige Verordnung",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261202-kraftstoffhoechstpreisgesetz.html"
+                },
+                {
+                  "text": " — 02.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Öffentliche Beschaffung wird einfacher und schneller – Bundeskabinett beschließ Reform der Unterschwellenvergabeordnung",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261202-unterschwellenvergabeordnung.html"
+                },
+                {
+                  "text": " — 02.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Verordnung zur Festlegung von Höchstpreisen für Kraftstoffe an öffentlichen Tankstellen",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Service/Gesetzesvorhaben/2026/20261202-kraftstoffhoechstpreisgesetz.html"
+                },
+                {
+                  "text": " — 02.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundesregierung stärkt Realisierung von Windenergie auf See mit gezieltem Maßnahmenpaket",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261202-windenergie.html"
+                },
+                {
+                  "text": " — 02.12.2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Bundesnetzagentur",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundesnetzagentur hat erste Streitbeilegungsstelle für den Data Act zugelassen",
+                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261209_DataAct_.html"
+                },
+                {
+                  "text": " — Heute, 13:00"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Bundesregierung",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Deutscher Buchhandlungspreis geht in eine neue Runde: Eine Million Euro für unabhängige Buchhandlungen in Deutschland",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/deutscher-buchhandlungspreis-geht-in-eine-neue-runde-eine-million-euro-fuer-unabhaengige-buchhandlungen-in-deutschland-2463996"
+                },
+                {
+                  "text": " — 07.12.2026"
+                }
+              ],
+              "sub": "Der Deutsche Buchhandlungspreis wird auch im kommenden Jahr inhabergeführte Buchhandlungen gezielt stärken. Die Ausschreibung ist für Januar 2027 geplant, die Preisverleihung soll im Frühjahr stattfinden. Mit einem Gesamtvolumen von einer Million Euro würdigt der Bund den Beitrag von Buchhandlungen zum Erhalt einer vielfältigen Buchkultur. Künftig soll es jährliche Schwerpunkte geben, die sich an den aktuellen Herausforderungen und Zukunftsfragen der Buchbranche ausrichten. Dieses Mal werden gezielt der Beitrag von Buchhandlungen zur Leseförderung junger Menschen und ihre Bedeutung für die Versorgung vor Ort in den Blick genommen. Die neuen Preiskategorien sind vom Beauftragten der Bundesregierung für Kultur und Medien (BKM) entwickelt und mit den Partnern des Preises, dem Börsenverein des Deutschen Buchhandels und der Kurt Wolff Stiftung, erörtert worden. Unabhängige und inhabergeführte Buchhandlungen können sich 2027 für besondere Leistungen in folgenden vier Kategorien bewerben..."
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "E5/NATO/EU/Ukraine Statement on Today's Ukraine Peace and Security Consultation",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/e5-nato-eu-ukraine-statement-on-today-s-ukraine-peace-and-security-consultation-2463910"
+                },
+                {
+                  "text": " — 04.12.2026"
+                }
+              ],
+              "sub": "Today, we joined a virtual meeting as part of ongoing efforts to end the war in Ukraine. National Security Advisors from France, Germany, Italy, Poland, and the United Kingdom, Ukrainian negotiators and senior representatives of the European Union and NATO, took part in talks with Special Envoy Steve Witkoff, Jared Kushner, and General Alexus Grynkewich, Commander of U.S. European Command, representing the United States. We reviewed progress across the diplomatic, military, and economic lines of effort including on post-war security guarantees, which are essential to a comprehensive settlement of the war and will keep Ukraine secure, sovereign, and prosperous. We are fully aligned and fully prepared for peace talks with Russia to end the war in Ukraine. Talks should commence as soon as possible at the level of envoys from Ukraine and Russia as well as from the United States and Europe. Talks should cover all relevant questions in the framework of a structured, substantive agen..."
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Deutschland und Italien stärken gemeinsamen kulturellen Austausch – Weimer: „Wir bauen kulturelle Brücken zwischen unseren Ländern“",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/deutschland-und-italien-staerken-gemeinsamen-kulturellen-austausch-weimer-wir-bauen-kulturelle-bruecken-zwischen-unseren-laendern--2463714"
+                },
+                {
+                  "text": " — 03.12.2026"
+                }
+              ],
+              "sub": "Deutschland und Italien vertiefen ihre bereits enge kulturelle Zusammenarbeit. Neue gemeinsame Projekte stärken den Austausch beider Länder und machen deutsche und italienische Kultur für ein breites Publikum erlebbar. Goethes berühmte Italienreise (1786 – 1788) ist der thematische Schwerpunkt der Vorhaben. 1. Eröffnung der Sonderausstellung „Et in Arcadia ego - Goethe im Dialog mit Guercino, Raffael und Poerio“ In der Casa di Goethe in Rom wurde heute die Sonderausstellung „Et in Arcadia ego“ eröffnet, die bis zum 4. April 2027 zu sehen ist. Goethes Italienreise und seine intensive Auseinandersetzung mit der italienischen Kunst werden hier rekonstruiert und illustriert. Gemälde, Druckgrafiken, Skulpturen und historische Dokumente veranschaulichen die vielfältigen künstlerischen Beziehungen zwischen Deutschland und Italien. Als Symbol der Italienreise begrüßt die Besucherinnen und Besucher der nachgewebte Reisemantel Goethes. Der Mantel ist eine Leihgabe der Klassik Stiftung We..."
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Kinoprogramm- und Verleihprogrammpreise 2026 im Kölner Schauspiel verliehen – Staatsminister Weimer: „Garanten für die Vielfalt der Kinokultur“",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/kinoprogramm-und-verleihprogrammpreise-2026-im-koelner-schauspiel-verliehen-staatsminister-weimer-garanten-fuer-die-vielfalt-der-kinokultur--2463456"
+                },
+                {
+                  "text": " — 02.12.2026"
+                }
+              ],
+              "sub": "Im Schauspiel Köln wurden heute die Kinoprogramm- und Verleihprogrammpreise des Bundes verliehen. Kinos und Verleihfirmen aus dem gesamten Bundesgebiet wurden mit Preisgeldern von insgesamt rund zwei Millionen Euro für ihre herausragende Programmarbeit im Jahr 2025 geehrt. In Vertretung von Kulturstaatsminister Wolfram Weimer hat Gitta Connemann, Parlamentarische Staatssekretärin beim Bundesminister für Digitales und Staatsmodernisierung sowie Beauftragte der Bundesregierung für den Mittelstand, die Preise verliehen. Kulturstaatsminister Wolfram Weimer sagte vorab: „Als Brückenbauer zwischen Film und Publikum sind die unabhängigen Verleiher Garanten für die Vielfalt der Kinokultur. Sie sorgen dafür, dass die Leinwand Raum für Neues, Unerwartetes, Störendes und Inspirierendes bietet. Ihre maßgeschneiderten Kampagnen machen dem Publikum eine Produktion überhaupt erst bekannt und wecken so die Neugier auf den Filmstart. Die diesjährigen Preisträgerkinos wiederum bereiten diesen Filmen..."
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundeskanzler Merz reist vom 29. bis 30. November nach Rom",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-reist-vom-29-bis-30-november-nach-rom-2463004"
+                },
+                {
+                  "text": " — 27.11.2026"
+                }
+              ],
+              "sub": "Der stellvertretende Sprecher der Bundesregierung, Steffen Meyer, teilt mit:"
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "„Europa muss die Systemfrage zu TikTok stellen“ – Staatsminister Weimer und Staatssekretär Pröll treiben Allianz für europäische Lösung weiter voran",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/-europa-muss-die-systemfrage-zu-tiktok-stellen-staatsminister-weimer-und-staatssekretaer-proell-treiben-allianz-fuer-europaeische-loesung-weiter-voran-2462676"
+                },
+                {
+                  "text": " — 26.11.2026"
+                }
+              ],
+              "sub": "Kultur- und Medienstaatsminister, Wolfram Weimer, und Österreichs Staatssekretär für Digitalisierung, Alexander Pröll, haben heute bei einem gemeinsamen Treffen im Bundeskanzleramt in Wien ihre Initiative „TikTok europäisch denken“ bekräftigt. Ziel ist eine europäische Eigentümerstruktur für das Europageschäft von TikTok und europäische Verantwortung für die zentrale technologische Infrastruktur – vom Empfehlungsalgorithmus bis zum Datenzugriff. TikTok erreicht in Europa rund 200 Millionen Menschen, etwa ein Drittel der Bevölkerung in Deutschland und Österreich nutzt die Plattform. Damit ist TikTok ein zentraler Ort der öffentlichen Meinungsbildung – vor allem für junge Menschen. Staatsminister Wolfram Weimer: „Jetzt ist Europa am Zug. Unser Ziel ist es, gemeinsam mit weiteren europäischen Partnern die Systemfrage zu TikTok zu stellen. Wir haben es bei TikTok mit grundlegenden sicherheitspolitischen Risiken für Europa zu tun, die wir viel zu lange unterschätzt haben und es teilweis..."
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Österreich und Deutschland verleihen erstmals gemeinsamen Lyrikpreis: Esther Kinsky und Ann Cotten ausgezeichnet",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/oesterreich-und-deutschland-verleihen-erstmals-gemeinsamen-lyrikpreis-esther-kinsky-und-ann-cotten-ausgezeichnet-2462544"
+                },
+                {
+                  "text": " — 25.11.2026"
+                }
+              ],
+              "sub": "Anlässlich des 100. Geburtstags von Ingeborg Bachmann haben Österreich und Deutschland den Österreichisch-Deutschen Lyrikpreis ins Leben gerufen. Die beiden Preisträgerinnen Esther Kinsky und Ann Cotten wurden heute im Rahmen der Buch Wien ausgezeichnet. Der gemeinsam vom österreichischen Staatssekretär für Auslandskultur, Sepp Schellhorn, und dem deutschen Staatsminister für Kultur und Medien, Wolfram Weimer, initiierte Preis ist mit jeweils 15.000 Euro dotiert und würdigt herausragende deutschsprachige Gegenwartslyrik. Ausgezeichnet werden Esther Kinsky für ihren Gedichtband „Heim.Statt“ (2025) und Ann Cotten für „Poller. Idyllen“ (2026). Beide Autorinnen bewegen sich in ihren Werken zwischen unterschiedlichen Sprachen, poetischen Traditionen und Kulturräumen – wie Ingeborg Bachmann, deren literarisches Schaffen von der Auseinandersetzung mit Sprache und ihren Grenzen geprägt war. Staatssekretär Schellhorn: „Künstliche Intelligenz hat uns die Verantwortung für das Geschriebene n..."
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "25 Jahre deutsch-französisches Filmabkommen – Staatsminister Weimer: „Minitraité verleiht europäischer Filmkultur eigene Stimme auf internationaler Festivalbühne“",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/25-jahre-deutsch-franzoesisches-filmabkommen-staatsminister-weimer-minitrait%C3%A9-verleiht-europaeischer-filmkultur-eigene-stimme-auf-internationaler-festivalbuehne--2462394"
+                },
+                {
+                  "text": " — 24.11.2026"
+                }
+              ],
+              "sub": "Ein ‚kleines Abkommen‘ feiert große Erfolgsgeschichte: Mit einem Festakt im Roten Rathaus von Berlin würdigen Vertreterinnen und Vertreter der Bundesregierung, der Berliner Senatskanzlei und der Filmbranche aus Frankreich und Deutschland heute Abend das 25. Jubiläum des deutsch-französischen Filmabkommens Minitraité. Die gemeinsame Koproduktionsförderung ist seit 2001 einer der Grundpfeiler der Kulturbeziehungen zwischen Deutschland und Frankreich. Viele der geförderten Filme feiern ihre Premiere auf den bedeutendsten Filmfestivals der Welt und konkurrieren dort regelmäßig um höchste Auszeichnungen. Im Jubiläumsjahr 2026 waren Minitraité-Filme besonders erfolgreich: Valeska Grisebachs multilateral produzierter Film „Das geträumte Abenteuer“ erhielt bei den 79. Internationalen Filmfestspielen von Cannes den Preis der Jury, Andrei Zvyagintsevs „Minotaurus“ den Grand Prix. Beide Filme sind zudem für einen Oscar in der Kategorie ‚Bester Internationaler Film‘ nominiert. Kulturstaatsmin..."
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "1,5 Millionen Euro für den Sound von morgen – APPLAUS-Award 2026: Staatsminister Weimer stellt Deutsche Clubszene ins Rampenlicht",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/1-5-millionen-euro-fuer-den-sound-von-morgen-applaus-award-2026-staatsminister-weimer-stellt-deutsche-clubszene-ins-rampenlicht-2462386"
+                },
+                {
+                  "text": " — 24.11.2026"
+                }
+              ],
+              "sub": "Kulturstaatminister Wolfram Weimer hat heute in Potsdam die APPLAUS-Awards 2026 an Musikclubs und Veranstaltungsreihen verliehen. Die Auszeichnung würdigt kleine und mittlere Livemusikspielstätten sowie Veranstaltungsreihen in den Bereichen Popularmusik und Jazz für ihr herausragende Arbeit in der unabhängigen Livemusikkultur. Insgesamt wurden 80 Preisträgerinnen und Preisträger aus allen Bundesländern mit Preisgeldern in Höhe von insgesamt 1,5 Millionen Euro ausgezeichnet. Staatsminister Weimer: „Livemusik-Spielstätten sind wichtige Treffpunkte unserer Gesellschaft und zugleich Kulturförderer, Talentscouts und regionale Wirtschaftsunternehmen. Vor allem aber sind Sie essentiell für die musikalische Vielfalt in unserem Land: Sie schaffen die Bühne für Neues, für Nischiges, für Ideen, die vielleicht morgen schon die große Konzerthalle füllen. Sie bieten Raum für künstlerische Experimente und bringen unterschiedliche Menschen für ein einzigartiges Erlebnis zusammen. Umso mehr freue i..."
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Erklärung von Bundeskanzler Friedrich Merz zum Mehrjährigen Finanzrahmen 2028-2034",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/erklaerung-von-bundeskanzler-friedrich-merz-zum-mehrjaehrigen-finanzrahmen-2028-2034-2462246"
+                },
+                {
+                  "text": " — 21.11.2026"
+                }
+              ],
+              "sub": "Seit Beginn der Verhandlungen vor mehr als einem Jahr setzt sich Deutschland für einen modernisierten, realistischen und bezahlbaren Haushalt für die Europäische Union ein. Es liegt in unserer gemeinsamen Verantwortung, hierfür jetzt die Weichen zu stellen. Für ein handlungsfähiges Europa, nach innen wie nach außen. Der nächste Mehrjährige Finanzrahmen wird das Fundament sein, auf dem die EU als souveräner globaler Akteur handlungsfähig in einer zunehmend unsicheren und komplexen Welt steht. Der neue Mehrjährige Finanzrahmen muss unsere Prioritäten spiegeln: Wir wollen die Wettbewerbsfähigkeit und die Sicherheits- und Verteidigungsfähigkeit stärken. Grundlage dieser Stärke ist die Rechtsstaatlichkeit, an der sich alles bemisst. Mein Dank gilt dem Präsidenten des Europäischen Rates, dass er diese komplexen und herausfordernden Verhandlungen mit Pragmatismus und Engagement auf einen Abschluss noch in 2026 zusteuert. Der jetzt vorliegende Vorschlag ist ein erster Schritt, das Volume..."
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Nach Beitritt Spaniens: Europäisierung von ARTE entschlossen voranbringen – Staatsminister Weimer: „Eine Blaupause für weitere europäische Senderzusammenarbeit\"",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/nach-beitritt-spaniens-europaeisierung-von-arte-entschlossen-voranbringen-staatsminister-weimer-eine-blaupause-fuer-weitere-europaeische-senderzusammenarbeit--2462244"
+                },
+                {
+                  "text": " — 21.11.2026"
+                }
+              ],
+              "sub": "Staatsminister Wolfram Weimer hat gemeinsam mit dem spanischen Kulturminister, Ernest Urtasun, und der französischen Kulturministerin, Catherine Pégard, die Europäisierung von ARTE in Spanien im Kreise der europäischen Kultur- und Medienministerinnen und -minister vorgestellt. ARTE und der spanische öffentlich-rechtliche Medienanbieter, Radio Televisión Espanola (RTVE), hatten Ende September eine neue bilaterale Kooperationsvereinbarung geschlossen. Damit wird das Angebot von ARTE für ein spanisches Publikum geöffnet. Inhalte des europäischen Kulturkanals ARTE können demnach künftig über einen eigenen ARTE-Bereich in der Video-on-Demand-Plattform „RTVE Play\" geschaut werden. Durch Untertitelung und Synchronisierung soll das spanische Publikum einen leichteren Zugang zu einer Auswahl europäischer Produktionen haben. „Mit dieser Europäisierung tragen wir gemeinsam ganz wesentlich zur Gestaltung einer sachlich demokratischen Debatte bei\", sagte Staatminister Weimer an Rande des Rates ..."
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundeskanzler Friedrich Merz zur Erklärung der dänischen Ministerpräsidentin Mette Frederiksen",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-friedrich-merz-zur-erklaerung-der-daenischen-ministerpraesidentin-mette-frederiksen-2462242"
+                },
+                {
+                  "text": " — 20.11.2026"
+                }
+              ],
+              "sub": "Unsere dänischen Freunde haben heute einen versuchten Anschlag auf einen US-amerikanisch-ukrainischen Staatsangehörigen in Dänemark den russischen Sicherheitsbehörden zugeordnet. Wir stehen solidarisch an der Seite Dänemarks. Wir werden jeden Versuch Russlands unterbinden, Europa durch Attentate, Anschläge oder Sabotageakte einzuschüchtern. Unsere Unterstützung der Ukraine ist unerschütterlich. Höflichkeitsübersetzung: Federal Chancellor Friedrich Merz on the statement by Danish Prime Minister Mette Frederiksen Today, our Danish friends attributed an attempted attack on a U.S.-Ukrainian citizen in Denmark to the Russian security authorities. We stand in solidarity with Denmark. We will prevent any Russian attempt to intimidate Europe through assassinations, attacks, or acts of sabotage. Our support for Ukraine is unwavering."
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundeskanzler Merz empfängt den Emir von Katar: 15 Milliarden Euro Investitionen in Deutschland",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-empfaengt-den-emir-von-katar-15-milliarden-euro-investitionen-in-deutschland-2462194"
+                },
+                {
+                  "text": " — 20.11.2026"
+                }
+              ],
+              "sub": "Bundeskanzler Friedrich Merz hat heute den Emir von Katar, Scheich Tamim bin Hamad Al Thani, anlässlich seines Staatsbesuchs in Deutschland im Bundeskanzleramt empfangen. Zentrales Ergebnis des Treffens ist eine gemeinsame Erklärung, in der Katar Investitionen in Höhe von 15 Milliarden Euro in Deutschland in den nächsten fünf Jahren ankündigt. Mit den Investitionen sollen das Wachstum deutscher Unternehmen gefördert und ihre Wettbewerbsfähigkeit auf den globalen Märkten gestärkt werden – insbesondere in Schlüsselindustrien und im Rüstungsbereich. Darüber hinaus vereinbarten der Bundeskanzler und der Emir weitere Absichtserklärungen und Kooperationen. Deutschland und Katar werden bei Sicherheit und Verteidigung enger zusammenarbeiten – mit Kooperationen in der Verteidigungsindustrie sowie einem besseren Austausch der Sicherheitsbehörden zur Gefahrenabwehr, beispielsweise im Cyberraum. Der Bundeskanzler und der Emir betonten die guten Verbindungen beider Länder und den strategisch..."
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "14 EU-Staaten schließen sich deutscher Initiative zum Schutz des digitalen Raums an – Staatsminister Weimer: „Starkes Urheberrecht und Jugendmedienschutz haben höchste Priorität.“",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/14-eu-staaten-schliessen-sich-deutscher-initiative-zum-schutz-des-digitalen-raums-an-staatsminister-weimer-starkes-urheberrecht-und-jugendmedienschutz-haben-hoechste-prioritaet--2462122"
+                },
+                {
+                  "text": " — 20.11.2026"
+                }
+              ],
+              "sub": "Kulturstaatsminister Wolfram Weimer hat sich heute beim Rat der Europäischen Union für Bildung, Jugend, Sport und Kultur in Brüssel als Vertreter Deutschlands mit den europäischen Kultur- und Medienministerinnen und -ministern über die Stärkung des Urheberrechts und den Schutz junger Menschen im digitalen Raum ausgetauscht. Von deutscher Seite angestoßen, haben sich vierzehn weitere Mitgliedstaaten, darunter Frankreich, Polen und Spanien, an die Europäische Kommission gewandt, so bald wie möglich einen Legislativvorschlag zur Stärkung des Urheberrechts im KI-Zeitalter vorzulegen. Die „Gezielte Initiative für eine besseres urheberrechtliches Umfeld für Kreativität und Innovation in Europa“ der EU-Kommission ist ein entscheidender und wichtiger Schritt hin zu einem europäischen Regulierungsrahmen. Dieser müsse Kreativen im Zeitalter von KI den notwendigen Schutz bieten und gleichzeitig KI-Unternehmen nachhaltige Innovation durch rechtmäßigen Zugang zu geschützten Inhalten ermöglichen..."
+            }
+          ]
+        },
+        {
+          "heading": "Anstehende Termine",
+          "level": 2,
+          "blocks": [
+            {
+              "kind": "note",
+              "spans": [
+                {
+                  "text": "Keine bekannten Termine. Manuelle Termine in pipeline/curated/termine.manual.json pflegen."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Gesetzgebungs-Tracker (Stand)",
+          "level": 2,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "EEG (eeg-2024): Phase „1. Lesung\" — nächster Schritt: Weitere Beratung im federführenden Ausschuss"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Netzpaket (netzpaket): Phase „Ausschuss\" — nächster Schritt: Beratung in den Ausschüssen"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "GebMoG (gmodg): Phase „1. Lesung\" — nächster Schritt: Zuleitung an Bundestag, 1. Lesung steht aus"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "V2G (bidirektional): Phase „Referenten-entwurf\" — nächster Schritt: Kein terminierter nächster Schritt"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Netzentgelte (netzentgelte): Phase „Referenten-entwurf\" — nächster Schritt: BNetzA-Konsultation zur Netzentgeltsystematik läuft"
+                }
+              ]
+            },
+            {
+              "kind": "note",
+              "spans": [
+                {
+                  "text": "Automatisch generiert von der Energie-Kompass-Pipeline. Alle Meldungen mit Quellenlink;"
+                }
+              ]
+            },
+            {
+              "kind": "note",
+              "spans": [
+                {
+                  "text": "amtliche Quellen gemäß Quellenangabe (z. B. Bundesnetzagentur, BMWE)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-08",
       "title": "Energie-Kompass Briefing — 08.12.2026",
       "sections": [
@@ -9932,408 +10351,6 @@ const BRIEFINGS = {
                 }
               ]
             },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Neuabgrenzung der GRW-Regionalfördergebiete ab 2028: Gutachten liefert wichtige Grundlage für Abstimmungen zwischen Bund und Ländern",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261106-neuabgrenzung-grw-regionalfoerdergebiete.html"
-                },
-                {
-                  "text": " — 06.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Entwicklung der Produktion im Produzierenden Gewerbe - Berichtsmonat September 2026",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/Produzierendes-Gewerbe/2026/20261106-entwicklung-produzierendes-gewerbe-sept.html"
-                },
-                {
-                  "text": " — 06.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Branchenempfehlungen zur Stärkung von Wettbewerbsfähigkeit und Resilienz – Sozialpartner legen der Bundesregierung Ergebnispapiere vor",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261106-staerkung-von-wettbewerbsfaehigkeit.html"
-                },
-                {
-                  "text": " — 06.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Entwicklung der Auftragseingänge im Verarbeitenden Gewerbe Berichtsmonat September 2026",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/Verarbeitendes-Gewerbe/2026/20261105-entwicklung-verarbeitendes-gewerbe-sep.html"
-                },
-                {
-                  "text": " — 05.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "EU-Strategie für Nachhaltigen Tourismus veröffentlicht: Wettbewerb stärken und weiter Bürokratie abbauen",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261104-eu-strategie-nachhaltiger-tourismus.html"
-                },
-                {
-                  "text": " — 04.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Bundesministerin für Wirtschaft und Energie Katherina Reiche zu den ersten Ausschreibungsergebnissen für neue Gaskraftwerke und Langzeitkapazitäten nach dem Strom-Versorgungssicherheits- und Kapazitätsgesetz (StromVKG)",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261103-zitat-reiche-ausschreibungen-stromvkg.html"
-                },
-                {
-                  "text": " — 03.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Bundeswirtschaftsministerin Reiche besucht die ADIPEC in Abu Dhabi (VAE)",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261102-reiche-besucht-adipec.html"
-                },
-                {
-                  "text": " — 02.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "EU und Kanada bauen Handelsbeziehungen mit einem Abkommen zu digitalem Handel aus",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261102-eu-kanada-abkommen-digitaler-handel.html"
-                },
-                {
-                  "text": " — 02.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Staatssekretär Wetzel beim Energierat in Luxemburg: Sichere Energieversorgung im Winter und bezahlbare Netzentgelte für die Industrie",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/10/20261030-wetzel-bei-energierat-in-luxemburg.html"
-                },
-                {
-                  "text": " — 30.10.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Deutschland und Südkorea erneuern den energiepolitischen Dialog",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/10/20261030-deutschland-suedkorea-energiepolit-dialog.html"
-                },
-                {
-                  "text": " — 30.10.2026"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Bundesnetzagentur",
-          "level": 3,
-          "blocks": [
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "03.11.2026 - Ausschreibungen Biomasse-Anlagen",
-                  "href": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Biomasse/Okt2026/artikel.html"
-                },
-                {
-                  "text": " — heute eingesammelt"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "03.11.2026 - Solar Aufdach: Gebotstermin",
-                  "href": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Solaranlagen2/Okt2026/artikel.html"
-                },
-                {
-                  "text": " — heute eingesammelt"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Verschiebung der Entscheidung zum WACC Gas",
-                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261105_WACC_Gas.html"
-                },
-                {
-                  "text": " — 05.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Ergebnisse der Ausschreibungen für Aufdach-Solaranlagen und Biomasseanlagen zum 1. Oktober 2026",
-                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261103_Solar2_Biomasse.html"
-                },
-                {
-                  "text": " — 03.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "StromVKG - Ergebnisse der ersten Ausschreibung für Langzeitkapazitäten",
-                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261103_StromVKG.html"
-                },
-                {
-                  "text": " — 03.11.2026"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Bundesregierung",
-          "level": 3,
-          "blocks": [
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Bundeskanzler Merz nimmt am Treffen der Europäischen Politischen Gemeinschaft (EPG) in Dublin teil",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-nimmt-am-treffen-der-europaeischen-politischen-gemeinschaft-epg-in-dublin-teil-2460230"
-                },
-                {
-                  "text": " — 06.11.2026"
-                }
-              ],
-              "sub": "Der Sprecher der Bundesregierung, Stefan Kornelius, teilt mit:"
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Bundeskanzler Merz empfängt den ungarischen Ministerpräsidenten Magyar",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-empfaengt-den-ungarischen-ministerpraesidenten-magyar-2460242"
-                },
-                {
-                  "text": " — 06.11.2026"
-                }
-              ],
-              "sub": "Der Sprecher der Bundesregierung, Stefan Kornelius, teilt mit:"
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "37 Jahre Mauerfall - Staatsminister Weimer: „Ein kritisches, wissenschaftlich fundiertes Geschichtsbewusstsein ist heute wichtiger denn je“",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/37-jahre-mauerfall-staatsminister-weimer-ein-kritisches-wissenschaftlich-fundiertes-geschichtsbewusstsein-ist-heute-wichtiger-denn-je--2460176"
-                },
-                {
-                  "text": " — 06.11.2026"
-                }
-              ],
-              "sub": "Zum 37. Jahrestag des Mauerfalls warnt Staatsminister für Kultur und Medien, Wolfram Weimer, vor Geschichtsrevisionismus und einer Verklärung der SED-Diktatur. Wer heute die DDR verkläre, erliege populistischen Vereinfachungen und verhöhne die Opfer. Staatsminister Weimer: „Fast drei Jahrzehnte lang war die Berliner Mauer das sichtbarste Symbol der brutalen Grenze mitten durch Deutschland und der Unfreiheit in der DDR. Ihre friedliche Überwindung hatte welthistorische Bedeutung und ermöglichte die Wiedervereinigung Deutschlands am 3. Oktober 1990. Die Schreckensszenarien des Kalten Krieges gehörten wenige Jahre später der Vergangenheit an.“ Staatsminister Weimer weiter: „Wir verdanken den Mauerfall den mutigen Menschen, die während der Friedlichen Revolution im Herbst 1989 in zahlreichen Städten der DDR für Freiheit, Demokratie und Menschenrechte auf die Straße gingen. In einer Zeit, in der autoritäre Ideen und politische Verlockungen wieder an Einfluss gewinnen, dürfen wir nicht ..."
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Staatsminister Weimer zum Gedenken an die Novemberpogrome: „Kein Platz für Antisemitismus -jüdisches Leben muss selbstverständlich und sicher sein“",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/staatsminister-weimer-zum-gedenken-an-die-novemberpogrome-kein-platz-fuer-antisemitismus-juedisches-leben-muss-selbstverstaendlich-und-sicher-sein--2460162"
-                },
-                {
-                  "text": " — 06.11.2026"
-                }
-              ],
-              "sub": "Staatsminister für Kultur und Medien, Wolfram Weimer, mahnt zum Jahrestag der Reichspogromnacht, das Erinnern an den 9. November 1938 sei kein Blick in die Vergangenheit, sondern Verpflichtung für Gegenwart und Zukunft. Antisemitismus und Hass dürften keinen Platz in unserer Gesellschaft haben. Staatsminister Weimer erklärte: „Die Novemberpogrome waren kein spontaner Ausbruch von Gewalt. Sie waren ein staatlich organisierter und gelenkter Terror, initiiert von einem Regime, das jüdische Menschen systematisch entrechtete, ausgrenzte und schließlich vernichten wollte. Zugleich offenbarten sie das Versagen einer Gesellschaft, in der zu viele schwiegen, wegschauten oder die Verbrechen unterstützten. Das Gedenken an den 9. November 1938 ist deshalb weit mehr als ein Blick in die Vergangenheit. Es verpflichtet uns für unsere Gegenwart und Zukunft. Gerade angesichts des zunehmenden Antisemitismus dürfen wir nicht vergessen, wohin Ausgrenzung, Menschenfeindlichkeit und Gleichgültigkeit fü..."
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Wiedereröffnung des Dokumentationszentrums Reichsparteitagsgelände in Nürnberg – Staatsminister Weimer: „Nürnberg zeigt, was es bedeutet, Verantwortung für die Vergangenheit zu übernehmen.“",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/wiedereroeffnung-des-dokumentationszentrums-reichsparteitagsgelaende-in-nuernberg-staatsminister-weimer-nuernberg-zeigt-was-es-bedeutet-verantwortung-fuer-die-vergangenheit-zu-uebernehmen--2459812"
-                },
-                {
-                  "text": " — 04.11.2026"
-                }
-              ],
-              "sub": "Im Rahmen einer Festveranstaltung wurde heute in Nürnberg das Dokumentationszentrum Reichsparteitagsgelände wiedereröffnet. Dabei wurde die neue Dauerausstellung „Nürnberg und die Reichsparteitage“ erstmals vorgestellt, die die Geschichte des Geländes multimedial und innovativ vermittelt. Anwesend waren unter anderem Christian Wulff, Bundespräsident a. D., Joachim Hermann, der Bayerische Staatsminister des Innern, für Sport und Integration sowie Oberbürgermeister Marcus König und Maria Bering, Stellvertretende Amtschefin des Beauftragten der Bundesregierung für Kultur und Medien (BKM), in Vertretung für Kulturstaatsminister Wolfram Weimer. Staatsminister Wolfram Weimer: „Das ehemalige Reichsparteitagsgelände ist ein Ort von besonderer historischer Bedeutung und eine eindringliche Mahnung an die Verbrechen des Nationalsozialismus. Die neue Ausstellung des Dokumentationszentrums setzt sich auf innovative Weise mit der propagandistischen Inszenierung des NS-Regimes auseinander sowie ..."
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Mendelssohn-Haus in Leipzig erhält 225.000 Euro für neue Dauerausstellung – Staatsminister Weimer: „Ein wertvolles Stück unseres musikalischen Erbes lebendig halten“",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/mendelssohn-haus-in-leipzig-erhaelt-225-000-euro-fuer-neue-dauerausstellung-staatsminister-weimer-ein-wertvolles-stueck-unseres-musikalischen-erbes-lebendig-halten--2459772"
-                },
-                {
-                  "text": " — 04.11.2026"
-                }
-              ],
-              "sub": "Anlässlich des heutigen Todestages von Felix Mendelssohn-Bartholdy freut sich der Beauftragte der Bundesregierung für Kultur und Medien, das Mendelssohn-Haus in Leipzig mit 225.000 Euro für die Modernisierung und Digitalisierung seiner Dauerausstellung zu unterstützen. Diese soll zum Festjahr 2027 fertiggestellt werden. Dann feiert das Mendelssohn-Haus sein 30-jähriges Bestehen und erinnert zugleich an den 100. Geburtstag seines Gründers Kurt Masur. Dazu erklärt Staatsminister Weimer: „Mit der Erneuerung der Dauerausstellung des Mendelssohn-Hauses halten wir ein wertvolles Stück unseres musikalischen Erbes lebendig und machen es in der Musikstadt Leipzig erfahrbar. Ich freue mich besonders auf die digitalen Angebote, etwa die Erweiterung des virtuellen Orchesters, in dem Besucher selbst den Taktstock übernehmen können. Zugleich ist es gerade in Zeiten erstarkenden Rechtsextremismus wichtig, auch die antisemitische Verunglimpfung Mendelssohns und die Schattenseiten seiner Rezepti..."
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Sitzung des Nationalen Sicherheitsrates im November 2026",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/sitzung-des-nationalen-sicherheitsrates-im-november-2026-2459662"
-                },
-                {
-                  "text": " — 03.11.2026"
-                }
-              ],
-              "sub": "Der Sprecher der Bundesregierung, Stefan Kornelius, teilt mit:"
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Staatsminister Weimer fördert Kampnagel-Umbau mit bis zu 60 Millionen Euro: „Was in Kampnagel passiert, ist wirklich Weltklasse“",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/staatsminister-weimer-foerdert-kampnagel-umbau-mit-bis-zu-60-millionen-euro-was-in-kampnagel-passiert-ist-wirklich-weltklasse--2459336"
-                },
-                {
-                  "text": " — 30.10.2026"
-                }
-              ],
-              "sub": "Kulturstaatsminister Wolfram Weimer nahm heute am offiziellen Spatenstich für die Erweiterung und Sanierung des Internationalen Produktionshauses Kampnagel in Hamburg teil. BKM unterstützt die Baumaßnahmen mit bis zu 60 Millionen Euro Fördermitteln. Kulturstaatsminister Weimer: „Kampnagel ist das größte Zuwendungsbauvorhaben meines Hauses dieses Jahr. Und das ist auch besonders verdient, denn dieser Ort hat über viele Jahre hinweg Herausragendes geleistet, aus einer Haltung der Widerständigkeit heraus, auch gegen die Politik. Dadurch ist große Kunst entstanden. Kampnagel ist weitaus mehr als ein Leuchtturm der freien und kulturellen Szene. Was hier passiert, ist wirklich Weltklasse. Deshalb freue ich mich sehr, dass BKM dieses wichtige Vorhaben mit 60 Millionen Euro unterstützt und das Bauvorhaben nun startet.“ In Zusammenarbeit mit dem Pariser Architekturbüro Lacaton & Vassal sollen die Maschinenfabrikhallen umfangreich modernisiert, erweitert und an steigende Bedarfe angepasst ..."
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Besuch des Staatspräsidenten Litauens, Gitanas Nausėda, in Berlin",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/besuch-des-staatspraesidenten-litauens-gitanas-naus%C4%97da-in-berlin-2459338"
-                },
-                {
-                  "text": " — 30.10.2026"
-                }
-              ],
-              "sub": "Der stellvertretende Sprecher der Bundesregierung, Sebastian Hille, teilt mit:"
-            }
-          ]
-        },
-        {
-          "heading": "Anstehende Termine",
-          "level": 2,
-          "blocks": [
-            {
-              "kind": "note",
-              "spans": [
-                {
-                  "text": "Keine bekannten Termine. Manuelle Termine in pipeline/curated/termine.manual.json pflegen."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Gesetzgebungs-Tracker (Stand)",
-          "level": 2,
-          "blocks": [
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "EEG (eeg-2024): Phase „1. Lesung\" — nächster Schritt: Weitere Beratung im federführenden Ausschuss"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Netzpaket (netzpaket): Phase „Ausschuss\" — nächster Schritt: Beratung in den Ausschüssen"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "GebMoG (gmodg): Phase „1. Lesung\" — nächster Schritt: Zuleitung an Bundestag, 1. Lesung steht aus"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "V2G (bidirektional): Phase „Referenten-entwurf\" — nächster Schritt: Kein terminierter nächster Schritt"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Netzentgelte (netzentgelte): Phase „Referenten-entwurf\" — nächster Schritt: BNetzA-Konsultation zur Netzentgeltsystematik läuft"
-                }
-              ]
-            },
-            {
-              "kind": "note",
-              "spans": [
-                {
-                  "text": "Automatisch generiert von der Energie-Kompass-Pipeline. Alle Meldungen mit Quellenlink;"
-                }
-              ]
-            },
-            {
-              "kind": "note",
-              "spans": [
-                {
-                  "text": "amtliche Quellen gemäß Quellenangabe (z. B. Bundesnetzagentur, BMWE)."
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-08",
-      "title": "Energie-Kompass Briefing — 08.11.2026",
-      "sections": [
-        {
-          "heading": "Neu seit gestern",
-          "level": 2,
-          "blocks": []
-        },
-        {
-          "heading": "BMWE",
-          "level": 3,
-          "blocks": [
             {
               "kind": "bullet",
               "spans": [
