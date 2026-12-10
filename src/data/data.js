@@ -134,7 +134,8 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-15"
+      "news-6",
+      "news-23"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btp/21/21083.pdf#P.10051",
@@ -255,8 +256,10 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-11",
-      "news-21"
+      "news-3",
+      "news-4",
+      "news-19",
+      "news-29"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btd/21/077/2107734.pdf",
@@ -509,7 +512,9 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-11"
+      "news-3",
+      "news-8",
+      "news-19"
     ],
     "quelle": {
       "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260527_Agnes.html",
@@ -522,39 +527,136 @@ const GESETZE = [
 const NEWS = [
   {
     "id": "news-1",
-    "titel": "Bundesnetzagentur hat erste Streitbeilegungsstelle für den Data Act zugelassen",
+    "titel": "Kulturbauten-Initiative: 50 Millionen Euro für den Erhalt des kulturellen Erbes – Staatsminister Weimer: „Denkmäler sind das Gedächtnis uns…",
+    "quelle": "Bundesregierung",
+    "quelleColor": "#444",
+    "datum": "Heute, 18:16",
+    "tags": [],
+    "zusammenfassung": "Rund 50 Millionen Euro stellt der Bund für die 15. Auflage des Denkmalschutz-Sonderprogramms bereit. Die Fördermittel kommen zahlreichen dringend erforderlichen Sanierungsmaßnahmen an kulturell bedeutsamen Denkmälern und historischen Orgeln in ganz Deutschland zugute. Die Vorhabenauswahl erfolgte durch den Haushaltsau…",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/kulturbauten-initiative-50-millionen-euro-fuer-den-erhalt-des-kulturellen-erbes-staatsminister-weimer-denkmaeler-sind-das-gedaechtnis-unserer-nation--2465958",
+    "gelesen": false
+  },
+  {
+    "id": "news-2",
+    "titel": "Bundeskanzler Merz zur Verschiebung des Europäischen Rates:",
+    "quelle": "Bundesregierung",
+    "quelleColor": "#444",
+    "datum": "Heute, 13:55",
+    "tags": [],
+    "zusammenfassung": "„Ich bedauere die Verschiebung des Europäischen Rates. Wir werden jetzt im neuen Jahr zu einem guten Abschluss kommen, da bin ich mir sicher. Unser Ziel bleibt ein modernisierter, realistischer und bezahlbarer Haushalt – dafür setze ich mich ein. Dieser Haushalt muss Europa souverän, wettbewerbsfähig und sicher machen…",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-zur-verschiebung-des-europaeischen-rates--2464676",
+    "gelesen": false
+  },
+  {
+    "id": "news-3",
+    "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Was…",
+    "quelle": "Bundestag DIP",
+    "quelleColor": "#3f6e8c",
+    "datum": "Heute, 13:16",
+    "tags": [
+      "eeg",
+      "netz"
+    ],
+    "zusammenfassung": "Beschlussempfehlung liegt vor — Umsetzung EU-rechtlicher Vorgaben betr. Wasserstoff- und Erdgasinfrastrukturen, u.a. Regelungen zur Netzentwicklungsplanung Gas und Wasserstoff, Einführung einer Netzentwicklungsplanung für Wasserstoffverteilernetze sowie von Planungsinstrumenten für die Transformation der Gasnetze auf…",
+    "link": "https://dip.bundestag.de/vorgang/333129",
+    "gelesen": false
+  },
+  {
+    "id": "news-4",
+    "titel": "Bundesnetzagentur bestätigt Netzentwicklungsplan Strom 2025-2037/2045",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
     "datum": "Heute, 13:00",
+    "tags": [],
+    "zusammenfassung": "Präsident Müller: \"Mit der Bestätigung des Netzentwicklungsplans kann nun der Gesetzgeber den Bundesbedarfsplan sinnvoll ergänzen.\"",
+    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_NEP.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-5",
+    "titel": "Bundesnetzagentur konsultiert Festlegungsentwurf für Wasserstoffnetze",
+    "quelle": "Bundesnetzagentur",
+    "quelleColor": "#004B87",
+    "datum": "Heute, 13:00",
+    "tags": [
+      "markt"
+    ],
+    "zusammenfassung": "Bundesnetzagentur konsultiert Festlegungsentwurf für Wasserstoffnetze",
+    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_Wonka.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-6",
+    "titel": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
+    "quelle": "Bundestag DIP",
+    "quelleColor": "#3f6e8c",
+    "datum": "Heute, 10:35",
+    "tags": [
+      "eeg"
+    ],
+    "zusammenfassung": "Beschlussempfehlung liegt vor — Aufhebung des Erneuerbare-Energien-Gesetzes (EEG 2023)",
+    "link": "https://dip.bundestag.de/vorgang/339536",
+    "gelesen": true
+  },
+  {
+    "id": "news-7",
+    "titel": "Ideen erproben, Zukunft gestalten – Bundeswirtschaftsministerium startet Wettbewerb für dritten „Innovationspreis Reallabore“",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Heute, 03:00",
+    "tags": [],
+    "zusammenfassung": "Ideen erproben, Zukunft gestalten – Bundeswirtschaftsministerium startet Wettbewerb für dritten „Innovationspreis Reallabore“",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261210-innovationspreis-reallabore.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-8",
+    "titel": "EU-Mitgliedstaaten einigen sich auf gemeinsame Position beim EU-Netzentgeltrahmen und beraten über eine resiliente Energieversorgung in Eur…",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Heute, 01:30",
+    "tags": [
+      "netz"
+    ],
+    "zusammenfassung": "EU-Mitgliedstaaten einigen sich auf gemeinsame Position beim EU-Netzentgeltrahmen und beraten über eine resiliente Energieversorgung in Europa",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261210-gemeinsame-position-eu-netzentgeltrahmen.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-9",
+    "titel": "Bundesnetzagentur hat erste Streitbeilegungsstelle für den Data Act zugelassen",
+    "quelle": "Bundesnetzagentur",
+    "quelleColor": "#004B87",
+    "datum": "Gestern, 13:00",
     "tags": [],
     "zusammenfassung": "Bundesnetzagentur hat erste Streitbeilegungsstelle für den Data Act zugelassen",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261209_DataAct_.html",
     "gelesen": false
   },
   {
-    "id": "news-2",
+    "id": "news-10",
     "titel": "Statustagung Maritime Technologien 2026: Bundeswirtschaftsministerium setzt erfolgreiche Förderung für die maritime Wirtschaft fort",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Gestern, 12:00",
+    "datum": "08.12.2026",
     "tags": [],
     "zusammenfassung": "Statustagung Maritime Technologien 2026: Bundeswirtschaftsministerium setzt erfolgreiche Förderung für die maritime Wirtschaft fort",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261208-statustagung-maritime-technologien-2026.html",
     "gelesen": false
   },
   {
-    "id": "news-3",
+    "id": "news-11",
     "titel": "Entwicklung der Produktion im Produzierenden Gewerbe Berichtsmonat Oktober 2026",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Gestern, 08:00",
+    "datum": "08.12.2026",
     "tags": [],
     "zusammenfassung": "Entwicklung der Produktion im Produzierenden Gewerbe Berichtsmonat Oktober 2026",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/Produzierendes-Gewerbe/2026/20261208-entwicklung-produzierendes-gewerbe-okt.html",
     "gelesen": false
   },
   {
-    "id": "news-4",
+    "id": "news-12",
     "titel": "Deutscher Buchhandlungspreis geht in eine neue Runde: Eine Million Euro für unabhängige Buchhandlungen in Deutschland",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -567,7 +669,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-5",
+    "id": "news-13",
     "titel": "Entwicklung der Auftragseingänge im Verarbeitenden Gewerbe Berichtsmonat Oktober 2026",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -578,7 +680,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-6",
+    "id": "news-14",
     "titel": "Mit industrieller KI neues Wachstum schaffen: Konferenz zu „Industrie neu denken – Vorsprung durch KI“",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -589,7 +691,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-7",
+    "id": "news-15",
     "titel": "E5/NATO/EU/Ukraine Statement on Today's Ukraine Peace and Security Consultation",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -600,7 +702,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-8",
+    "id": "news-16",
     "titel": "Deutschland und Italien stärken gemeinsamen kulturellen Austausch – Weimer: „Wir bauen kulturelle Brücken zwischen unseren Ländern“",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -611,7 +713,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-9",
+    "id": "news-17",
     "titel": "Entwurf eines Gesetzes zur Änderung des Kraft-Wärme-Kopplungsgesetzes und zur Änderung weiterer energierechtlicher Vorschriften",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -622,7 +724,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-10",
+    "id": "news-18",
     "titel": "Pitch Night der Bundesregierung gibt Startups eine Bühne",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -633,7 +735,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-11",
+    "id": "news-19",
     "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes zur Gewährung eines Zuschusses zu den Übertragungsnetzkosten für die Jahre 2027 bis 2029",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
@@ -647,7 +749,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-12",
+    "id": "news-20",
     "titel": "Kinoprogramm- und Verleihprogrammpreise 2026 im Kölner Schauspiel verliehen – Staatsminister Weimer: „Garanten für die Vielfalt der Kinokul…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -658,7 +760,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-13",
+    "id": "news-21",
     "titel": "Bundesregierung beschließt Kraftstoffhöchstpreisgesetz und zugehörige Verordnung",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -669,7 +771,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-14",
+    "id": "news-22",
     "titel": "Öffentliche Beschaffung wird einfacher und schneller – Bundeskabinett beschließ Reform der Unterschwellenvergabeordnung",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -680,7 +782,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-15",
+    "id": "news-23",
     "titel": "Gesetz zur Änderung des Erneuerbare-Energien-Gesetzes und weiterer Vorschriften zur Umsetzung unionsrechtlicher Vorgaben im Stromsektor",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
@@ -694,7 +796,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-16",
+    "id": "news-24",
     "titel": "Verordnung zur Festlegung von Höchstpreisen für Kraftstoffe an öffentlichen Tankstellen",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -705,7 +807,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-17",
+    "id": "news-25",
     "titel": "Bundesregierung stärkt Realisierung von Windenergie auf See mit gezieltem Maßnahmenpaket",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -718,7 +820,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-18",
+    "id": "news-26",
     "titel": "Kulturbauten-Initiative: Staatsminister Weimer gibt Förderzusage für das Museum für Sepulkralkultur – Staatsminister Weimer „Essentieller T…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -729,7 +831,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-19",
+    "id": "news-27",
     "titel": "Kulturbauten-Initiative: Staatsminister Weimer besucht Kyffhäuser-Denkmal in Thüringen. Modernisierung startet: „Denkmal gehört in die Mitt…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -740,7 +842,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-20",
+    "id": "news-28",
     "titel": "Starker Wettbewerb bei der Aus­schrei­bung für Wind an Land zum 1. November 2026",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -751,7 +853,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-21",
+    "id": "news-29",
     "titel": "Gesetz zur Optimierung und Absicherung des Ausbaus der Windenergie auf See",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
@@ -765,7 +867,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-22",
+    "id": "news-30",
     "titel": "Joint Statement",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -773,94 +875,6 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "On the occasion of the meeting of Federal Chancellor Friedrich Merz and the President of the Council of Ministers Giorgia Meloni in Rome on 30 November 2026, held in the framework of celebrating 75 years of re-established diplomatic relations between the Federal Republic of Germany and the Italian Republic, both Heads…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/joint-statement-2463170",
-    "gelesen": false
-  },
-  {
-    "id": "news-23",
-    "titel": "Handelsbeziehungen diversifizieren und Wirtschaftssicherheit stärken – Staatssekretär Steffen beim Handelsrat in Brüssel",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "30.11.2026",
-    "tags": [],
-    "zusammenfassung": "Handelsbeziehungen diversifizieren und Wirtschaftssicherheit stärken – Staatssekretär Steffen beim Handelsrat in Brüssel",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261130-handelsbeziehungen-wirtschaftssicherheit.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-24",
-    "titel": "Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten",
-    "quelle": "Bundesnetzagentur",
-    "quelleColor": "#004B87",
-    "datum": "27.11.2026",
-    "tags": [],
-    "zusammenfassung": "Bundesnetzagentur erlässt Festlegung HEDWIG zur Erhebung und Veröffentlichung von Energiemarktdaten",
-    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261127_Hedwig.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-25",
-    "titel": "Kulturbauten-Initiative: 29,26 Mio. Euro für Burg Hohnstein – Bund und Freistaat Sachsen sichern historisches Erbe",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "27.11.2026",
-    "tags": [],
-    "zusammenfassung": "Im Rahmen der Kulturbauten-Initiative hat Burg Hohenstein heute Fördermittel in Höhe von 29,26 Millionen Euro erhalten für die denkmalgerechte Sanierung der Burganlage und die Errichtung einer Dauerausstellung über die wechselvolle Geschichte der Burg. In Vertretung von Kulturstaatsminister Wolfram Weimer überreichte…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/kulturbauten-initiative-29-26-mio-euro-fuer-burg-hohnstein-bund-und-freistaat-sachsen-sichern-historisches-erbe-2463052",
-    "gelesen": false
-  },
-  {
-    "id": "news-26",
-    "titel": "Bundeskanzler Merz reist vom 29. bis 30. November nach Rom",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "27.11.2026",
-    "tags": [],
-    "zusammenfassung": "Der stellvertretende Sprecher der Bundesregierung, Steffen Meyer, teilt mit:",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-reist-vom-29-bis-30-november-nach-rom-2463004",
-    "gelesen": false
-  },
-  {
-    "id": "news-27",
-    "titel": "Strategiepapier Resilienz der Telekommunikationsnetze: Bundesnetzagentur veröffentlicht Fortschreibung",
-    "quelle": "Bundesnetzagentur",
-    "quelleColor": "#004B87",
-    "datum": "26.11.2026",
-    "tags": [],
-    "zusammenfassung": "Strategiepapier Resilienz der Telekommunikationsnetze: Bundesnetzagentur veröffentlicht Fortschreibung",
-    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261126_Strategiepapier.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-28",
-    "titel": "„Europa muss die Systemfrage zu TikTok stellen“ – Staatsminister Weimer und Staatssekretär Pröll treiben Allianz für europäische Lösung wei…",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "26.11.2026",
-    "tags": [],
-    "zusammenfassung": "Kultur- und Medienstaatsminister, Wolfram Weimer, und Österreichs Staatssekretär für Digitalisierung, Alexander Pröll, haben heute bei einem gemeinsamen Treffen im Bundeskanzleramt in Wien ihre Initiative „TikTok europäisch denken“ bekräftigt. Ziel ist eine europäische Eigentümerstruktur für das Europageschäft von Tik…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/-europa-muss-die-systemfrage-zu-tiktok-stellen-staatsminister-weimer-und-staatssekretaer-proell-treiben-allianz-fuer-europaeische-loesung-weiter-voran-2462676",
-    "gelesen": false
-  },
-  {
-    "id": "news-29",
-    "titel": "Österreich und Deutschland verleihen erstmals gemeinsamen Lyrikpreis: Esther Kinsky und Ann Cotten ausgezeichnet",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "25.11.2026",
-    "tags": [],
-    "zusammenfassung": "Anlässlich des 100. Geburtstags von Ingeborg Bachmann haben Österreich und Deutschland den Österreichisch-Deutschen Lyrikpreis ins Leben gerufen. Die beiden Preisträgerinnen Esther Kinsky und Ann Cotten wurden heute im Rahmen der Buch Wien ausgezeichnet. Der gemeinsam vom österreichischen Staatssekretär für Auslandsku…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/oesterreich-und-deutschland-verleihen-erstmals-gemeinsamen-lyrikpreis-esther-kinsky-und-ann-cotten-ausgezeichnet-2462544",
-    "gelesen": false
-  },
-  {
-    "id": "news-30",
-    "titel": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
-    "quelle": "Bundesnetzagentur",
-    "quelleColor": "#004B87",
-    "datum": "25.11.2026",
-    "tags": [],
-    "zusammenfassung": "Monitoringbericht 2026: Wettbewerbliche und regulatorische Herausforderungen auf den Energiemärkten in Zeiten des Wandels",
-    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261125_Monitoringbericht.html",
     "gelesen": false
   }
 ];
