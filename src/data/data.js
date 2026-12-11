@@ -134,8 +134,7 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-6",
-      "news-23"
+      "news-4"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btp/21/21083.pdf#P.10051",
@@ -256,10 +255,9 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-3",
-      "news-4",
-      "news-19",
-      "news-29"
+      "news-8",
+      "news-13",
+      "news-27"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btd/21/077/2107734.pdf",
@@ -512,9 +510,9 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-3",
       "news-8",
-      "news-19"
+      "news-16",
+      "news-27"
     ],
     "quelle": {
       "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260527_Agnes.html",
@@ -527,32 +525,89 @@ const GESETZE = [
 const NEWS = [
   {
     "id": "news-1",
-    "titel": "Kulturbauten-Initiative: 50 Millionen Euro für den Erhalt des kulturellen Erbes – Staatsminister Weimer: „Denkmäler sind das Gedächtnis uns…",
+    "titel": "Wettbewerb für das Denkmal für die polnischen Opfer des Zweiten Weltkriegs und der deutschen Besatzung in Polen von 1939 bis 1945 entschied…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
-    "datum": "Heute, 18:16",
+    "datum": "Heute, 17:10",
     "tags": [],
-    "zusammenfassung": "Rund 50 Millionen Euro stellt der Bund für die 15. Auflage des Denkmalschutz-Sonderprogramms bereit. Die Fördermittel kommen zahlreichen dringend erforderlichen Sanierungsmaßnahmen an kulturell bedeutsamen Denkmälern und historischen Orgeln in ganz Deutschland zugute. Die Vorhabenauswahl erfolgte durch den Haushaltsau…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/kulturbauten-initiative-50-millionen-euro-fuer-den-erhalt-des-kulturellen-erbes-staatsminister-weimer-denkmaeler-sind-das-gedaechtnis-unserer-nation--2465958",
+    "zusammenfassung": "Am 11. Dezember hat ein unabhängiges, paritätisch mit Vertreterinnen und Vertretern aus Deutschland und Polen besetztes Preisgericht seine Entscheidung im Gestaltungswettbewerb für ein Denkmal für die polnischen Opfer des Zweiten Weltkriegs und der deutschen Besatzung in Polen von 1939 bis 1945 getroffen. Den ersten P…",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/wettbewerb-fuer-das-denkmal-fuer-die-polnischen-opfer-des-zweiten-weltkriegs-und-der-deutschen-besatzung-in-polen-von-1939-bis-1945-entschieden-2466126",
     "gelesen": false
   },
   {
     "id": "news-2",
-    "titel": "Bundeskanzler Merz zur Verschiebung des Europäischen Rates:",
+    "titel": "Bundeskanzler Merz gratuliert dem Premierminister des Staates Israel, Gadi Eisenkot",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
-    "datum": "Heute, 13:55",
+    "datum": "Heute, 16:55",
     "tags": [],
-    "zusammenfassung": "„Ich bedauere die Verschiebung des Europäischen Rates. Wir werden jetzt im neuen Jahr zu einem guten Abschluss kommen, da bin ich mir sicher. Unser Ziel bleibt ein modernisierter, realistischer und bezahlbarer Haushalt – dafür setze ich mich ein. Dieser Haushalt muss Europa souverän, wettbewerbsfähig und sicher machen…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-zur-verschiebung-des-europaeischen-rates--2464676",
+    "zusammenfassung": "Sehr geehrter Herr Premierminister, zu Ihrer Amtsübernahme als Premierminister des Staates Israel übermittle ich Ihnen meine herzlichsten Glückwünsche. Sie treten Ihr Amt in herausfordernden Zeiten an. Seien Sie versichert: Deutschland steht fest an der Seite Israels. Wir stehen für Israels Sicherheit und Existenzrech…",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-gratuliert-dem-premierminister-des-staates-israel-gadi-eisenkot-2466124",
     "gelesen": false
   },
   {
     "id": "news-3",
+    "titel": "Bundeskanzler Merz telefoniert mit dem neu gewählten Premierminister von Israel, Gadi Eisenkot",
+    "quelle": "Bundesregierung",
+    "quelleColor": "#444",
+    "datum": "Heute, 15:55",
+    "tags": [],
+    "zusammenfassung": "Der Sprecher der Bundesregierung, Stefan Kornelius, teilt mit:",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-telefoniert-mit-dem-neu-gewaehlten-premierminister-von-israel-gadi-eisenkot-2466122",
+    "gelesen": false
+  },
+  {
+    "id": "news-4",
+    "titel": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
+    "quelle": "Bundestag DIP",
+    "quelleColor": "#3f6e8c",
+    "datum": "Heute, 15:36",
+    "tags": [
+      "eeg"
+    ],
+    "zusammenfassung": "Abgelehnt — Aufhebung des Erneuerbare-Energien-Gesetzes (EEG 2023)",
+    "link": "https://dip.bundestag.de/vorgang/339536",
+    "gelesen": true
+  },
+  {
+    "id": "news-5",
+    "titel": "Bundeskanzler Merz reist zum G20-Gipfel in die Vereinigten Staaten von Amerika",
+    "quelle": "Bundesregierung",
+    "quelleColor": "#444",
+    "datum": "Heute, 13:30",
+    "tags": [],
+    "zusammenfassung": "Der stellvertretende Sprecher der Bundesregierung, Steffen Meyer, teilt mit:",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-reist-zum-g20-gipfel-in-die-vereinigten-staaten-von-amerika-2466112",
+    "gelesen": false
+  },
+  {
+    "id": "news-6",
+    "titel": "Bundesnetzagentur unterstützt mehr Betriebsqualität auf der Schiene",
+    "quelle": "Bundesnetzagentur",
+    "quelleColor": "#004B87",
+    "datum": "Heute, 13:00",
+    "tags": [],
+    "zusammenfassung": "Bundesnetzagentur unterstützt mehr Betriebsqualität auf der Schiene",
+    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261211_Eisenbahn.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-7",
+    "titel": "Bundesministerin für Wirtschaft und Energie Katherina Reiche zu dem 12. Deutsch-Französischen Wirtschaftstag",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Heute, 12:30",
+    "tags": [],
+    "zusammenfassung": "Bundesministerin für Wirtschaft und Energie Katherina Reiche zu dem 12. Deutsch-Französischen Wirtschaftstag",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-zitat-reiche-wirtschaftstag.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-8",
     "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Was…",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
-    "datum": "Heute, 13:16",
+    "datum": "Heute, 08:56",
     "tags": [
       "eeg",
       "netz"
@@ -562,22 +617,66 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-4",
+    "id": "news-9",
+    "titel": "Kochel am See, Worpswede und Tecklenburg als Best Tourism Villages ausgezeichnet",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Heute, 08:00",
+    "tags": [],
+    "zusammenfassung": "Kochel am See, Worpswede und Tecklenburg als Best Tourism Villages ausgezeichnet",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-best-tourism-villages-ausgezeichnet.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-10",
+    "titel": "Beratung des Bundestags zu wesentlichen Novellierungen des Energierechts",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Heute, 03:00",
+    "tags": [],
+    "zusammenfassung": "Beratung des Bundestags zu wesentlichen Novellierungen des Energierechts",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-novellierungen-des-energierechts.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-11",
+    "titel": "Kulturbauten-Initiative: 50 Millionen Euro für den Erhalt des kulturellen Erbes – Staatsminister Weimer: „Denkmäler sind das Gedächtnis uns…",
+    "quelle": "Bundesregierung",
+    "quelleColor": "#444",
+    "datum": "Gestern, 18:16",
+    "tags": [],
+    "zusammenfassung": "Rund 50 Millionen Euro stellt der Bund für die 15. Auflage des Denkmalschutz-Sonderprogramms bereit. Die Fördermittel kommen zahlreichen dringend erforderlichen Sanierungsmaßnahmen an kulturell bedeutsamen Denkmälern und historischen Orgeln in ganz Deutschland zugute. Die Vorhabenauswahl erfolgte durch den Haushaltsau…",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/kulturbauten-initiative-50-millionen-euro-fuer-den-erhalt-des-kulturellen-erbes-staatsminister-weimer-denkmaeler-sind-das-gedaechtnis-unserer-nation--2465958",
+    "gelesen": false
+  },
+  {
+    "id": "news-12",
+    "titel": "Bundeskanzler Merz zur Verschiebung des Europäischen Rates:",
+    "quelle": "Bundesregierung",
+    "quelleColor": "#444",
+    "datum": "Gestern, 13:55",
+    "tags": [],
+    "zusammenfassung": "„Ich bedauere die Verschiebung des Europäischen Rates. Wir werden jetzt im neuen Jahr zu einem guten Abschluss kommen, da bin ich mir sicher. Unser Ziel bleibt ein modernisierter, realistischer und bezahlbarer Haushalt – dafür setze ich mich ein. Dieser Haushalt muss Europa souverän, wettbewerbsfähig und sicher machen…",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-zur-verschiebung-des-europaeischen-rates--2464676",
+    "gelesen": false
+  },
+  {
+    "id": "news-13",
     "titel": "Bundesnetzagentur bestätigt Netzentwicklungsplan Strom 2025-2037/2045",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
-    "datum": "Heute, 13:00",
+    "datum": "Gestern, 13:00",
     "tags": [],
     "zusammenfassung": "Präsident Müller: \"Mit der Bestätigung des Netzentwicklungsplans kann nun der Gesetzgeber den Bundesbedarfsplan sinnvoll ergänzen.\"",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_NEP.html",
     "gelesen": false
   },
   {
-    "id": "news-5",
+    "id": "news-14",
     "titel": "Bundesnetzagentur konsultiert Festlegungsentwurf für Wasserstoffnetze",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
-    "datum": "Heute, 13:00",
+    "datum": "Gestern, 13:00",
     "tags": [
       "markt"
     ],
@@ -586,35 +685,22 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-6",
-    "titel": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
-    "quelle": "Bundestag DIP",
-    "quelleColor": "#3f6e8c",
-    "datum": "Heute, 10:35",
-    "tags": [
-      "eeg"
-    ],
-    "zusammenfassung": "Beschlussempfehlung liegt vor — Aufhebung des Erneuerbare-Energien-Gesetzes (EEG 2023)",
-    "link": "https://dip.bundestag.de/vorgang/339536",
-    "gelesen": true
-  },
-  {
-    "id": "news-7",
+    "id": "news-15",
     "titel": "Ideen erproben, Zukunft gestalten – Bundeswirtschaftsministerium startet Wettbewerb für dritten „Innovationspreis Reallabore“",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Heute, 03:00",
+    "datum": "Gestern, 03:00",
     "tags": [],
     "zusammenfassung": "Ideen erproben, Zukunft gestalten – Bundeswirtschaftsministerium startet Wettbewerb für dritten „Innovationspreis Reallabore“",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261210-innovationspreis-reallabore.html",
     "gelesen": false
   },
   {
-    "id": "news-8",
+    "id": "news-16",
     "titel": "EU-Mitgliedstaaten einigen sich auf gemeinsame Position beim EU-Netzentgeltrahmen und beraten über eine resiliente Energieversorgung in Eur…",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Heute, 01:30",
+    "datum": "Gestern, 01:30",
     "tags": [
       "netz"
     ],
@@ -623,18 +709,18 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-9",
+    "id": "news-17",
     "titel": "Bundesnetzagentur hat erste Streitbeilegungsstelle für den Data Act zugelassen",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
-    "datum": "Gestern, 13:00",
+    "datum": "09.12.2026",
     "tags": [],
     "zusammenfassung": "Bundesnetzagentur hat erste Streitbeilegungsstelle für den Data Act zugelassen",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261209_DataAct_.html",
     "gelesen": false
   },
   {
-    "id": "news-10",
+    "id": "news-18",
     "titel": "Statustagung Maritime Technologien 2026: Bundeswirtschaftsministerium setzt erfolgreiche Förderung für die maritime Wirtschaft fort",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -645,7 +731,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-11",
+    "id": "news-19",
     "titel": "Entwicklung der Produktion im Produzierenden Gewerbe Berichtsmonat Oktober 2026",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -656,7 +742,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-12",
+    "id": "news-20",
     "titel": "Deutscher Buchhandlungspreis geht in eine neue Runde: Eine Million Euro für unabhängige Buchhandlungen in Deutschland",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -669,7 +755,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-13",
+    "id": "news-21",
     "titel": "Entwicklung der Auftragseingänge im Verarbeitenden Gewerbe Berichtsmonat Oktober 2026",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -680,7 +766,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-14",
+    "id": "news-22",
     "titel": "Mit industrieller KI neues Wachstum schaffen: Konferenz zu „Industrie neu denken – Vorsprung durch KI“",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -691,7 +777,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-15",
+    "id": "news-23",
     "titel": "E5/NATO/EU/Ukraine Statement on Today's Ukraine Peace and Security Consultation",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -702,7 +788,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-16",
+    "id": "news-24",
     "titel": "Deutschland und Italien stärken gemeinsamen kulturellen Austausch – Weimer: „Wir bauen kulturelle Brücken zwischen unseren Ländern“",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -713,7 +799,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-17",
+    "id": "news-25",
     "titel": "Entwurf eines Gesetzes zur Änderung des Kraft-Wärme-Kopplungsgesetzes und zur Änderung weiterer energierechtlicher Vorschriften",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -724,7 +810,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-18",
+    "id": "news-26",
     "titel": "Pitch Night der Bundesregierung gibt Startups eine Bühne",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -735,7 +821,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-19",
+    "id": "news-27",
     "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes zur Gewährung eines Zuschusses zu den Übertragungsnetzkosten für die Jahre 2027 bis 2029",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
@@ -749,7 +835,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-20",
+    "id": "news-28",
     "titel": "Kinoprogramm- und Verleihprogrammpreise 2026 im Kölner Schauspiel verliehen – Staatsminister Weimer: „Garanten für die Vielfalt der Kinokul…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -760,7 +846,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-21",
+    "id": "news-29",
     "titel": "Bundesregierung beschließt Kraftstoffhöchstpreisgesetz und zugehörige Verordnung",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -771,7 +857,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-22",
+    "id": "news-30",
     "titel": "Öffentliche Beschaffung wird einfacher und schneller – Bundeskabinett beschließ Reform der Unterschwellenvergabeordnung",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -779,102 +865,6 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Öffentliche Beschaffung wird einfacher und schneller – Bundeskabinett beschließ Reform der Unterschwellenvergabeordnung",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261202-unterschwellenvergabeordnung.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-23",
-    "titel": "Gesetz zur Änderung des Erneuerbare-Energien-Gesetzes und weiterer Vorschriften zur Umsetzung unionsrechtlicher Vorgaben im Stromsektor",
-    "quelle": "Bundestag DIP",
-    "quelleColor": "#3f6e8c",
-    "datum": "02.12.2026",
-    "tags": [
-      "eeg",
-      "markt"
-    ],
-    "zusammenfassung": "Abgelehnt — Umsetzung unionsrechtlicher Vorgaben zur Abschöpfung von Mehrerlösen von geförderten Erneuerbare-Energien-Anlagen in Hochpreisphasen durch Einführung eines Finanzierungsmodells in Form von zweiseitigen Differenzverträgen (&quot;Contracts for Difference&quot;, CfDs): Ergänzung des vorhandenen Systems der ge…",
-    "link": "https://dip.bundestag.de/vorgang/336979",
-    "gelesen": true
-  },
-  {
-    "id": "news-24",
-    "titel": "Verordnung zur Festlegung von Höchstpreisen für Kraftstoffe an öffentlichen Tankstellen",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "02.12.2026",
-    "tags": [],
-    "zusammenfassung": "Verordnung zur Festlegung von Höchstpreisen für Kraftstoffe an öffentlichen Tankstellen",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Service/Gesetzesvorhaben/2026/20261202-kraftstoffhoechstpreisgesetz.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-25",
-    "titel": "Bundesregierung stärkt Realisierung von Windenergie auf See mit gezieltem Maßnahmenpaket",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "02.12.2026",
-    "tags": [
-      "eeg"
-    ],
-    "zusammenfassung": "Bundesregierung stärkt Realisierung von Windenergie auf See mit gezieltem Maßnahmenpaket",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261202-windenergie.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-26",
-    "titel": "Kulturbauten-Initiative: Staatsminister Weimer gibt Förderzusage für das Museum für Sepulkralkultur – Staatsminister Weimer „Essentieller T…",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "01.12.2026",
-    "tags": [],
-    "zusammenfassung": "Kulturstaatsminister Wolfram Weimer hat heute im Rahmen seiner Kulturbauten-Reise das Museum für Sepulkralkultur in Kassel besucht. Er übergab einen symbolischen Förderbescheid in Höhe von 7 Millionen Euro Fördermittel. Hiermit unterstützt der Bund die Sanierung und Neukonzeption des Museums. Das Museum für Sepulkralk…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/kulturbauten-initiative-staatsminister-weimer-gibt-foerderzusage-fuer-das-museum-fuer-sepulkralkultur-staatsminister-weimer-essentieller-teil-unserer-kulturgeschichte--2463356",
-    "gelesen": false
-  },
-  {
-    "id": "news-27",
-    "titel": "Kulturbauten-Initiative: Staatsminister Weimer besucht Kyffhäuser-Denkmal in Thüringen. Modernisierung startet: „Denkmal gehört in die Mitt…",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "01.12.2026",
-    "tags": [],
-    "zusammenfassung": "Kulturstaatsminister Wolfram Weimer hat heute im Rahmen seiner Kulturbauten-Reise den Start der geplanten Modernisierungsarbeiten am Kyffhäuser-Denkmal in Thüringen begleitet. Dort sollen unter anderem das Denkmalplateau umgestaltet und ein neues Ausstellungskonzept erarbeitet werden. Mit dem Beschluss des Deutschen B…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/kulturbauten-initiative-staatsminister-weimer-besucht-kyffhaeuser-denkmal-in-thueringen-modernisierung-startet-denkmal-gehoert-in-die-mitte-unserer-demokratischen-erinnerungskultur--2463354",
-    "gelesen": false
-  },
-  {
-    "id": "news-28",
-    "titel": "Starker Wettbewerb bei der Aus­schrei­bung für Wind an Land zum 1. November 2026",
-    "quelle": "Bundesnetzagentur",
-    "quelleColor": "#004B87",
-    "datum": "01.12.2026",
-    "tags": [],
-    "zusammenfassung": "Starker Wettbewerb bei der Aus­schrei­bung für Wind an Land zum 1. November 2026",
-    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261201_Wind.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-29",
-    "titel": "Gesetz zur Optimierung und Absicherung des Ausbaus der Windenergie auf See",
-    "quelle": "Bundestag DIP",
-    "quelleColor": "#3f6e8c",
-    "datum": "01.12.2026",
-    "tags": [
-      "eeg",
-      "markt"
-    ],
-    "zusammenfassung": "Überwiesen — Überarbeitung der Regelungen zum Ausbau der Windenergie auf See: Anpassung des jährlichen Ausschreibungskorridors auf 2.000 bis 4.800 Megawatt zur Ermöglichung flächenspezifischer Überbauungsgrade und flexiblen Anrechnung grenzüberschreitender Kooperationsprojekte, Maßnahmen zur Senkung der Systemkosten u…",
-    "link": "https://dip.bundestag.de/vorgang/338788",
-    "gelesen": false
-  },
-  {
-    "id": "news-30",
-    "titel": "Joint Statement",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "30.11.2026",
-    "tags": [],
-    "zusammenfassung": "On the occasion of the meeting of Federal Chancellor Friedrich Merz and the President of the Council of Ministers Giorgia Meloni in Rome on 30 November 2026, held in the framework of celebrating 75 years of re-established diplomatic relations between the Federal Republic of Germany and the Italian Republic, both Heads…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/joint-statement-2463170",
     "gelesen": false
   }
 ];

@@ -3,6 +3,309 @@
 const BRIEFINGS = {
   "all": [
     {
+      "date": "2026-12-11",
+      "title": "Energie-Kompass Briefing — 11.12.2026",
+      "sections": [
+        {
+          "heading": "Neu seit gestern",
+          "level": 2,
+          "blocks": []
+        },
+        {
+          "heading": "BMWE",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundesministerin für Wirtschaft und Energie Katherina Reiche zu dem 12. Deutsch-Französischen Wirtschaftstag",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-zitat-reiche-wirtschaftstag.html"
+                },
+                {
+                  "text": " — Heute, 12:30"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Kochel am See, Worpswede und Tecklenburg als Best Tourism Villages ausgezeichnet",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-best-tourism-villages-ausgezeichnet.html"
+                },
+                {
+                  "text": " — Heute, 08:00"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Beratung des Bundestags zu wesentlichen Novellierungen des Energierechts",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-novellierungen-des-energierechts.html"
+                },
+                {
+                  "text": " — Heute, 03:00"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Bundesnetzagentur",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundesnetzagentur unterstützt mehr Betriebsqualität auf der Schiene",
+                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261211_Eisenbahn.html"
+                },
+                {
+                  "text": " — Heute, 13:00"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Bundesregierung",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Wettbewerb für das Denkmal für die polnischen Opfer des Zweiten Weltkriegs und der deutschen Besatzung in Polen von 1939 bis 1945 entschieden",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/wettbewerb-fuer-das-denkmal-fuer-die-polnischen-opfer-des-zweiten-weltkriegs-und-der-deutschen-besatzung-in-polen-von-1939-bis-1945-entschieden-2466126"
+                },
+                {
+                  "text": " — Heute, 17:10"
+                }
+              ],
+              "sub": "Am 11. Dezember hat ein unabhängiges, paritätisch mit Vertreterinnen und Vertretern aus Deutschland und Polen besetztes Preisgericht seine Entscheidung im Gestaltungswettbewerb für ein Denkmal für die polnischen Opfer des Zweiten Weltkriegs und der deutschen Besatzung in Polen von 1939 bis 1945 getroffen. Den ersten Preis vergab die Jury an den Entwurf von Natalia Romik, Warschau. Die an den Wettbewerb anschließende Errichtung des Denkmals ist für die Jahre 2027 bis 2028 vorgesehen. Der Gedenkort soll auf dem Grundstück neben dem Bundeskanzleramt errichtet werden. Dort befand sich einst die Kroll-Oper, in der Adolf Hitler am 1. September 1939 vor dem Reichstag seine zentrale propagandistische Rede zum deutschen Überfall auf Polen hielt. Dr. Wolfram Weimer, Staatsminister für Kultur und Medien: „Mit der Entscheidung für einen Siegerentwurf nimmt ein bedeutendes Vorhaben Gestalt an: Mitten in Berlin, an einem Ort von besonderer historischer Bedeutung, wird ein Denkmal entstehen, das..."
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundeskanzler Merz gratuliert dem Premierminister des Staates Israel, Gadi Eisenkot",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-gratuliert-dem-premierminister-des-staates-israel-gadi-eisenkot-2466124"
+                },
+                {
+                  "text": " — Heute, 16:55"
+                }
+              ],
+              "sub": "Sehr geehrter Herr Premierminister, zu Ihrer Amtsübernahme als Premierminister des Staates Israel übermittle ich Ihnen meine herzlichsten Glückwünsche. Sie treten Ihr Amt in herausfordernden Zeiten an. Seien Sie versichert: Deutschland steht fest an der Seite Israels. Wir stehen für Israels Sicherheit und Existenzrecht ein. Dies ist Lehre aus der Shoah und Teil der deutschen Identität. Die Freundschaft mit Israel liegt mir persönlich sehr am Herzen. Sie beruht auf dem gemeinsamen Respekt vor der Menschenwürde und dem Recht. Ich bin der festen Überzeugung, dass es uns gemeinsam gelingen kann, die Beziehungen zwischen Israel und Europa zu verbessern und an Frieden und Stabilität in der Region zu arbeiten. Ich freue mich auf unsere Zusammenarbeit und darauf, Sie bald in Berlin begrüßen zu dürfen. Für die Bewältigung Ihrer Aufgaben wünsche ich Ihnen stets eine glückliche Hand und alles Gute. Mit freundlichen Grüßen Friedrich Merz Bundeskanzler der Bundesrepublik Deutschland"
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundeskanzler Merz telefoniert mit dem neu gewählten Premierminister von Israel, Gadi Eisenkot",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-telefoniert-mit-dem-neu-gewaehlten-premierminister-von-israel-gadi-eisenkot-2466122"
+                },
+                {
+                  "text": " — Heute, 15:55"
+                }
+              ],
+              "sub": "Der Sprecher der Bundesregierung, Stefan Kornelius, teilt mit:"
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundeskanzler Merz reist zum G20-Gipfel in die Vereinigten Staaten von Amerika",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-reist-zum-g20-gipfel-in-die-vereinigten-staaten-von-amerika-2466112"
+                },
+                {
+                  "text": " — Heute, 13:30"
+                }
+              ],
+              "sub": "Der stellvertretende Sprecher der Bundesregierung, Steffen Meyer, teilt mit:"
+            }
+          ]
+        },
+        {
+          "heading": "Bundestag DIP",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
+                  "href": "https://dip.bundestag.de/vorgang/339536"
+                },
+                {
+                  "text": " — Heute, 15:36"
+                }
+              ],
+              "sub": "Abgelehnt — Aufhebung des Erneuerbare-Energien-Gesetzes (EEG 2023)"
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
+                  "href": "https://dip.bundestag.de/vorgang/333129"
+                },
+                {
+                  "text": " — Heute, 08:56"
+                }
+              ],
+              "sub": "Beschlussempfehlung liegt vor — Umsetzung EU-rechtlicher Vorgaben betr. Wasserstoff- und Erdgasinfrastrukturen, u.a. Regelungen zur Netzentwicklungsplanung Gas und Wasserstoff, Einführung einer Netzentwicklungsplanung für Wasserstoffverteilernetze sowie von Planungsinstrumenten für die Transformation der Gasnetze auf Verteilernetzebene (Verteilernetzentwicklungspläne), Entflechtung im Wasserstoffbereich, Vermeidung von Rückbauverpflichtungen bei dauerhaften oder teilweisen Außerbetriebnahmen von Gasversorgungsnetzen, Zertifizierung von Wasserstoff-Transportnetzbetreibern, zum Zugang und Anschluss von künftiger Wasserstoffinfrastruktur und Biomethan, zu Netzentgelten für Gas und Wasserstoff, Aufgaben der Betreiber von Wasserstoffnetzen, Wasserstoffspeichern und Wasserstoffterminals, zur Überwachung durch die Regulierungsbehörden im Wasserstoffbereich sowie zur Gas- und Wasserstoff-Kennzeichnung im Rahmen von Versorgungsverträgen; Anpassung der Begriffsbestimmungen im Energiewirtschaftsrecht, insbes. betr. Wasserstoffwirtschaft, redaktionelle Änderungen und Korrekturen, Klarstellungen, Folgeänderungen;<br />"
+            },
+            {
+              "kind": "para",
+              "spans": [
+                {
+                  "text": "Einfügung, Änderung und Aufhebung zahlreicher §§ Energiewirtschaftsgesetz sowie Änderung des Langtitels in Gesetz über die Elektrizitäts-, Gas- und Wasserstoffversorgung, Einfügung und Änderung versch. §§ in weiteren 5 Gesetzen und 4 Rechtsverordnungen; Verordnungsermächtigung<br />"
+                }
+              ]
+            },
+            {
+              "kind": "para",
+              "spans": [
+                {
+                  "text": "<br />"
+                }
+              ]
+            },
+            {
+              "kind": "para",
+              "spans": [
+                {
+                  "text": "Bezug: Richtlinie (EU) 2024/1788 vom 13. Juni 2024 über gemeinsame Vorschriften für die Binnenmärkte für erneuerbares Gas, Erdgas und Wasserstoff, zur Änderung der Richtlinie (EU) 2023/1791 und zur Aufhebung der Richtlinie 2009/73/EG (Neufassung) (Abl. L 2024/1788, 15.07.2024, S. 1) ; Verordnung (EU) 2024/1789 vom 13. Juni 2024 über die Binnenmärkte für erneuerbares Gas, Erdgas sowie Wasserstoff, zur Änderung der Verordnungen (EU) Nr. 1227/2011, (EU) 2017/1938, (EU) 2019/942 und (EU) 2022/869 sowie des Beschlusses (EU) 2017/684 und zur Aufhebung der Verordnung (EG) Nr. 715/2009 (Neufassung) (Abl. L 2024/1789, 15.07.2024, S. 1)<br />"
+                }
+              ]
+            },
+            {
+              "kind": "para",
+              "spans": [
+                {
+                  "text": "<br />"
+                }
+              ]
+            },
+            {
+              "kind": "para",
+              "spans": [
+                {
+                  "text": "<strong>Beschlussempfehlung des Ausschusses: </strong>Änderungen; Annahme einer Entschließung"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "2. Beratung (BT): Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
+                  "href": "https://dserver.bundestag.de/btp/21/21115.pdf#P.14519"
+                },
+                {
+                  "text": " — Gestern, 01:00"
+                }
+              ],
+              "sub": "Plenarprotokoll"
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bericht gemäß § 96 Geschäftsordnung BT (BT): Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
+                  "href": "https://dserver.bundestag.de/btd/21/096/2109680.pdf"
+                },
+                {
+                  "text": " — 09.12.2026"
+                }
+              ],
+              "sub": "Drucksache Bericht"
+            }
+          ]
+        },
+        {
+          "heading": "Anstehende Termine",
+          "level": 2,
+          "blocks": [
+            {
+              "kind": "note",
+              "spans": [
+                {
+                  "text": "Keine bekannten Termine. Manuelle Termine in pipeline/curated/termine.manual.json pflegen."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Gesetzgebungs-Tracker (Stand)",
+          "level": 2,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "EEG (eeg-2024): Phase „1. Lesung\" — nächster Schritt: Weitere Beratung im federführenden Ausschuss"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Netzpaket (netzpaket): Phase „Ausschuss\" — nächster Schritt: Beratung in den Ausschüssen"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "GebMoG (gmodg): Phase „1. Lesung\" — nächster Schritt: Zuleitung an Bundestag, 1. Lesung steht aus"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "V2G (bidirektional): Phase „Referenten-entwurf\" — nächster Schritt: Kein terminierter nächster Schritt"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Netzentgelte (netzentgelte): Phase „Referenten-entwurf\" — nächster Schritt: BNetzA-Konsultation zur Netzentgeltsystematik läuft"
+                }
+              ]
+            },
+            {
+              "kind": "note",
+              "spans": [
+                {
+                  "text": "Automatisch generiert von der Energie-Kompass-Pipeline. Alle Meldungen mit Quellenlink;"
+                }
+              ]
+            },
+            {
+              "kind": "note",
+              "spans": [
+                {
+                  "text": "amtliche Quellen gemäß Quellenangabe (z. B. Bundesnetzagentur, BMWE)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-10",
       "title": "Energie-Kompass Briefing — 10.12.2026",
       "sections": [
@@ -10278,445 +10581,6 @@ const BRIEFINGS = {
                 },
                 {
                   "text": " — Gestern, 11:10"
-                }
-              ],
-              "sub": "Im bundesweiten Förderprogramm „MemoRails – Halt! Hier wird an NS-Geschichte erinnert“ haben 13 Projekte Gedenkzeichen an Bahnhöfen geschaffen und mit Bildungsangeboten die lokale Auseinandersetzung mit den NS-Verbrechen gestärkt. Die Ergebnisse werden vom 13. November 2026 bis zum 28. Februar 2027 im DB Museum Nürnberg präsentiert. Während des Nationalsozialismus waren Bahnhöfe Orte der Deportation, Zwangsarbeit und Verfolgung. Heute erinnern an 13 Bahnhöfen neue Gedenkzeichen an diese Geschichte. Im Programm „MemoRails“ haben Vereine, Bildungseinrichtungen, Gedenkstätten und Kommunen lokale NS-Geschichte erforscht und vermittelt. Das Programm der Stiftung Erinnerung, Verantwortung und Zukunft (EVZ) wird vom Beauftragten der Bundesregierung für Kultur und Medien (BKM) gefördert und in Zusammenarbeit mit der Deutschen Bahn umgesetzt. BKM hat für das Programm einmalig eine Million Euro zur Verfügung gestellt. Die Stiftung Erinnerung, Verantwortung und Zukunft (EVZ) beteiligt sich m..."
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Bundeskanzler Merz nimmt am Treffen der Europäischen Politischen Gemeinschaft (EPG) in Dublin teil",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-nimmt-am-treffen-der-europaeischen-politischen-gemeinschaft-epg-in-dublin-teil-2460230"
-                },
-                {
-                  "text": " — 06.11.2026"
-                }
-              ],
-              "sub": "Der Sprecher der Bundesregierung, Stefan Kornelius, teilt mit:"
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Bundeskanzler Merz empfängt den ungarischen Ministerpräsidenten Magyar",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-empfaengt-den-ungarischen-ministerpraesidenten-magyar-2460242"
-                },
-                {
-                  "text": " — 06.11.2026"
-                }
-              ],
-              "sub": "Der Sprecher der Bundesregierung, Stefan Kornelius, teilt mit:"
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "37 Jahre Mauerfall - Staatsminister Weimer: „Ein kritisches, wissenschaftlich fundiertes Geschichtsbewusstsein ist heute wichtiger denn je“",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/37-jahre-mauerfall-staatsminister-weimer-ein-kritisches-wissenschaftlich-fundiertes-geschichtsbewusstsein-ist-heute-wichtiger-denn-je--2460176"
-                },
-                {
-                  "text": " — 06.11.2026"
-                }
-              ],
-              "sub": "Zum 37. Jahrestag des Mauerfalls warnt Staatsminister für Kultur und Medien, Wolfram Weimer, vor Geschichtsrevisionismus und einer Verklärung der SED-Diktatur. Wer heute die DDR verkläre, erliege populistischen Vereinfachungen und verhöhne die Opfer. Staatsminister Weimer: „Fast drei Jahrzehnte lang war die Berliner Mauer das sichtbarste Symbol der brutalen Grenze mitten durch Deutschland und der Unfreiheit in der DDR. Ihre friedliche Überwindung hatte welthistorische Bedeutung und ermöglichte die Wiedervereinigung Deutschlands am 3. Oktober 1990. Die Schreckensszenarien des Kalten Krieges gehörten wenige Jahre später der Vergangenheit an.“ Staatsminister Weimer weiter: „Wir verdanken den Mauerfall den mutigen Menschen, die während der Friedlichen Revolution im Herbst 1989 in zahlreichen Städten der DDR für Freiheit, Demokratie und Menschenrechte auf die Straße gingen. In einer Zeit, in der autoritäre Ideen und politische Verlockungen wieder an Einfluss gewinnen, dürfen wir nicht ..."
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Staatsminister Weimer zum Gedenken an die Novemberpogrome: „Kein Platz für Antisemitismus -jüdisches Leben muss selbstverständlich und sicher sein“",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/staatsminister-weimer-zum-gedenken-an-die-novemberpogrome-kein-platz-fuer-antisemitismus-juedisches-leben-muss-selbstverstaendlich-und-sicher-sein--2460162"
-                },
-                {
-                  "text": " — 06.11.2026"
-                }
-              ],
-              "sub": "Staatsminister für Kultur und Medien, Wolfram Weimer, mahnt zum Jahrestag der Reichspogromnacht, das Erinnern an den 9. November 1938 sei kein Blick in die Vergangenheit, sondern Verpflichtung für Gegenwart und Zukunft. Antisemitismus und Hass dürften keinen Platz in unserer Gesellschaft haben. Staatsminister Weimer erklärte: „Die Novemberpogrome waren kein spontaner Ausbruch von Gewalt. Sie waren ein staatlich organisierter und gelenkter Terror, initiiert von einem Regime, das jüdische Menschen systematisch entrechtete, ausgrenzte und schließlich vernichten wollte. Zugleich offenbarten sie das Versagen einer Gesellschaft, in der zu viele schwiegen, wegschauten oder die Verbrechen unterstützten. Das Gedenken an den 9. November 1938 ist deshalb weit mehr als ein Blick in die Vergangenheit. Es verpflichtet uns für unsere Gegenwart und Zukunft. Gerade angesichts des zunehmenden Antisemitismus dürfen wir nicht vergessen, wohin Ausgrenzung, Menschenfeindlichkeit und Gleichgültigkeit fü..."
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Wiedereröffnung des Dokumentationszentrums Reichsparteitagsgelände in Nürnberg – Staatsminister Weimer: „Nürnberg zeigt, was es bedeutet, Verantwortung für die Vergangenheit zu übernehmen.“",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/wiedereroeffnung-des-dokumentationszentrums-reichsparteitagsgelaende-in-nuernberg-staatsminister-weimer-nuernberg-zeigt-was-es-bedeutet-verantwortung-fuer-die-vergangenheit-zu-uebernehmen--2459812"
-                },
-                {
-                  "text": " — 04.11.2026"
-                }
-              ],
-              "sub": "Im Rahmen einer Festveranstaltung wurde heute in Nürnberg das Dokumentationszentrum Reichsparteitagsgelände wiedereröffnet. Dabei wurde die neue Dauerausstellung „Nürnberg und die Reichsparteitage“ erstmals vorgestellt, die die Geschichte des Geländes multimedial und innovativ vermittelt. Anwesend waren unter anderem Christian Wulff, Bundespräsident a. D., Joachim Hermann, der Bayerische Staatsminister des Innern, für Sport und Integration sowie Oberbürgermeister Marcus König und Maria Bering, Stellvertretende Amtschefin des Beauftragten der Bundesregierung für Kultur und Medien (BKM), in Vertretung für Kulturstaatsminister Wolfram Weimer. Staatsminister Wolfram Weimer: „Das ehemalige Reichsparteitagsgelände ist ein Ort von besonderer historischer Bedeutung und eine eindringliche Mahnung an die Verbrechen des Nationalsozialismus. Die neue Ausstellung des Dokumentationszentrums setzt sich auf innovative Weise mit der propagandistischen Inszenierung des NS-Regimes auseinander sowie ..."
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Mendelssohn-Haus in Leipzig erhält 225.000 Euro für neue Dauerausstellung – Staatsminister Weimer: „Ein wertvolles Stück unseres musikalischen Erbes lebendig halten“",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/mendelssohn-haus-in-leipzig-erhaelt-225-000-euro-fuer-neue-dauerausstellung-staatsminister-weimer-ein-wertvolles-stueck-unseres-musikalischen-erbes-lebendig-halten--2459772"
-                },
-                {
-                  "text": " — 04.11.2026"
-                }
-              ],
-              "sub": "Anlässlich des heutigen Todestages von Felix Mendelssohn-Bartholdy freut sich der Beauftragte der Bundesregierung für Kultur und Medien, das Mendelssohn-Haus in Leipzig mit 225.000 Euro für die Modernisierung und Digitalisierung seiner Dauerausstellung zu unterstützen. Diese soll zum Festjahr 2027 fertiggestellt werden. Dann feiert das Mendelssohn-Haus sein 30-jähriges Bestehen und erinnert zugleich an den 100. Geburtstag seines Gründers Kurt Masur. Dazu erklärt Staatsminister Weimer: „Mit der Erneuerung der Dauerausstellung des Mendelssohn-Hauses halten wir ein wertvolles Stück unseres musikalischen Erbes lebendig und machen es in der Musikstadt Leipzig erfahrbar. Ich freue mich besonders auf die digitalen Angebote, etwa die Erweiterung des virtuellen Orchesters, in dem Besucher selbst den Taktstock übernehmen können. Zugleich ist es gerade in Zeiten erstarkenden Rechtsextremismus wichtig, auch die antisemitische Verunglimpfung Mendelssohns und die Schattenseiten seiner Rezepti..."
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Sitzung des Nationalen Sicherheitsrates im November 2026",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/sitzung-des-nationalen-sicherheitsrates-im-november-2026-2459662"
-                },
-                {
-                  "text": " — 03.11.2026"
-                }
-              ],
-              "sub": "Der Sprecher der Bundesregierung, Stefan Kornelius, teilt mit:"
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Staatsminister Weimer fördert Kampnagel-Umbau mit bis zu 60 Millionen Euro: „Was in Kampnagel passiert, ist wirklich Weltklasse“",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/staatsminister-weimer-foerdert-kampnagel-umbau-mit-bis-zu-60-millionen-euro-was-in-kampnagel-passiert-ist-wirklich-weltklasse--2459336"
-                },
-                {
-                  "text": " — 30.10.2026"
-                }
-              ],
-              "sub": "Kulturstaatsminister Wolfram Weimer nahm heute am offiziellen Spatenstich für die Erweiterung und Sanierung des Internationalen Produktionshauses Kampnagel in Hamburg teil. BKM unterstützt die Baumaßnahmen mit bis zu 60 Millionen Euro Fördermitteln. Kulturstaatsminister Weimer: „Kampnagel ist das größte Zuwendungsbauvorhaben meines Hauses dieses Jahr. Und das ist auch besonders verdient, denn dieser Ort hat über viele Jahre hinweg Herausragendes geleistet, aus einer Haltung der Widerständigkeit heraus, auch gegen die Politik. Dadurch ist große Kunst entstanden. Kampnagel ist weitaus mehr als ein Leuchtturm der freien und kulturellen Szene. Was hier passiert, ist wirklich Weltklasse. Deshalb freue ich mich sehr, dass BKM dieses wichtige Vorhaben mit 60 Millionen Euro unterstützt und das Bauvorhaben nun startet.“ In Zusammenarbeit mit dem Pariser Architekturbüro Lacaton & Vassal sollen die Maschinenfabrikhallen umfangreich modernisiert, erweitert und an steigende Bedarfe angepasst ..."
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Besuch des Staatspräsidenten Litauens, Gitanas Nausėda, in Berlin",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/besuch-des-staatspraesidenten-litauens-gitanas-naus%C4%97da-in-berlin-2459338"
-                },
-                {
-                  "text": " — 30.10.2026"
-                }
-              ],
-              "sub": "Der stellvertretende Sprecher der Bundesregierung, Sebastian Hille, teilt mit:"
-            }
-          ]
-        },
-        {
-          "heading": "Anstehende Termine",
-          "level": 2,
-          "blocks": [
-            {
-              "kind": "note",
-              "spans": [
-                {
-                  "text": "Keine bekannten Termine. Manuelle Termine in pipeline/curated/termine.manual.json pflegen."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Gesetzgebungs-Tracker (Stand)",
-          "level": 2,
-          "blocks": [
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "EEG (eeg-2024): Phase „1. Lesung\" — nächster Schritt: Weitere Beratung im federführenden Ausschuss"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Netzpaket (netzpaket): Phase „Ausschuss\" — nächster Schritt: Beratung in den Ausschüssen"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "GebMoG (gmodg): Phase „1. Lesung\" — nächster Schritt: Zuleitung an Bundestag, 1. Lesung steht aus"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "V2G (bidirektional): Phase „Referenten-entwurf\" — nächster Schritt: Kein terminierter nächster Schritt"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Netzentgelte (netzentgelte): Phase „Referenten-entwurf\" — nächster Schritt: BNetzA-Konsultation zur Netzentgeltsystematik läuft"
-                }
-              ]
-            },
-            {
-              "kind": "note",
-              "spans": [
-                {
-                  "text": "Automatisch generiert von der Energie-Kompass-Pipeline. Alle Meldungen mit Quellenlink;"
-                }
-              ]
-            },
-            {
-              "kind": "note",
-              "spans": [
-                {
-                  "text": "amtliche Quellen gemäß Quellenangabe (z. B. Bundesnetzagentur, BMWE)."
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-10",
-      "title": "Energie-Kompass Briefing — 10.11.2026",
-      "sections": [
-        {
-          "heading": "Neu seit gestern",
-          "level": 2,
-          "blocks": []
-        },
-        {
-          "heading": "BMWE",
-          "level": 3,
-          "blocks": [
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Bundesregierung lädt ein ins „House of Germany“ in Davos",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261110-house-of-germany-in-davos.html"
-                },
-                {
-                  "text": " — Heute, 09:30"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Wasserstoff für die deutsche Industrie: Dänisch-Deutsche Pipeline-Infrastruktur wird mit EHB-Förderung vorangetrieben",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261107-wasserstoff-deutsche-industrie-pipeline.html"
-                },
-                {
-                  "text": " — 07.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Neuabgrenzung der GRW-Regionalfördergebiete ab 2028: Gutachten liefert wichtige Grundlage für Abstimmungen zwischen Bund und Ländern",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261106-neuabgrenzung-grw-regionalfoerdergebiete.html"
-                },
-                {
-                  "text": " — 06.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Entwicklung der Produktion im Produzierenden Gewerbe - Berichtsmonat September 2026",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/Produzierendes-Gewerbe/2026/20261106-entwicklung-produzierendes-gewerbe-sept.html"
-                },
-                {
-                  "text": " — 06.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Branchenempfehlungen zur Stärkung von Wettbewerbsfähigkeit und Resilienz – Sozialpartner legen der Bundesregierung Ergebnispapiere vor",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261106-staerkung-von-wettbewerbsfaehigkeit.html"
-                },
-                {
-                  "text": " — 06.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Entwicklung der Auftragseingänge im Verarbeitenden Gewerbe Berichtsmonat September 2026",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/Verarbeitendes-Gewerbe/2026/20261105-entwicklung-verarbeitendes-gewerbe-sep.html"
-                },
-                {
-                  "text": " — 05.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "EU-Strategie für Nachhaltigen Tourismus veröffentlicht: Wettbewerb stärken und weiter Bürokratie abbauen",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261104-eu-strategie-nachhaltiger-tourismus.html"
-                },
-                {
-                  "text": " — 04.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Bundesministerin für Wirtschaft und Energie Katherina Reiche zu den ersten Ausschreibungsergebnissen für neue Gaskraftwerke und Langzeitkapazitäten nach dem Strom-Versorgungssicherheits- und Kapazitätsgesetz (StromVKG)",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261103-zitat-reiche-ausschreibungen-stromvkg.html"
-                },
-                {
-                  "text": " — 03.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Bundeswirtschaftsministerin Reiche besucht die ADIPEC in Abu Dhabi (VAE)",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261102-reiche-besucht-adipec.html"
-                },
-                {
-                  "text": " — 02.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "EU und Kanada bauen Handelsbeziehungen mit einem Abkommen zu digitalem Handel aus",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261102-eu-kanada-abkommen-digitaler-handel.html"
-                },
-                {
-                  "text": " — 02.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Staatssekretär Wetzel beim Energierat in Luxemburg: Sichere Energieversorgung im Winter und bezahlbare Netzentgelte für die Industrie",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/10/20261030-wetzel-bei-energierat-in-luxemburg.html"
-                },
-                {
-                  "text": " — 30.10.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Deutschland und Südkorea erneuern den energiepolitischen Dialog",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/10/20261030-deutschland-suedkorea-energiepolit-dialog.html"
-                },
-                {
-                  "text": " — 30.10.2026"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Bundesnetzagentur",
-          "level": 3,
-          "blocks": [
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "03.11.2026 - Ausschreibungen Biomasse-Anlagen",
-                  "href": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Biomasse/Okt2026/artikel.html"
-                },
-                {
-                  "text": " — heute eingesammelt"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "03.11.2026 - Solar Aufdach: Gebotstermin",
-                  "href": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Solaranlagen2/Okt2026/artikel.html"
-                },
-                {
-                  "text": " — heute eingesammelt"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Verschiebung der Entscheidung zum WACC Gas",
-                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261105_WACC_Gas.html"
-                },
-                {
-                  "text": " — 05.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Ergebnisse der Ausschreibungen für Aufdach-Solaranlagen und Biomasseanlagen zum 1. Oktober 2026",
-                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261103_Solar2_Biomasse.html"
-                },
-                {
-                  "text": " — 03.11.2026"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "StromVKG - Ergebnisse der ersten Ausschreibung für Langzeitkapazitäten",
-                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261103_StromVKG.html"
-                },
-                {
-                  "text": " — 03.11.2026"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Bundesregierung",
-          "level": 3,
-          "blocks": [
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "13 neue Erinnerungsorte an Bahnhöfen machen NS-Geschichte in ganz Deutschland sichtbar: „Erinnerung braucht jede und jeden von uns“",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/13-neue-erinnerungsorte-an-bahnhoefen-machen-ns-geschichte-in-ganz-deutschland-sichtbar-erinnerung-braucht-jede-und-jeden-von-uns--2460368"
-                },
-                {
-                  "text": " — Heute, 11:10"
                 }
               ],
               "sub": "Im bundesweiten Förderprogramm „MemoRails – Halt! Hier wird an NS-Geschichte erinnert“ haben 13 Projekte Gedenkzeichen an Bahnhöfen geschaffen und mit Bildungsangeboten die lokale Auseinandersetzung mit den NS-Verbrechen gestärkt. Die Ergebnisse werden vom 13. November 2026 bis zum 28. Februar 2027 im DB Museum Nürnberg präsentiert. Während des Nationalsozialismus waren Bahnhöfe Orte der Deportation, Zwangsarbeit und Verfolgung. Heute erinnern an 13 Bahnhöfen neue Gedenkzeichen an diese Geschichte. Im Programm „MemoRails“ haben Vereine, Bildungseinrichtungen, Gedenkstätten und Kommunen lokale NS-Geschichte erforscht und vermittelt. Das Programm der Stiftung Erinnerung, Verantwortung und Zukunft (EVZ) wird vom Beauftragten der Bundesregierung für Kultur und Medien (BKM) gefördert und in Zusammenarbeit mit der Deutschen Bahn umgesetzt. BKM hat für das Programm einmalig eine Million Euro zur Verfügung gestellt. Die Stiftung Erinnerung, Verantwortung und Zukunft (EVZ) beteiligt sich m..."
