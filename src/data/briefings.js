@@ -3,6 +3,243 @@
 const BRIEFINGS = {
   "all": [
     {
+      "date": "2026-12-13",
+      "title": "Energie-Kompass Briefing — 13.12.2026",
+      "sections": [
+        {
+          "heading": "Neu seit gestern",
+          "level": 2,
+          "blocks": []
+        },
+        {
+          "heading": "BMWE",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundesministerin für Wirtschaft und Energie Katherina Reiche zu dem 12. Deutsch-Französischen Wirtschaftstag",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-zitat-reiche-wirtschaftstag.html"
+                },
+                {
+                  "text": " — 11.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Kochel am See, Worpswede und Tecklenburg als Best Tourism Villages ausgezeichnet",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-best-tourism-villages-ausgezeichnet.html"
+                },
+                {
+                  "text": " — 11.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Beratung des Bundestags zu wesentlichen Novellierungen des Energierechts",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-novellierungen-des-energierechts.html"
+                },
+                {
+                  "text": " — 11.12.2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Bundesnetzagentur",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundesnetzagentur unterstützt mehr Betriebsqualität auf der Schiene",
+                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261211_Eisenbahn.html"
+                },
+                {
+                  "text": " — 11.12.2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Bundesregierung",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Wettbewerb für das Denkmal für die polnischen Opfer des Zweiten Weltkriegs und der deutschen Besatzung in Polen von 1939 bis 1945 entschieden",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/wettbewerb-fuer-das-denkmal-fuer-die-polnischen-opfer-des-zweiten-weltkriegs-und-der-deutschen-besatzung-in-polen-von-1939-bis-1945-entschieden-2466126"
+                },
+                {
+                  "text": " — 11.12.2026"
+                }
+              ],
+              "sub": "Am 11. Dezember hat ein unabhängiges, paritätisch mit Vertreterinnen und Vertretern aus Deutschland und Polen besetztes Preisgericht seine Entscheidung im Gestaltungswettbewerb für ein Denkmal für die polnischen Opfer des Zweiten Weltkriegs und der deutschen Besatzung in Polen von 1939 bis 1945 getroffen. Den ersten Preis vergab die Jury an den Entwurf von Natalia Romik, Warschau. Die an den Wettbewerb anschließende Errichtung des Denkmals ist für die Jahre 2027 bis 2028 vorgesehen. Der Gedenkort soll auf dem Grundstück neben dem Bundeskanzleramt errichtet werden. Dort befand sich einst die Kroll-Oper, in der Adolf Hitler am 1. September 1939 vor dem Reichstag seine zentrale propagandistische Rede zum deutschen Überfall auf Polen hielt. Dr. Wolfram Weimer, Staatsminister für Kultur und Medien: „Mit der Entscheidung für einen Siegerentwurf nimmt ein bedeutendes Vorhaben Gestalt an: Mitten in Berlin, an einem Ort von besonderer historischer Bedeutung, wird ein Denkmal entstehen, das..."
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundeskanzler Merz gratuliert dem Premierminister des Staates Israel, Gadi Eisenkot",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-gratuliert-dem-premierminister-des-staates-israel-gadi-eisenkot-2466124"
+                },
+                {
+                  "text": " — 11.12.2026"
+                }
+              ],
+              "sub": "Sehr geehrter Herr Premierminister, zu Ihrer Amtsübernahme als Premierminister des Staates Israel übermittle ich Ihnen meine herzlichsten Glückwünsche. Sie treten Ihr Amt in herausfordernden Zeiten an. Seien Sie versichert: Deutschland steht fest an der Seite Israels. Wir stehen für Israels Sicherheit und Existenzrecht ein. Dies ist Lehre aus der Shoah und Teil der deutschen Identität. Die Freundschaft mit Israel liegt mir persönlich sehr am Herzen. Sie beruht auf dem gemeinsamen Respekt vor der Menschenwürde und dem Recht. Ich bin der festen Überzeugung, dass es uns gemeinsam gelingen kann, die Beziehungen zwischen Israel und Europa zu verbessern und an Frieden und Stabilität in der Region zu arbeiten. Ich freue mich auf unsere Zusammenarbeit und darauf, Sie bald in Berlin begrüßen zu dürfen. Für die Bewältigung Ihrer Aufgaben wünsche ich Ihnen stets eine glückliche Hand und alles Gute. Mit freundlichen Grüßen Friedrich Merz Bundeskanzler der Bundesrepublik Deutschland"
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundeskanzler Merz telefoniert mit dem neu gewählten Premierminister von Israel, Gadi Eisenkot",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-telefoniert-mit-dem-neu-gewaehlten-premierminister-von-israel-gadi-eisenkot-2466122"
+                },
+                {
+                  "text": " — 11.12.2026"
+                }
+              ],
+              "sub": "Der Sprecher der Bundesregierung, Stefan Kornelius, teilt mit:"
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundeskanzler Merz reist zum G20-Gipfel in die Vereinigten Staaten von Amerika",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-reist-zum-g20-gipfel-in-die-vereinigten-staaten-von-amerika-2466112"
+                },
+                {
+                  "text": " — 11.12.2026"
+                }
+              ],
+              "sub": "Der stellvertretende Sprecher der Bundesregierung, Steffen Meyer, teilt mit:"
+            }
+          ]
+        },
+        {
+          "heading": "Bundestag DIP",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "2. Beratung (BT): Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
+                  "href": "https://dserver.bundestag.de/btp/21/21115.pdf#P.14519"
+                },
+                {
+                  "text": " — 10.12.2026"
+                }
+              ],
+              "sub": "Plenarprotokoll"
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bericht gemäß § 96 Geschäftsordnung BT (BT): Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
+                  "href": "https://dserver.bundestag.de/btd/21/096/2109680.pdf"
+                },
+                {
+                  "text": " — 09.12.2026"
+                }
+              ],
+              "sub": "Drucksache Bericht"
+            }
+          ]
+        },
+        {
+          "heading": "Anstehende Termine",
+          "level": 2,
+          "blocks": [
+            {
+              "kind": "note",
+              "spans": [
+                {
+                  "text": "Keine bekannten Termine. Manuelle Termine in pipeline/curated/termine.manual.json pflegen."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Gesetzgebungs-Tracker (Stand)",
+          "level": 2,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "EEG (eeg-2024): Phase „1. Lesung\" — nächster Schritt: Weitere Beratung im federführenden Ausschuss"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Netzpaket (netzpaket): Phase „Ausschuss\" — nächster Schritt: Beratung in den Ausschüssen"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "GebMoG (gmodg): Phase „1. Lesung\" — nächster Schritt: Zuleitung an Bundestag, 1. Lesung steht aus"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "V2G (bidirektional): Phase „Referenten-entwurf\" — nächster Schritt: Kein terminierter nächster Schritt"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Netzentgelte (netzentgelte): Phase „Referenten-entwurf\" — nächster Schritt: BNetzA-Konsultation zur Netzentgeltsystematik läuft"
+                }
+              ]
+            },
+            {
+              "kind": "note",
+              "spans": [
+                {
+                  "text": "Automatisch generiert von der Energie-Kompass-Pipeline. Alle Meldungen mit Quellenlink;"
+                }
+              ]
+            },
+            {
+              "kind": "note",
+              "spans": [
+                {
+                  "text": "amtliche Quellen gemäß Quellenangabe (z. B. Bundesnetzagentur, BMWE)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-12",
       "title": "Energie-Kompass Briefing — 12.12.2026",
       "sections": [
@@ -10356,112 +10593,6 @@ const BRIEFINGS = {
                 }
               ],
               "sub": "Drucksache Beschlussempfehlung und Bericht"
-            }
-          ]
-        },
-        {
-          "heading": "Anstehende Termine",
-          "level": 2,
-          "blocks": [
-            {
-              "kind": "note",
-              "spans": [
-                {
-                  "text": "Keine bekannten Termine. Manuelle Termine in pipeline/curated/termine.manual.json pflegen."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Gesetzgebungs-Tracker (Stand)",
-          "level": 2,
-          "blocks": [
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "EEG (eeg-2024): Phase „1. Lesung\" — nächster Schritt: Weitere Beratung im federführenden Ausschuss"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Netzpaket (netzpaket): Phase „Ausschuss\" — nächster Schritt: Beratung in den Ausschüssen"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "GebMoG (gmodg): Phase „1. Lesung\" — nächster Schritt: Zuleitung an Bundestag, 1. Lesung steht aus"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "V2G (bidirektional): Phase „Referenten-entwurf\" — nächster Schritt: Kein terminierter nächster Schritt"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Netzentgelte (netzentgelte): Phase „Referenten-entwurf\" — nächster Schritt: BNetzA-Konsultation zur Netzentgeltsystematik läuft"
-                }
-              ]
-            },
-            {
-              "kind": "note",
-              "spans": [
-                {
-                  "text": "Automatisch generiert von der Energie-Kompass-Pipeline. Alle Meldungen mit Quellenlink;"
-                }
-              ]
-            },
-            {
-              "kind": "note",
-              "spans": [
-                {
-                  "text": "amtliche Quellen gemäß Quellenangabe (z. B. Bundesnetzagentur, BMWE)."
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-12",
-      "title": "Energie-Kompass Briefing — 12.11.2026",
-      "sections": [
-        {
-          "heading": "Neu seit gestern",
-          "level": 2,
-          "blocks": []
-        },
-        {
-          "heading": "Bundesregierung",
-          "level": 3,
-          "blocks": [
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Der Orden Pour le mérite hat Bernhard Schölkopf, Anne L’Huillier und Christoph Ransmayr als neue Mitglieder gewählt – Staatsminister Weimer: „Ihre Arbeiten stehen für die Kraft menschlicher Erkenntnis, für Kreativität und freiheitliches Denken“",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/der-orden-pour-le-m%C3%A9rite-hat-bernhard-schoelkopf-anne-l-huillier-und-christoph-ransmayr-als-neue-mitglieder-gewaehlt-staatsminister-weimer-ihre-arbeiten-stehen-fuer-die-kraft-menschlicher-erkenntnis-fuer-kreativitaet-und-freiheitliches-denken--2460698"
-                },
-                {
-                  "text": " — Heute, 11:35"
-                }
-              ],
-              "sub": "Das Kapitel des Ordens hat in seiner Sitzung am 27. September 2026 in Hamburg den Informatiker Bernhard Schölkopf als inländisches Mitglied und die französisch-schwedische Physikerin und Nobelpreisträgerin Anne L’Huillier sowie den österreichischen Schriftsteller Christoph Ransmayr als ausländische Mitglieder in den Orden gewählt. Die neuen Mitglieder haben inzwischen ihre Wahl angenommen. Dem Orden gehören somit 35 inländische und 39 ausländische Mitglieder, darunter 17 Nobelpreisträgerinnen und Nobelpreisträger an. Die Überreichung der großen Ordenszeichen an die insgesamt sieben in diesem Jahr neugewählten Mitglieder findet am 30. Mai 2027 in Anwesenheit des Bundespräsidenten im Konzerthaus Berlin statt. Dazu erklärt Staatsminister Weimer: „Ich gratuliere Bernhard Schölkopf, Anne L’Huillier und Christoph Ransmayr ganz herzlich zu ihrer Wahl in den Orden, der auf eine lange und ehrenvolle Geschichte zurückblickt. Ihre Arbeiten stehen für die Kraft menschlicher Erkenntnis, für Kr..."
             }
           ]
         },
