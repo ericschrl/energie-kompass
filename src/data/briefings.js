@@ -3,6 +3,393 @@
 const BRIEFINGS = {
   "all": [
     {
+      "date": "2026-12-14",
+      "title": "Energie-Kompass Briefing — 14.12.2026",
+      "sections": [
+        {
+          "heading": "Neu seit gestern",
+          "level": 2,
+          "blocks": []
+        },
+        {
+          "heading": "BMWE",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "[Die wirtschaftliche Lage in Deutschland im Dezember 2026[1]](https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/Wirtschaftliche-Lage/2026/20261214-wirt-lage-deutschland-dez-2026.html) — Heute, 12:00"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Veröffentlichungstermine der Pressemitteilungen",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261214-veroeffentlichungstermine-pm.html"
+                },
+                {
+                  "text": " — Heute, 04:30"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "CO₂-Differenzverträge: Bundeswirtschaftsministerium unterstützt 13 Projekte zur industriellen Modernisierung",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261214-co2-differenzvertraege.html"
+                },
+                {
+                  "text": " — Heute, 03:30"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundesministerin für Wirtschaft und Energie Katherina Reiche zu dem 12. Deutsch-Französischen Wirtschaftstag",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-zitat-reiche-wirtschaftstag.html"
+                },
+                {
+                  "text": " — 11.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Kochel am See, Worpswede und Tecklenburg als Best Tourism Villages ausgezeichnet",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-best-tourism-villages-ausgezeichnet.html"
+                },
+                {
+                  "text": " — 11.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Beratung des Bundestags zu wesentlichen Novellierungen des Energierechts",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-novellierungen-des-energierechts.html"
+                },
+                {
+                  "text": " — 11.12.2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Bundesnetzagentur",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundesnetzagentur unterstützt mehr Betriebsqualität auf der Schiene",
+                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261211_Eisenbahn.html"
+                },
+                {
+                  "text": " — 11.12.2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Bundesregierung",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Kulturbauten-Initiative: 16,7 Millionen Euro für Kulturbauten von nationaler Bedeutung – Staatsminister Weimer: „Zukunft braucht Herkunft. Wir investieren in die kulturellen Gehäuse unserer Identität“",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/kulturbauten-initiative-16-7-millionen-euro-fuer-kulturbauten-von-nationaler-bedeutung-staatsminister-weimer-zukunft-braucht-herkunft-wir-investieren-in-die-kulturellen-gehaeuse-unserer-identitaet--2466212"
+                },
+                {
+                  "text": " — Heute, 13:01"
+                }
+              ],
+              "sub": "Im Rahmen der Kulturbauteninitiative hat Staatsminister Wolfram Weimer heute Förderbescheide in Höhe von 16,7 Millionen Euro für Bauvorhaben ausgewählter Kulturbauten übergeben. Bei einem Empfang im Bundeskanzleramt gratulierte er den anwesenden Projektbeteiligten und würdigte ihr Engagement für den Erhalt des kulturellen Erbes. Folgende Kulturbauten profitieren von Förderungen: • Wartburg, Eisenach, Thüringen • Sammlung Prinzhorn, Heidelberg, Baden-Württemberg • Marine-Ehrenmal in Laboe, Kiel, Schleswig-Holstein • Bad Hersfelder Festspiele, Bad Hersfeld, Hessen Staatsminister Weimer: „Wir bewahren, schützen und entwickeln diese Orte weiter. Denn sie sind weit mehr als steinerne Zeugnisse unserer Vergangenheit. Sie stehen für das, was uns ausmacht: für unsere gemeinsame Geschichte, unsere Identität und die Vielfalt unseres kulturellen Lebens. Mit der Förderung dieser vier herausragenden Kulturbauten setzen wir deshalb auch ein klares Bekenntnis zum Erhalt dieser We..."
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Wettbewerb für das Denkmal für die polnischen Opfer des Zweiten Weltkriegs und der deutschen Besatzung in Polen von 1939 bis 1945 entschieden",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/wettbewerb-fuer-das-denkmal-fuer-die-polnischen-opfer-des-zweiten-weltkriegs-und-der-deutschen-besatzung-in-polen-von-1939-bis-1945-entschieden-2466126"
+                },
+                {
+                  "text": " — 11.12.2026"
+                }
+              ],
+              "sub": "Am 11. Dezember hat ein unabhängiges, paritätisch mit Vertreterinnen und Vertretern aus Deutschland und Polen besetztes Preisgericht seine Entscheidung im Gestaltungswettbewerb für ein Denkmal für die polnischen Opfer des Zweiten Weltkriegs und der deutschen Besatzung in Polen von 1939 bis 1945 getroffen. Den ersten Preis vergab die Jury an den Entwurf von Natalia Romik, Warschau. Die an den Wettbewerb anschließende Errichtung des Denkmals ist für die Jahre 2027 bis 2028 vorgesehen. Der Gedenkort soll auf dem Grundstück neben dem Bundeskanzleramt errichtet werden. Dort befand sich einst die Kroll-Oper, in der Adolf Hitler am 1. September 1939 vor dem Reichstag seine zentrale propagandistische Rede zum deutschen Überfall auf Polen hielt. Dr. Wolfram Weimer, Staatsminister für Kultur und Medien: „Mit der Entscheidung für einen Siegerentwurf nimmt ein bedeutendes Vorhaben Gestalt an: Mitten in Berlin, an einem Ort von besonderer historischer Bedeutung, wird ein Denkmal entstehen, das..."
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundeskanzler Merz gratuliert dem Premierminister des Staates Israel, Gadi Eisenkot",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-gratuliert-dem-premierminister-des-staates-israel-gadi-eisenkot-2466124"
+                },
+                {
+                  "text": " — 11.12.2026"
+                }
+              ],
+              "sub": "Sehr geehrter Herr Premierminister, zu Ihrer Amtsübernahme als Premierminister des Staates Israel übermittle ich Ihnen meine herzlichsten Glückwünsche. Sie treten Ihr Amt in herausfordernden Zeiten an. Seien Sie versichert: Deutschland steht fest an der Seite Israels. Wir stehen für Israels Sicherheit und Existenzrecht ein. Dies ist Lehre aus der Shoah und Teil der deutschen Identität. Die Freundschaft mit Israel liegt mir persönlich sehr am Herzen. Sie beruht auf dem gemeinsamen Respekt vor der Menschenwürde und dem Recht. Ich bin der festen Überzeugung, dass es uns gemeinsam gelingen kann, die Beziehungen zwischen Israel und Europa zu verbessern und an Frieden und Stabilität in der Region zu arbeiten. Ich freue mich auf unsere Zusammenarbeit und darauf, Sie bald in Berlin begrüßen zu dürfen. Für die Bewältigung Ihrer Aufgaben wünsche ich Ihnen stets eine glückliche Hand und alles Gute. Mit freundlichen Grüßen Friedrich Merz Bundeskanzler der Bundesrepublik Deutschland"
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundeskanzler Merz telefoniert mit dem neu gewählten Premierminister von Israel, Gadi Eisenkot",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-telefoniert-mit-dem-neu-gewaehlten-premierminister-von-israel-gadi-eisenkot-2466122"
+                },
+                {
+                  "text": " — 11.12.2026"
+                }
+              ],
+              "sub": "Der Sprecher der Bundesregierung, Stefan Kornelius, teilt mit:"
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundeskanzler Merz reist zum G20-Gipfel in die Vereinigten Staaten von Amerika",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-reist-zum-g20-gipfel-in-die-vereinigten-staaten-von-amerika-2466112"
+                },
+                {
+                  "text": " — 11.12.2026"
+                }
+              ],
+              "sub": "Der stellvertretende Sprecher der Bundesregierung, Steffen Meyer, teilt mit:"
+            }
+          ]
+        },
+        {
+          "heading": "Bundestag DIP",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
+                  "href": "https://dip.bundestag.de/vorgang/339536"
+                },
+                {
+                  "text": " — Heute, 13:12"
+                }
+              ],
+              "sub": "Abgelehnt — Aufhebung des Erneuerbare-Energien-Gesetzes (EEG 2023)"
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
+                  "href": "https://dip.bundestag.de/vorgang/333129"
+                },
+                {
+                  "text": " — Heute, 12:35"
+                }
+              ],
+              "sub": "Beschlussempfehlung liegt vor — Umsetzung EU-rechtlicher Vorgaben betr. Wasserstoff- und Erdgasinfrastrukturen, u.a. Regelungen zur Netzentwicklungsplanung Gas und Wasserstoff, Einführung einer Netzentwicklungsplanung für Wasserstoffverteilernetze sowie von Planungsinstrumenten für die Transformation der Gasnetze auf Verteilernetzebene (Verteilernetzentwicklungspläne), Entflechtung im Wasserstoffbereich, Vermeidung von Rückbauverpflichtungen bei dauerhaften oder teilweisen Außerbetriebnahmen von Gasversorgungsnetzen, Zertifizierung von Wasserstoff-Transportnetzbetreibern, zum Zugang und Anschluss von künftiger Wasserstoffinfrastruktur und Biomethan, zu Netzentgelten für Gas und Wasserstoff, Aufgaben der Betreiber von Wasserstoffnetzen, Wasserstoffspeichern und Wasserstoffterminals, zur Überwachung durch die Regulierungsbehörden im Wasserstoffbereich sowie zur Gas- und Wasserstoff-Kennzeichnung im Rahmen von Versorgungsverträgen; Anpassung der Begriffsbestimmungen im Energiewirtschaftsrecht, insbes. betr. Wasserstoffwirtschaft, redaktionelle Änderungen und Korrekturen, Klarstellungen, Folgeänderungen;<br />"
+            },
+            {
+              "kind": "para",
+              "spans": [
+                {
+                  "text": "Einfügung, Änderung und Aufhebung zahlreicher §§ Energiewirtschaftsgesetz sowie Änderung des Langtitels in Gesetz über die Elektrizitäts-, Gas- und Wasserstoffversorgung, Einfügung und Änderung versch. §§ in weiteren 5 Gesetzen und 4 Rechtsverordnungen; Verordnungsermächtigung<br />"
+                }
+              ]
+            },
+            {
+              "kind": "para",
+              "spans": [
+                {
+                  "text": "<br />"
+                }
+              ]
+            },
+            {
+              "kind": "para",
+              "spans": [
+                {
+                  "text": "Bezug: Richtlinie (EU) 2024/1788 vom 13. Juni 2024 über gemeinsame Vorschriften für die Binnenmärkte für erneuerbares Gas, Erdgas und Wasserstoff, zur Änderung der Richtlinie (EU) 2023/1791 und zur Aufhebung der Richtlinie 2009/73/EG (Neufassung) (Abl. L 2024/1788, 15.07.2024, S. 1) ; Verordnung (EU) 2024/1789 vom 13. Juni 2024 über die Binnenmärkte für erneuerbares Gas, Erdgas sowie Wasserstoff, zur Änderung der Verordnungen (EU) Nr. 1227/2011, (EU) 2017/1938, (EU) 2019/942 und (EU) 2022/869 sowie des Beschlusses (EU) 2017/684 und zur Aufhebung der Verordnung (EG) Nr. 715/2009 (Neufassung) (Abl. L 2024/1789, 15.07.2024, S. 1)<br />"
+                }
+              ]
+            },
+            {
+              "kind": "para",
+              "spans": [
+                {
+                  "text": "<br />"
+                }
+              ]
+            },
+            {
+              "kind": "para",
+              "spans": [
+                {
+                  "text": "<strong>Beschlussempfehlung des Ausschusses: </strong>Änderungen; Annahme einer Entschließung"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Unterrichtung über Gesetzesbeschluss des BT (BR): Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
+                  "href": "https://dserver.bundestag.de/brd/2026/0729-26.pdf"
+                },
+                {
+                  "text": " — 11.12.2026"
+                }
+              ],
+              "sub": "Drucksache Gesetzesbeschluss"
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Unterrichtung über Gesetzesbeschluss des BT (BR): Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
+                  "href": "https://dserver.bundestag.de/brd/2026/0729-26(zu"
+                },
+                {
+                  "text": ".pdf) — 11.12.2026"
+                }
+              ],
+              "sub": "Drucksache Beschluss"
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Empfehlungen der Ausschüsse (BR): Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
+                  "href": "https://dserver.bundestag.de/brd/2026/0729-1-26.pdf"
+                },
+                {
+                  "text": " — 11.12.2026"
+                }
+              ],
+              "sub": "Drucksache Empfehlungen"
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "2. Beratung (BT): Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
+                  "href": "https://dserver.bundestag.de/btp/21/21115.pdf#P.14519"
+                },
+                {
+                  "text": " — 10.12.2026"
+                }
+              ],
+              "sub": "Plenarprotokoll"
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bericht gemäß § 96 Geschäftsordnung BT (BT): Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
+                  "href": "https://dserver.bundestag.de/btd/21/096/2109680.pdf"
+                },
+                {
+                  "text": " — 09.12.2026"
+                }
+              ],
+              "sub": "Drucksache Bericht"
+            }
+          ]
+        },
+        {
+          "heading": "Anstehende Termine",
+          "level": 2,
+          "blocks": [
+            {
+              "kind": "note",
+              "spans": [
+                {
+                  "text": "Keine bekannten Termine. Manuelle Termine in pipeline/curated/termine.manual.json pflegen."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Gesetzgebungs-Tracker (Stand)",
+          "level": 2,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "EEG (eeg-2024): Phase „1. Lesung\" — nächster Schritt: Weitere Beratung im federführenden Ausschuss"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Netzpaket (netzpaket): Phase „Ausschuss\" — nächster Schritt: Beratung in den Ausschüssen"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "GebMoG (gmodg): Phase „1. Lesung\" — nächster Schritt: Zuleitung an Bundestag, 1. Lesung steht aus"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "V2G (bidirektional): Phase „Referenten-entwurf\" — nächster Schritt: Kein terminierter nächster Schritt"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Netzentgelte (netzentgelte): Phase „Referenten-entwurf\" — nächster Schritt: BNetzA-Konsultation zur Netzentgeltsystematik läuft"
+                }
+              ]
+            },
+            {
+              "kind": "note",
+              "spans": [
+                {
+                  "text": "Automatisch generiert von der Energie-Kompass-Pipeline. Alle Meldungen mit Quellenlink;"
+                }
+              ]
+            },
+            {
+              "kind": "note",
+              "spans": [
+                {
+                  "text": "amtliche Quellen gemäß Quellenangabe (z. B. Bundesnetzagentur, BMWE)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-13",
       "title": "Energie-Kompass Briefing — 13.12.2026",
       "sections": [
@@ -10290,270 +10677,6 @@ const BRIEFINGS = {
                 }
               ],
               "sub": "Plenarprotokoll"
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Beschlussempfehlung und Bericht (BT): Gesetz zur Änderung des Energiewirtschaftsgesetzes zur Gewährung eines Zuschusses zu den Übertragungsnetzkosten für die Jahre 2027 bis 2029",
-                  "href": "https://dserver.bundestag.de/btd/21/091/2109154.pdf"
-                },
-                {
-                  "text": " — 11.11.2026"
-                }
-              ],
-              "sub": "Drucksache Beschlussempfehlung und Bericht"
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Bericht gemäß § 96 Geschäftsordnung BT (BT): Gesetz zur Änderung des Energiewirtschaftsgesetzes zur Gewährung eines Zuschusses zu den Übertragungsnetzkosten für die Jahre 2027 bis 2029",
-                  "href": "https://dserver.bundestag.de/btd/21/091/2109175.pdf"
-                },
-                {
-                  "text": " — 11.11.2026"
-                }
-              ],
-              "sub": "Drucksache Bericht"
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Beschlussempfehlung und Bericht (BT): Gesetz zur Änderung des Erneuerbare-Energien-Gesetzes und weiterer Vorschriften zur Umsetzung unionsrechtlicher Vorgaben im Stromsektor",
-                  "href": "https://dserver.bundestag.de/btd/21/091/2109137.pdf"
-                },
-                {
-                  "text": " — 11.11.2026"
-                }
-              ],
-              "sub": "Drucksache Beschlussempfehlung und Bericht"
-            }
-          ]
-        },
-        {
-          "heading": "Anstehende Termine",
-          "level": 2,
-          "blocks": [
-            {
-              "kind": "note",
-              "spans": [
-                {
-                  "text": "Keine bekannten Termine. Manuelle Termine in pipeline/curated/termine.manual.json pflegen."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Gesetzgebungs-Tracker (Stand)",
-          "level": 2,
-          "blocks": [
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "EEG (eeg-2024): Phase „1. Lesung\" — nächster Schritt: Weitere Beratung im federführenden Ausschuss"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Netzpaket (netzpaket): Phase „Ausschuss\" — nächster Schritt: Beratung in den Ausschüssen"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "GebMoG (gmodg): Phase „1. Lesung\" — nächster Schritt: Zuleitung an Bundestag, 1. Lesung steht aus"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "V2G (bidirektional): Phase „Referenten-entwurf\" — nächster Schritt: Kein terminierter nächster Schritt"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Netzentgelte (netzentgelte): Phase „Referenten-entwurf\" — nächster Schritt: BNetzA-Konsultation zur Netzentgeltsystematik läuft"
-                }
-              ]
-            },
-            {
-              "kind": "note",
-              "spans": [
-                {
-                  "text": "Automatisch generiert von der Energie-Kompass-Pipeline. Alle Meldungen mit Quellenlink;"
-                }
-              ]
-            },
-            {
-              "kind": "note",
-              "spans": [
-                {
-                  "text": "amtliche Quellen gemäß Quellenangabe (z. B. Bundesnetzagentur, BMWE)."
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-13",
-      "title": "Energie-Kompass Briefing — 13.11.2026",
-      "sections": [
-        {
-          "heading": "Neu seit gestern",
-          "level": 2,
-          "blocks": []
-        },
-        {
-          "heading": "BMWE",
-          "level": 3,
-          "blocks": [
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Italienisches Finanzministerium richtet erstes deutsch-italienisches makroökonomisches Forum in Rom aus",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Aussenwirtschaft/erstes-makrooekonomisches-Forum-de-it.html"
-                },
-                {
-                  "text": " — Heute, 11:00"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Die wirtschaftliche Lage in Deutschland im November 20261",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/Wirtschaftliche-Lage/2026/20261113-wirt-lage-deutschland-nov-2026.html"
-                },
-                {
-                  "text": " — Heute, 09:00"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Die Kultur- und Kreativwirtschaft wächst und trotzt schwierigen Zeiten",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261112-kultur-und-kreativwirtschaft-waechst.html"
-                },
-                {
-                  "text": " — Gestern, 01:30"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Bundesregierung",
-          "level": 3,
-          "blocks": [
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Wolf Biermann wird 90 – Staatsminister Weimer würdigt den Liedermacher als unbeugsame Stimme der Freiheit",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/wolf-biermann-wird-90-staatsminister-weimer-wuerdigt-den-liedermacher-als-unbeugsame-stimme-der-freiheit-2460918"
-                },
-                {
-                  "text": " — Heute, 10:15"
-                }
-              ],
-              "sub": "Staatsminister für Kultur und Medien Wolfram Weimer gratuliert dem Liedermacher und Lyriker Wolf Biermann zu dessen 90. Geburtstag am 15. November 2026. Staatsminister Weimer erklärte vorab: „Wolf Biermann ist ein außergewöhnlicher Künstler und eine der prägenden Stimmen des Widerstands gegen die SED-Diktatur. Mit seinen Liedern und Gedichten forderte er das Regime heraus und ließ sich auch durch Repressionen und Auftrittsverbote nicht zum Schweigen bringen. Sein Mut und seine Beharrlichkeit erschienen der SED-Führung als Gefahr für ihren Machterhalt. Seine Ausbürgerung aus der DDR 1976 setzte eine große Solidaritätsbewegung in Ost und West in Gang. Aus dem Freiheitskampf der DDR-Bevölkerung ist Biermanns Name seitdem nicht wegzudenken. Mit seiner Kunst und seiner Haltung hat Wolf Biermann eindrucksvoll gezeigt, welche Kraft das freie Wort entfalten kann. Seine Lieder haben bis heute nichts von ihrer Wirkung verloren. Zu seinem 90. Geburtstag gratuliere ich ihm herzlich und wünsch..."
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Der Orden Pour le mérite hat Bernhard Schölkopf, Anne L’Huillier und Christoph Ransmayr als neue Mitglieder gewählt – Staatsminister Weimer: „Ihre Arbeiten stehen für die Kraft menschlicher Erkenntnis, für Kreativität und freiheitliches Denken“",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/der-orden-pour-le-m%C3%A9rite-hat-bernhard-schoelkopf-anne-l-huillier-und-christoph-ransmayr-als-neue-mitglieder-gewaehlt-staatsminister-weimer-ihre-arbeiten-stehen-fuer-die-kraft-menschlicher-erkenntnis-fuer-kreativitaet-und-freiheitliches-denken--2460698"
-                },
-                {
-                  "text": " — Gestern, 11:35"
-                }
-              ],
-              "sub": "Das Kapitel des Ordens hat in seiner Sitzung am 27. September 2026 in Hamburg den Informatiker Bernhard Schölkopf als inländisches Mitglied und die französisch-schwedische Physikerin und Nobelpreisträgerin Anne L’Huillier sowie den österreichischen Schriftsteller Christoph Ransmayr als ausländische Mitglieder in den Orden gewählt. Die neuen Mitglieder haben inzwischen ihre Wahl angenommen. Dem Orden gehören somit 35 inländische und 39 ausländische Mitglieder, darunter 17 Nobelpreisträgerinnen und Nobelpreisträger an. Die Überreichung der großen Ordenszeichen an die insgesamt sieben in diesem Jahr neugewählten Mitglieder findet am 30. Mai 2027 in Anwesenheit des Bundespräsidenten im Konzerthaus Berlin statt. Dazu erklärt Staatsminister Weimer: „Ich gratuliere Bernhard Schölkopf, Anne L’Huillier und Christoph Ransmayr ganz herzlich zu ihrer Wahl in den Orden, der auf eine lange und ehrenvolle Geschichte zurückblickt. Ihre Arbeiten stehen für die Kraft menschlicher Erkenntnis, für Kr..."
-            }
-          ]
-        },
-        {
-          "heading": "Bundestag DIP",
-          "level": 3,
-          "blocks": [
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Gesetz zur Änderung des Energiewirtschaftsgesetzes zur Gewährung eines Zuschusses zu den Übertragungsnetzkosten für die Jahre 2027 bis 2029",
-                  "href": "https://dip.bundestag.de/vorgang/338789"
-                },
-                {
-                  "text": " — Gestern, 15:50"
-                }
-              ],
-              "sub": "Beschlussempfehlung liegt vor — Dämpfung der Kostenbelastungen für stromverbrauchende Unternehmen und Haushalte durch die ansteigenden Übertragungsnetzentgelte und Verteilernetzentgelte infolge der Maßnahmen zur Integration der Erneuerbaren Energien sowie vor dem Hintergrund der steigenden Energiepreise infolge des Iran-Krieges: Fortschreibung der für 2026 getroffenen Regelungen und Gewährung eines Zuschusses zur anteiligen Finanzierung der Übertragungsnetzkosten in Höhe von insgesamt 5,525 Mrd Euro aus dem Klima- und Transformationsfonds an die Übertragungsnetzbetreiber mit Regelzonenverantwortung auf Grundlage ihrer Plankostenprognose für die Jahre 2027 bis 2029;<br />"
-            },
-            {
-              "kind": "para",
-              "spans": [
-                {
-                  "text": "Einfügung § 24d und Änderung § 118 Energiewirtschaftsgesetz"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Gesetz zur Änderung des Erneuerbare-Energien-Gesetzes und weiterer Vorschriften zur Umsetzung unionsrechtlicher Vorgaben im Stromsektor",
-                  "href": "https://dip.bundestag.de/vorgang/336979"
-                },
-                {
-                  "text": " — Gestern, 13:38"
-                }
-              ],
-              "sub": "Beschlussempfehlung liegt vor — Umsetzung unionsrechtlicher Vorgaben zur Abschöpfung von Mehrerlösen von geförderten Erneuerbare-Energien-Anlagen in Hochpreisphasen durch Einführung eines Finanzierungsmodells in Form von zweiseitigen Differenzverträgen (&quot;Contracts for Difference&quot;, CfDs): Ergänzung des vorhandenen Systems der geförderten Direktvermarktung mit Marktprämie um einen Refinanzierungsbeitrag für alle neuen Anlagen ab 100 Kilowatt installierter Leistung mit Ausnahme von Biomasseanlagen bei Überschreitung des anzulegenden Wertes im jeweiligen Kalenderjahr, dadurch Beteiligung von EE-Anlagen in Zeiten hoher Strompreise an den Kosten der Energiewende sowie Stärkung deren marktgetriebenen Ausbaus, Evaluierung des Gesetzes spätestens 2029;<br />"
-            },
-            {
-              "kind": "para",
-              "spans": [
-                {
-                  "text": "Einfügung, Änderung und Aufhebung zahlreicher §§ sowie Änderung Anlage 1 Erneuerbare-Energien-Gesetz, Änderung §§ 14, 15, 50, 51 und 61 sowie Anlage 1 Energiefinanzierungsgesetz<br />"
-                }
-              ]
-            },
-            {
-              "kind": "para",
-              "spans": [
-                {
-                  "text": "<br />"
-                }
-              ]
-            },
-            {
-              "kind": "para",
-              "spans": [
-                {
-                  "text": "Bezug: Verordnung (EU) 2024/1747 vom 13. Juni 2024 zur Änderung der Verordnungen (EU) 2019/942 und (EU) 2019/943 in Bezug auf die Verbesserung des Elektrizitätsmarktdesigns in der Union (ABl.L 2024/1747, 26.06.2024, S.1) ; Verordnung (EU) 2024/1735 vom 13. Juni 2024 zur Schaffung eines Rahmens für Maßnahmen zur Stärkung des europäischen Ökosystems der Fertigung von Netto-Null-Technologien und zur Änderung der Verordnung (EU) 2018/1724 (ABl. L 2024/1735, 28.06.2024, S. 1) ; Verordnung (EU) 2019/943 vom 5. Juni 2019 über den Elektrizitätsbinnenmarkt (ABl. L 138, 14.06.2019, S. 54)"
-                }
-              ]
             },
             {
               "kind": "bullet",

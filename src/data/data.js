@@ -134,7 +134,7 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-4"
+      "news-1"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btp/21/21083.pdf#P.10051",
@@ -255,9 +255,8 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-8",
-      "news-13",
-      "news-27"
+      "news-3",
+      "news-17"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btd/21/077/2107734.pdf",
@@ -510,9 +509,8 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-8",
-      "news-16",
-      "news-27"
+      "news-3",
+      "news-20"
     ],
     "quelle": {
       "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260527_Agnes.html",
@@ -525,6 +523,77 @@ const GESETZE = [
 const NEWS = [
   {
     "id": "news-1",
+    "titel": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
+    "quelle": "Bundestag DIP",
+    "quelleColor": "#3f6e8c",
+    "datum": "Heute, 13:12",
+    "tags": [
+      "eeg"
+    ],
+    "zusammenfassung": "Abgelehnt — Aufhebung des Erneuerbare-Energien-Gesetzes (EEG 2023)",
+    "link": "https://dip.bundestag.de/vorgang/339536",
+    "gelesen": true
+  },
+  {
+    "id": "news-2",
+    "titel": "Kulturbauten-Initiative: 16,7 Millionen Euro für Kulturbauten von nationaler Bedeutung – Staatsminister Weimer: „Zukunft braucht Herkunft.…",
+    "quelle": "Bundesregierung",
+    "quelleColor": "#444",
+    "datum": "Heute, 13:01",
+    "tags": [],
+    "zusammenfassung": "Im Rahmen der Kulturbauteninitiative hat Staatsminister Wolfram Weimer heute Förderbescheide in Höhe von 16,7 Millionen Euro für Bauvorhaben ausgewählter Kulturbauten übergeben. Bei einem Empfang im Bundeskanzleramt gratulierte er den anwesenden Projektbeteiligten und würdigte ihr Engagement für den Erhalt des kulture…",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/kulturbauten-initiative-16-7-millionen-euro-fuer-kulturbauten-von-nationaler-bedeutung-staatsminister-weimer-zukunft-braucht-herkunft-wir-investieren-in-die-kulturellen-gehaeuse-unserer-identitaet--2466212",
+    "gelesen": false
+  },
+  {
+    "id": "news-3",
+    "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Was…",
+    "quelle": "Bundestag DIP",
+    "quelleColor": "#3f6e8c",
+    "datum": "Heute, 12:35",
+    "tags": [
+      "eeg",
+      "netz"
+    ],
+    "zusammenfassung": "Beschlussempfehlung liegt vor — Umsetzung EU-rechtlicher Vorgaben betr. Wasserstoff- und Erdgasinfrastrukturen, u.a. Regelungen zur Netzentwicklungsplanung Gas und Wasserstoff, Einführung einer Netzentwicklungsplanung für Wasserstoffverteilernetze sowie von Planungsinstrumenten für die Transformation der Gasnetze auf…",
+    "link": "https://dip.bundestag.de/vorgang/333129",
+    "gelesen": false
+  },
+  {
+    "id": "news-4",
+    "titel": "Die wirtschaftliche Lage in Deutschland im Dezember 2026[1]",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Heute, 12:00",
+    "tags": [],
+    "zusammenfassung": "Die wirtschaftliche Lage in Deutschland im Dezember 2026[1]",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/Wirtschaftliche-Lage/2026/20261214-wirt-lage-deutschland-dez-2026.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-5",
+    "titel": "Veröffentlichungstermine der Pressemitteilungen",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Heute, 04:30",
+    "tags": [],
+    "zusammenfassung": "Veröffentlichungstermine der Pressemitteilungen",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261214-veroeffentlichungstermine-pm.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-6",
+    "titel": "CO₂-Differenzverträge: Bundeswirtschaftsministerium unterstützt 13 Projekte zur industriellen Modernisierung",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Heute, 03:30",
+    "tags": [],
+    "zusammenfassung": "CO₂-Differenzverträge: Bundeswirtschaftsministerium unterstützt 13 Projekte zur industriellen Modernisierung",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261214-co2-differenzvertraege.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-7",
     "titel": "Wettbewerb für das Denkmal für die polnischen Opfer des Zweiten Weltkriegs und der deutschen Besatzung in Polen von 1939 bis 1945 entschied…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -535,7 +604,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-2",
+    "id": "news-8",
     "titel": "Bundeskanzler Merz gratuliert dem Premierminister des Staates Israel, Gadi Eisenkot",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -546,7 +615,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-3",
+    "id": "news-9",
     "titel": "Bundeskanzler Merz telefoniert mit dem neu gewählten Premierminister von Israel, Gadi Eisenkot",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -557,20 +626,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-4",
-    "titel": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
-    "quelle": "Bundestag DIP",
-    "quelleColor": "#3f6e8c",
-    "datum": "11.12.2026",
-    "tags": [
-      "eeg"
-    ],
-    "zusammenfassung": "Abgelehnt — Aufhebung des Erneuerbare-Energien-Gesetzes (EEG 2023)",
-    "link": "https://dip.bundestag.de/vorgang/339536",
-    "gelesen": true
-  },
-  {
-    "id": "news-5",
+    "id": "news-10",
     "titel": "Bundeskanzler Merz reist zum G20-Gipfel in die Vereinigten Staaten von Amerika",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -581,7 +637,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-6",
+    "id": "news-11",
     "titel": "Bundesnetzagentur unterstützt mehr Betriebsqualität auf der Schiene",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -592,7 +648,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-7",
+    "id": "news-12",
     "titel": "Bundesministerin für Wirtschaft und Energie Katherina Reiche zu dem 12. Deutsch-Französischen Wirtschaftstag",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -603,21 +659,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-8",
-    "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Was…",
-    "quelle": "Bundestag DIP",
-    "quelleColor": "#3f6e8c",
-    "datum": "11.12.2026",
-    "tags": [
-      "eeg",
-      "netz"
-    ],
-    "zusammenfassung": "Beschlussempfehlung liegt vor — Umsetzung EU-rechtlicher Vorgaben betr. Wasserstoff- und Erdgasinfrastrukturen, u.a. Regelungen zur Netzentwicklungsplanung Gas und Wasserstoff, Einführung einer Netzentwicklungsplanung für Wasserstoffverteilernetze sowie von Planungsinstrumenten für die Transformation der Gasnetze auf…",
-    "link": "https://dip.bundestag.de/vorgang/333129",
-    "gelesen": false
-  },
-  {
-    "id": "news-9",
+    "id": "news-13",
     "titel": "Kochel am See, Worpswede und Tecklenburg als Best Tourism Villages ausgezeichnet",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -628,7 +670,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-10",
+    "id": "news-14",
     "titel": "Beratung des Bundestags zu wesentlichen Novellierungen des Energierechts",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -639,7 +681,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-11",
+    "id": "news-15",
     "titel": "Kulturbauten-Initiative: 50 Millionen Euro für den Erhalt des kulturellen Erbes – Staatsminister Weimer: „Denkmäler sind das Gedächtnis uns…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -650,7 +692,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-12",
+    "id": "news-16",
     "titel": "Bundeskanzler Merz zur Verschiebung des Europäischen Rates:",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -661,7 +703,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-13",
+    "id": "news-17",
     "titel": "Bundesnetzagentur bestätigt Netzentwicklungsplan Strom 2025-2037/2045",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -672,7 +714,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-14",
+    "id": "news-18",
     "titel": "Bundesnetzagentur konsultiert Festlegungsentwurf für Wasserstoffnetze",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -685,7 +727,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-15",
+    "id": "news-19",
     "titel": "Ideen erproben, Zukunft gestalten – Bundeswirtschaftsministerium startet Wettbewerb für dritten „Innovationspreis Reallabore“",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -696,7 +738,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-16",
+    "id": "news-20",
     "titel": "EU-Mitgliedstaaten einigen sich auf gemeinsame Position beim EU-Netzentgeltrahmen und beraten über eine resiliente Energieversorgung in Eur…",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -709,7 +751,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-17",
+    "id": "news-21",
     "titel": "Bundesnetzagentur hat erste Streitbeilegungsstelle für den Data Act zugelassen",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -720,7 +762,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-18",
+    "id": "news-22",
     "titel": "Statustagung Maritime Technologien 2026: Bundeswirtschaftsministerium setzt erfolgreiche Förderung für die maritime Wirtschaft fort",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -731,7 +773,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-19",
+    "id": "news-23",
     "titel": "Entwicklung der Produktion im Produzierenden Gewerbe Berichtsmonat Oktober 2026",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -742,7 +784,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-20",
+    "id": "news-24",
     "titel": "Deutscher Buchhandlungspreis geht in eine neue Runde: Eine Million Euro für unabhängige Buchhandlungen in Deutschland",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -755,7 +797,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-21",
+    "id": "news-25",
     "titel": "Entwicklung der Auftragseingänge im Verarbeitenden Gewerbe Berichtsmonat Oktober 2026",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -766,7 +808,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-22",
+    "id": "news-26",
     "titel": "Mit industrieller KI neues Wachstum schaffen: Konferenz zu „Industrie neu denken – Vorsprung durch KI“",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -777,7 +819,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-23",
+    "id": "news-27",
     "titel": "E5/NATO/EU/Ukraine Statement on Today's Ukraine Peace and Security Consultation",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -788,7 +830,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-24",
+    "id": "news-28",
     "titel": "Deutschland und Italien stärken gemeinsamen kulturellen Austausch – Weimer: „Wir bauen kulturelle Brücken zwischen unseren Ländern“",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -799,7 +841,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-25",
+    "id": "news-29",
     "titel": "Entwurf eines Gesetzes zur Änderung des Kraft-Wärme-Kopplungsgesetzes und zur Änderung weiterer energierechtlicher Vorschriften",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -810,7 +852,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-26",
+    "id": "news-30",
     "titel": "Pitch Night der Bundesregierung gibt Startups eine Bühne",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -818,53 +860,6 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Pitch Night der Bundesregierung gibt Startups eine Bühne",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261203-pitch-night.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-27",
-    "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes zur Gewährung eines Zuschusses zu den Übertragungsnetzkosten für die Jahre 2027 bis 2029",
-    "quelle": "Bundestag DIP",
-    "quelleColor": "#3f6e8c",
-    "datum": "02.12.2026",
-    "tags": [
-      "eeg",
-      "netz"
-    ],
-    "zusammenfassung": "Verkündet — Dämpfung der Kostenbelastungen für stromverbrauchende Unternehmen und Haushalte durch die ansteigenden Übertragungsnetzentgelte und Verteilernetzentgelte infolge der Maßnahmen zur Integration der Erneuerbaren Energien sowie vor dem Hintergrund der steigenden Energiepreise infolge des Iran-Krieges: Fortschr…",
-    "link": "https://dip.bundestag.de/vorgang/338789",
-    "gelesen": true
-  },
-  {
-    "id": "news-28",
-    "titel": "Kinoprogramm- und Verleihprogrammpreise 2026 im Kölner Schauspiel verliehen – Staatsminister Weimer: „Garanten für die Vielfalt der Kinokul…",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "02.12.2026",
-    "tags": [],
-    "zusammenfassung": "Im Schauspiel Köln wurden heute die Kinoprogramm- und Verleihprogrammpreise des Bundes verliehen. Kinos und Verleihfirmen aus dem gesamten Bundesgebiet wurden mit Preisgeldern von insgesamt rund zwei Millionen Euro für ihre herausragende Programmarbeit im Jahr 2025 geehrt. In Vertretung von Kulturstaatsminister Wolfra…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/kinoprogramm-und-verleihprogrammpreise-2026-im-koelner-schauspiel-verliehen-staatsminister-weimer-garanten-fuer-die-vielfalt-der-kinokultur--2463456",
-    "gelesen": false
-  },
-  {
-    "id": "news-29",
-    "titel": "Bundesregierung beschließt Kraftstoffhöchstpreisgesetz und zugehörige Verordnung",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "02.12.2026",
-    "tags": [],
-    "zusammenfassung": "Bundesregierung beschließt Kraftstoffhöchstpreisgesetz und zugehörige Verordnung",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261202-kraftstoffhoechstpreisgesetz.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-30",
-    "titel": "Öffentliche Beschaffung wird einfacher und schneller – Bundeskabinett beschließ Reform der Unterschwellenvergabeordnung",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "02.12.2026",
-    "tags": [],
-    "zusammenfassung": "Öffentliche Beschaffung wird einfacher und schneller – Bundeskabinett beschließ Reform der Unterschwellenvergabeordnung",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261202-unterschwellenvergabeordnung.html",
     "gelesen": false
   }
 ];
