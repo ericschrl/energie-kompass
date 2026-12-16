@@ -134,7 +134,7 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-3"
+      "news-5"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btp/21/21083.pdf#P.10051",
@@ -255,9 +255,9 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-1",
-      "news-2",
-      "news-20"
+      "news-9",
+      "news-10",
+      "news-27"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btd/21/077/2107734.pdf",
@@ -510,8 +510,8 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-1",
-      "news-23"
+      "news-9",
+      "news-30"
     ],
     "quelle": {
       "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260527_Agnes.html",
@@ -524,6 +524,102 @@ const GESETZE = [
 const NEWS = [
   {
     "id": "news-1",
+    "titel": "Zukunftsprojekt „DDBnext“: Bund investiert vier Millionen Euro in KI für die Deutsche Digitale Bibliothek - Bundesminister Wildberger und K…",
+    "quelle": "Bundesregierung",
+    "quelleColor": "#444",
+    "datum": "Heute, 13:30",
+    "tags": [],
+    "zusammenfassung": "Bundesdigitalminister Dr. Karsten Wildberger und Kulturstaatsminister Dr. Wolfram Weimer haben heute die Vereinbarung über die Finanzierung des Projekts „DDBnext“ unterzeichnet. Sie ist die Grundlage für eine Förderung in Höhe von vier Millionen Euro für die Weiterentwicklung der Deutschen Digitalen Bibliothek (DDB) z…",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/zukunftsprojekt-ddbnext-bund-investiert-vier-millionen-euro-in-ki-fuer-die-deutsche-digitale-bibliothek-bundesminister-wildberger-und-kulturstaatsminister-weimer-staerken-die-digitale-souveraenitaet-2467188",
+    "gelesen": false
+  },
+  {
+    "id": "news-2",
+    "titel": "Veröffentlichung des Versorgungssicherheitsmonitorings sowie des Gesamtbedarfs nach StromVKG",
+    "quelle": "Bundesnetzagentur",
+    "quelleColor": "#004B87",
+    "datum": "Heute, 13:00",
+    "tags": [
+      "markt"
+    ],
+    "zusammenfassung": "Veröffentlichung des Versorgungssicherheitsmonitorings sowie des Gesamtbedarfs nach StromVKG",
+    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_VSM.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-3",
+    "titel": "Weichenstellung für digitale Datenplattform im Strommarkt",
+    "quelle": "Bundesnetzagentur",
+    "quelleColor": "#004B87",
+    "datum": "Heute, 13:00",
+    "tags": [
+      "markt"
+    ],
+    "zusammenfassung": "Weichenstellung für digitale Datenplattform im Strommarkt",
+    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_MABIS.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-4",
+    "titel": "Konsultation zur Neubescheidung der 5G-Frequenzvergabe in den Bereichen 2 GHz und 3,6 GHz",
+    "quelle": "Bundesnetzagentur",
+    "quelleColor": "#004B87",
+    "datum": "Heute, 13:00",
+    "tags": [],
+    "zusammenfassung": "Konsultation zur Neubescheidung der 5G-Frequenzvergabe in den Bereichen 2 GHz und 3,6 GHz",
+    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_5G.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-5",
+    "titel": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
+    "quelle": "Bundestag DIP",
+    "quelleColor": "#3f6e8c",
+    "datum": "Heute, 11:19",
+    "tags": [
+      "eeg"
+    ],
+    "zusammenfassung": "Abgelehnt — Aufhebung des Erneuerbare-Energien-Gesetzes (EEG 2023)",
+    "link": "https://dip.bundestag.de/vorgang/339536",
+    "gelesen": true
+  },
+  {
+    "id": "news-6",
+    "titel": "KWKG-Novelle setzt wichtige Impulse für Flexibilität, Effizienz und Marktintegration der KWK",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Heute, 01:30",
+    "tags": [],
+    "zusammenfassung": "KWKG-Novelle setzt wichtige Impulse für Flexibilität, Effizienz und Marktintegration der KWK",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261216-kwkg-novelle.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-7",
+    "titel": "Kabinett stimmt Berufung der vier Mitglieder der Expertenkommission zum Energiewende-Monitoring zu",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Heute, 01:00",
+    "tags": [],
+    "zusammenfassung": "Kabinett stimmt Berufung der vier Mitglieder der Expertenkommission zum Energiewende-Monitoring zu",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261216-berufung-expertenkommission.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-8",
+    "titel": "Kabinettsbeschluss zum Versorgungssicherheitsmonitoring der Bundesnetzagentur",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Heute, 01:00",
+    "tags": [
+      "markt"
+    ],
+    "zusammenfassung": "Kabinettsbeschluss zum Versorgungssicherheitsmonitoring der Bundesnetzagentur",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261216-versorgungssicherheitsmonitoring.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-9",
     "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Was…",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
@@ -537,7 +633,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-2",
+    "id": "news-10",
     "titel": "Weiterer Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt ersten Abschnitt der Fulda-Main-Leitung",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -550,20 +646,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-3",
-    "titel": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
-    "quelle": "Bundestag DIP",
-    "quelleColor": "#3f6e8c",
-    "datum": "Gestern, 11:14",
-    "tags": [
-      "eeg"
-    ],
-    "zusammenfassung": "Abgelehnt — Aufhebung des Erneuerbare-Energien-Gesetzes (EEG 2023)",
-    "link": "https://dip.bundestag.de/vorgang/339536",
-    "gelesen": true
-  },
-  {
-    "id": "news-4",
+    "id": "news-11",
     "titel": "3,3 Millionen Euro für das Palais Schaumburg – Staatsminister Weimer: „Wir schaffen ein ‚Haus der Kanzler‘ als Lern- und Erinnerungsort der…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -574,7 +657,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-5",
+    "id": "news-12",
     "titel": "Unabhängige Expertenkommission zum Energiewende-Monitoring legt ihren neuen Bericht vor",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -585,7 +668,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-6",
+    "id": "news-13",
     "titel": "Kulturbauten-Initiative: 16,7 Millionen Euro für Kulturbauten von nationaler Bedeutung – Staatsminister Weimer: „Zukunft braucht Herkunft.…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -596,7 +679,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-7",
+    "id": "news-14",
     "titel": "Die wirtschaftliche Lage in Deutschland im Dezember 2026[1]",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -607,7 +690,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-8",
+    "id": "news-15",
     "titel": "Veröffentlichungstermine der Pressemitteilungen",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -618,7 +701,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-9",
+    "id": "news-16",
     "titel": "CO₂-Differenzverträge: Bundeswirtschaftsministerium unterstützt 13 Projekte zur industriellen Modernisierung",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -629,7 +712,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-10",
+    "id": "news-17",
     "titel": "Wettbewerb für das Denkmal für die polnischen Opfer des Zweiten Weltkriegs und der deutschen Besatzung in Polen von 1939 bis 1945 entschied…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -640,7 +723,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-11",
+    "id": "news-18",
     "titel": "Bundeskanzler Merz gratuliert dem Premierminister des Staates Israel, Gadi Eisenkot",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -651,7 +734,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-12",
+    "id": "news-19",
     "titel": "Bundeskanzler Merz telefoniert mit dem neu gewählten Premierminister von Israel, Gadi Eisenkot",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -662,7 +745,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-13",
+    "id": "news-20",
     "titel": "Bundeskanzler Merz reist zum G20-Gipfel in die Vereinigten Staaten von Amerika",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -673,7 +756,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-14",
+    "id": "news-21",
     "titel": "Bundesnetzagentur unterstützt mehr Betriebsqualität auf der Schiene",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -684,7 +767,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-15",
+    "id": "news-22",
     "titel": "Bundesministerin für Wirtschaft und Energie Katherina Reiche zu dem 12. Deutsch-Französischen Wirtschaftstag",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -695,7 +778,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-16",
+    "id": "news-23",
     "titel": "Kochel am See, Worpswede und Tecklenburg als Best Tourism Villages ausgezeichnet",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -706,7 +789,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-17",
+    "id": "news-24",
     "titel": "Beratung des Bundestags zu wesentlichen Novellierungen des Energierechts",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -717,7 +800,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-18",
+    "id": "news-25",
     "titel": "Kulturbauten-Initiative: 50 Millionen Euro für den Erhalt des kulturellen Erbes – Staatsminister Weimer: „Denkmäler sind das Gedächtnis uns…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -728,7 +811,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-19",
+    "id": "news-26",
     "titel": "Bundeskanzler Merz zur Verschiebung des Europäischen Rates:",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -739,7 +822,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-20",
+    "id": "news-27",
     "titel": "Bundesnetzagentur bestätigt Netzentwicklungsplan Strom 2025-2037/2045",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -750,7 +833,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-21",
+    "id": "news-28",
     "titel": "Bundesnetzagentur konsultiert Festlegungsentwurf für Wasserstoffnetze",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -763,7 +846,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-22",
+    "id": "news-29",
     "titel": "Ideen erproben, Zukunft gestalten – Bundeswirtschaftsministerium startet Wettbewerb für dritten „Innovationspreis Reallabore“",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -774,7 +857,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-23",
+    "id": "news-30",
     "titel": "EU-Mitgliedstaaten einigen sich auf gemeinsame Position beim EU-Netzentgeltrahmen und beraten über eine resiliente Energieversorgung in Eur…",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -784,85 +867,6 @@ const NEWS = [
     ],
     "zusammenfassung": "EU-Mitgliedstaaten einigen sich auf gemeinsame Position beim EU-Netzentgeltrahmen und beraten über eine resiliente Energieversorgung in Europa",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261210-gemeinsame-position-eu-netzentgeltrahmen.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-24",
-    "titel": "Bundesnetzagentur hat erste Streitbeilegungsstelle für den Data Act zugelassen",
-    "quelle": "Bundesnetzagentur",
-    "quelleColor": "#004B87",
-    "datum": "09.12.2026",
-    "tags": [],
-    "zusammenfassung": "Bundesnetzagentur hat erste Streitbeilegungsstelle für den Data Act zugelassen",
-    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261209_DataAct_.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-25",
-    "titel": "Statustagung Maritime Technologien 2026: Bundeswirtschaftsministerium setzt erfolgreiche Förderung für die maritime Wirtschaft fort",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "08.12.2026",
-    "tags": [],
-    "zusammenfassung": "Statustagung Maritime Technologien 2026: Bundeswirtschaftsministerium setzt erfolgreiche Förderung für die maritime Wirtschaft fort",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261208-statustagung-maritime-technologien-2026.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-26",
-    "titel": "Entwicklung der Produktion im Produzierenden Gewerbe Berichtsmonat Oktober 2026",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "08.12.2026",
-    "tags": [],
-    "zusammenfassung": "Entwicklung der Produktion im Produzierenden Gewerbe Berichtsmonat Oktober 2026",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/Produzierendes-Gewerbe/2026/20261208-entwicklung-produzierendes-gewerbe-okt.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-27",
-    "titel": "Deutscher Buchhandlungspreis geht in eine neue Runde: Eine Million Euro für unabhängige Buchhandlungen in Deutschland",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "07.12.2026",
-    "tags": [
-      "eeg"
-    ],
-    "zusammenfassung": "Der Deutsche Buchhandlungspreis wird auch im kommenden Jahr inhabergeführte Buchhandlungen gezielt stärken. Die Ausschreibung ist für Januar 2027 geplant, die Preisverleihung soll im Frühjahr stattfinden. Mit einem Gesamtvolumen von einer Million Euro würdigt der Bund den Beitrag von Buchhandlungen zum Erhalt einer vi…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/deutscher-buchhandlungspreis-geht-in-eine-neue-runde-eine-million-euro-fuer-unabhaengige-buchhandlungen-in-deutschland-2463996",
-    "gelesen": false
-  },
-  {
-    "id": "news-28",
-    "titel": "Entwicklung der Auftragseingänge im Verarbeitenden Gewerbe Berichtsmonat Oktober 2026",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "07.12.2026",
-    "tags": [],
-    "zusammenfassung": "Entwicklung der Auftragseingänge im Verarbeitenden Gewerbe Berichtsmonat Oktober 2026",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/Verarbeitendes-Gewerbe/2026/20261207-entwicklung-verarbeitendes-gewerbe-okt.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-29",
-    "titel": "Mit industrieller KI neues Wachstum schaffen: Konferenz zu „Industrie neu denken – Vorsprung durch KI“",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "07.12.2026",
-    "tags": [],
-    "zusammenfassung": "Mit industrieller KI neues Wachstum schaffen: Konferenz zu „Industrie neu denken – Vorsprung durch KI“",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261207-industrielle-ki-neues-wachstum-schaffen.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-30",
-    "titel": "E5/NATO/EU/Ukraine Statement on Today's Ukraine Peace and Security Consultation",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "04.12.2026",
-    "tags": [],
-    "zusammenfassung": "Today, we joined a virtual meeting as part of ongoing efforts to end the war in Ukraine. National Security Advisors from France, Germany, Italy, Poland, and the United Kingdom, Ukrainian negotiators and senior representatives of the European Union and NATO, took part in talks with Special Envoy Steve Witkoff, Jared Ku…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/e5-nato-eu-ukraine-statement-on-today-s-ukraine-peace-and-security-consultation-2463910",
     "gelesen": false
   }
 ];

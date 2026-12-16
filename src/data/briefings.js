@@ -19,6 +19,42 @@ const BRIEFINGS = {
               "kind": "bullet",
               "spans": [
                 {
+                  "text": "KWKG-Novelle setzt wichtige Impulse für Flexibilität, Effizienz und Marktintegration der KWK",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261216-kwkg-novelle.html"
+                },
+                {
+                  "text": " — Heute, 01:30"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Kabinett stimmt Berufung der vier Mitglieder der Expertenkommission zum Energiewende-Monitoring zu",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261216-berufung-expertenkommission.html"
+                },
+                {
+                  "text": " — Heute, 01:00"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Kabinettsbeschluss zum Versorgungssicherheitsmonitoring der Bundesnetzagentur",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261216-versorgungssicherheitsmonitoring.html"
+                },
+                {
+                  "text": " — Heute, 01:00"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
                   "text": "Unabhängige Expertenkommission zum Energiewende-Monitoring legt ihren neuen Bericht vor",
                   "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261215-energiewende-monitoring.html"
                 },
@@ -105,6 +141,42 @@ const BRIEFINGS = {
               "kind": "bullet",
               "spans": [
                 {
+                  "text": "Veröffentlichung des Versorgungssicherheitsmonitorings sowie des Gesamtbedarfs nach StromVKG",
+                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_VSM.html"
+                },
+                {
+                  "text": " — Heute, 13:00"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Weichenstellung für digitale Datenplattform im Strommarkt",
+                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_MABIS.html"
+                },
+                {
+                  "text": " — Heute, 13:00"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Konsultation zur Neubescheidung der 5G-Frequenzvergabe in den Bereichen 2 GHz und 3,6 GHz",
+                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_5G.html"
+                },
+                {
+                  "text": " — Heute, 13:00"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
                   "text": "Weiterer Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt ersten Abschnitt der Fulda-Main-Leitung",
                   "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261215_V17_A.html"
                 },
@@ -131,6 +203,19 @@ const BRIEFINGS = {
           "heading": "Bundesregierung",
           "level": 3,
           "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Zukunftsprojekt „DDBnext“: Bund investiert vier Millionen Euro in KI für die Deutsche Digitale Bibliothek - Bundesminister Wildberger und Kulturstaatsminister Weimer stärken die digitale Souveränität",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/zukunftsprojekt-ddbnext-bund-investiert-vier-millionen-euro-in-ki-fuer-die-deutsche-digitale-bibliothek-bundesminister-wildberger-und-kulturstaatsminister-weimer-staerken-die-digitale-souveraenitaet-2467188"
+                },
+                {
+                  "text": " — Heute, 13:30"
+                }
+              ],
+              "sub": "Bundesdigitalminister Dr. Karsten Wildberger und Kulturstaatsminister Dr. Wolfram Weimer haben heute die Vereinbarung über die Finanzierung des Projekts „DDBnext“ unterzeichnet. Sie ist die Grundlage für eine Förderung in Höhe von vier Millionen Euro für die Weiterentwicklung der Deutschen Digitalen Bibliothek (DDB) zusammen mit dem Hasso-Plattner-Institut als Forschungspartner. Dr. Karsten Wildberger: „Mit DDBnext machen wir unser digitales Kulturerbe fit für die Nutzung von KI. Wir erschließen neue Möglichkeiten, kulturelles Wissen zu verknüpfen, aufzubereiten und öffentlich zugänglich zu machen. Gleichzeitig zeigen wir, wie öffentliche Datenbestände für innovative KI-Anwendungen nutzbar gemacht werden können. Die dabei entwickelten Lösungen schaffen eine Grundlage für weitere Anwendungen über das Projekt hinaus. So stärken wir die digitale Souveränität und schaffen Lösungen, von denen künftig auch andere öffentliche Dateninfrastrukturen profitieren können.“ Dr. Wolfram Weimer: ..."
+            },
             {
               "kind": "bullet",
               "spans": [
@@ -219,64 +304,11 @@ const BRIEFINGS = {
               "kind": "bullet",
               "spans": [
                 {
-                  "text": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
-                  "href": "https://dip.bundestag.de/vorgang/333129"
-                },
-                {
-                  "text": " — Gestern, 13:16"
-                }
-              ],
-              "sub": "Verabschiedet — Umsetzung EU-rechtlicher Vorgaben betr. Wasserstoff- und Erdgasinfrastrukturen, u.a. Regelungen zur Netzentwicklungsplanung Gas und Wasserstoff, Einführung einer Netzentwicklungsplanung für Wasserstoffverteilernetze sowie von Planungsinstrumenten für die Transformation der Gasnetze auf Verteilernetzebene (Verteilernetzentwicklungspläne), Entflechtung im Wasserstoffbereich, Vermeidung von Rückbauverpflichtungen bei dauerhaften oder teilweisen Außerbetriebnahmen von Gasversorgungsnetzen, Zertifizierung von Wasserstoff-Transportnetzbetreibern, zum Zugang und Anschluss von künftiger Wasserstoffinfrastruktur und Biomethan, zu Netzentgelten für Gas und Wasserstoff, Aufgaben der Betreiber von Wasserstoffnetzen, Wasserstoffspeichern und Wasserstoffterminals, zur Überwachung durch die Regulierungsbehörden im Wasserstoffbereich sowie zur Gas- und Wasserstoff-Kennzeichnung im Rahmen von Versorgungsverträgen; Anpassung der Begriffsbestimmungen im Energiewirtschaftsrecht, insbes. betr. Wasserstoffwirtschaft, redaktionelle Änderungen und Korrekturen, Klarstellungen, Folgeänderungen;<br />"
-            },
-            {
-              "kind": "para",
-              "spans": [
-                {
-                  "text": "Einfügung, Änderung und Aufhebung zahlreicher §§ Energiewirtschaftsgesetz sowie Änderung des Langtitels in Gesetz über die Elektrizitäts-, Gas- und Wasserstoffversorgung, Einfügung und Änderung versch. §§ in weiteren 5 Gesetzen und 4 Rechtsverordnungen; Verordnungsermächtigung<br />"
-                }
-              ]
-            },
-            {
-              "kind": "para",
-              "spans": [
-                {
-                  "text": "<br />"
-                }
-              ]
-            },
-            {
-              "kind": "para",
-              "spans": [
-                {
-                  "text": "Bezug: Richtlinie (EU) 2024/1788 vom 13. Juni 2024 über gemeinsame Vorschriften für die Binnenmärkte für erneuerbares Gas, Erdgas und Wasserstoff, zur Änderung der Richtlinie (EU) 2023/1791 und zur Aufhebung der Richtlinie 2009/73/EG (Neufassung) (Abl. L 2024/1788, 15.07.2024, S. 1) ; Verordnung (EU) 2024/1789 vom 13. Juni 2024 über die Binnenmärkte für erneuerbares Gas, Erdgas sowie Wasserstoff, zur Änderung der Verordnungen (EU) Nr. 1227/2011, (EU) 2017/1938, (EU) 2019/942 und (EU) 2022/869 sowie des Beschlusses (EU) 2017/684 und zur Aufhebung der Verordnung (EG) Nr. 715/2009 (Neufassung) (Abl. L 2024/1789, 15.07.2024, S. 1)<br />"
-                }
-              ]
-            },
-            {
-              "kind": "para",
-              "spans": [
-                {
-                  "text": "<br />"
-                }
-              ]
-            },
-            {
-              "kind": "para",
-              "spans": [
-                {
-                  "text": "<strong>Beschlussempfehlung des Ausschusses: </strong>Änderungen; Annahme einer Entschließung"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
                   "text": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
                   "href": "https://dip.bundestag.de/vorgang/339536"
                 },
                 {
-                  "text": " — Gestern, 11:14"
+                  "text": " — Heute, 11:19"
                 }
               ],
               "sub": "Abgelehnt — Aufhebung des Erneuerbare-Energien-Gesetzes (EEG 2023)"
