@@ -527,7 +527,7 @@ const NEWS = [
     "titel": "Zukunftsprojekt „DDBnext“: Bund investiert vier Millionen Euro in KI für die Deutsche Digitale Bibliothek - Bundesminister Wildberger und K…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
-    "datum": "Heute, 13:30",
+    "datum": "Gestern, 13:30",
     "tags": [],
     "zusammenfassung": "Bundesdigitalminister Dr. Karsten Wildberger und Kulturstaatsminister Dr. Wolfram Weimer haben heute die Vereinbarung über die Finanzierung des Projekts „DDBnext“ unterzeichnet. Sie ist die Grundlage für eine Förderung in Höhe von vier Millionen Euro für die Weiterentwicklung der Deutschen Digitalen Bibliothek (DDB) z…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/zukunftsprojekt-ddbnext-bund-investiert-vier-millionen-euro-in-ki-fuer-die-deutsche-digitale-bibliothek-bundesminister-wildberger-und-kulturstaatsminister-weimer-staerken-die-digitale-souveraenitaet-2467188",
@@ -538,7 +538,7 @@ const NEWS = [
     "titel": "Veröffentlichung des Versorgungssicherheitsmonitorings sowie des Gesamtbedarfs nach StromVKG",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
-    "datum": "Heute, 13:00",
+    "datum": "Gestern, 13:00",
     "tags": [
       "markt"
     ],
@@ -551,7 +551,7 @@ const NEWS = [
     "titel": "Weichenstellung für digitale Datenplattform im Strommarkt",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
-    "datum": "Heute, 13:00",
+    "datum": "Gestern, 13:00",
     "tags": [
       "markt"
     ],
@@ -564,7 +564,7 @@ const NEWS = [
     "titel": "Konsultation zur Neubescheidung der 5G-Frequenzvergabe in den Bereichen 2 GHz und 3,6 GHz",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
-    "datum": "Heute, 13:00",
+    "datum": "Gestern, 13:00",
     "tags": [],
     "zusammenfassung": "Konsultation zur Neubescheidung der 5G-Frequenzvergabe in den Bereichen 2 GHz und 3,6 GHz",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_5G.html",
@@ -575,7 +575,7 @@ const NEWS = [
     "titel": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
-    "datum": "Heute, 11:19",
+    "datum": "Gestern, 11:19",
     "tags": [
       "eeg"
     ],
@@ -588,7 +588,7 @@ const NEWS = [
     "titel": "KWKG-Novelle setzt wichtige Impulse für Flexibilität, Effizienz und Marktintegration der KWK",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Heute, 01:30",
+    "datum": "Gestern, 01:30",
     "tags": [],
     "zusammenfassung": "KWKG-Novelle setzt wichtige Impulse für Flexibilität, Effizienz und Marktintegration der KWK",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261216-kwkg-novelle.html",
@@ -599,7 +599,7 @@ const NEWS = [
     "titel": "Kabinett stimmt Berufung der vier Mitglieder der Expertenkommission zum Energiewende-Monitoring zu",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Heute, 01:00",
+    "datum": "Gestern, 01:00",
     "tags": [],
     "zusammenfassung": "Kabinett stimmt Berufung der vier Mitglieder der Expertenkommission zum Energiewende-Monitoring zu",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261216-berufung-expertenkommission.html",
@@ -610,7 +610,7 @@ const NEWS = [
     "titel": "Kabinettsbeschluss zum Versorgungssicherheitsmonitoring der Bundesnetzagentur",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Heute, 01:00",
+    "datum": "Gestern, 01:00",
     "tags": [
       "markt"
     ],
@@ -623,7 +623,7 @@ const NEWS = [
     "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Was…",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
-    "datum": "Gestern, 13:16",
+    "datum": "15.12.2026",
     "tags": [
       "eeg",
       "netz"
@@ -637,7 +637,7 @@ const NEWS = [
     "titel": "Weiterer Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt ersten Abschnitt der Fulda-Main-Leitung",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
-    "datum": "Gestern, 13:00",
+    "datum": "15.12.2026",
     "tags": [
       "netz"
     ],
@@ -650,7 +650,7 @@ const NEWS = [
     "titel": "3,3 Millionen Euro für das Palais Schaumburg – Staatsminister Weimer: „Wir schaffen ein ‚Haus der Kanzler‘ als Lern- und Erinnerungsort der…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
-    "datum": "Gestern, 10:14",
+    "datum": "15.12.2026",
     "tags": [],
     "zusammenfassung": "Der Haushaltsausschuss des Deutschen Bundestages hat in seiner Bereinigungssitzung zum Bundeshaushalt 2027 beschlossen, 3,3 Millionen Euro für die Entwicklung und Umsetzung einer Dauerausstellung im Palais Schaumburg in Bonn zur Verfügung zu stellen. Staatsminister Weimer betonte: „Rund fünfzig Jahre war Bonn Bundesha…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/3-3-millionen-euro-fuer-das-palais-schaumburg-staatsminister-weimer-wir-schaffen-ein-haus-der-kanzler-als-lern-und-erinnerungsort-der-demokratie--2466414",
@@ -661,7 +661,7 @@ const NEWS = [
     "titel": "Unabhängige Expertenkommission zum Energiewende-Monitoring legt ihren neuen Bericht vor",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Gestern, 04:00",
+    "datum": "15.12.2026",
     "tags": [],
     "zusammenfassung": "Unabhängige Expertenkommission zum Energiewende-Monitoring legt ihren neuen Bericht vor",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261215-energiewende-monitoring.html",
