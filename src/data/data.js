@@ -134,7 +134,7 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-5"
+      "news-4"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btp/21/21083.pdf#P.10051",
@@ -255,9 +255,9 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-9",
-      "news-10",
-      "news-27"
+      "news-5",
+      "news-13",
+      "news-14"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btd/21/077/2107734.pdf",
@@ -510,8 +510,7 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-9",
-      "news-30"
+      "news-13"
     ],
     "quelle": {
       "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260527_Agnes.html",
@@ -524,58 +523,43 @@ const GESETZE = [
 const NEWS = [
   {
     "id": "news-1",
-    "titel": "Zukunftsprojekt „DDBnext“: Bund investiert vier Millionen Euro in KI für die Deutsche Digitale Bibliothek - Bundesminister Wildberger und K…",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "Gestern, 13:30",
+    "titel": "Digital Services Coordinator in der Bundesnetzagentur hat ein Verfahren gegen eBay abgeschlossen",
+    "quelle": "Bundesnetzagentur",
+    "quelleColor": "#004B87",
+    "datum": "Heute, 13:00",
     "tags": [],
-    "zusammenfassung": "Bundesdigitalminister Dr. Karsten Wildberger und Kulturstaatsminister Dr. Wolfram Weimer haben heute die Vereinbarung über die Finanzierung des Projekts „DDBnext“ unterzeichnet. Sie ist die Grundlage für eine Förderung in Höhe von vier Millionen Euro für die Weiterentwicklung der Deutschen Digitalen Bibliothek (DDB) z…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/zukunftsprojekt-ddbnext-bund-investiert-vier-millionen-euro-in-ki-fuer-die-deutsche-digitale-bibliothek-bundesminister-wildberger-und-kulturstaatsminister-weimer-staerken-die-digitale-souveraenitaet-2467188",
+    "zusammenfassung": "Digital Services Coordinator in der Bundesnetzagentur hat ein Verfahren gegen eBay abgeschlossen",
+    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_DSC_ebay.html",
     "gelesen": false
   },
   {
     "id": "news-2",
-    "titel": "Veröffentlichung des Versorgungssicherheitsmonitorings sowie des Gesamtbedarfs nach StromVKG",
+    "titel": "Stan­dard­brief der Post kos­tet ab 2027 1,15 Euro",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
-    "datum": "Gestern, 13:00",
-    "tags": [
-      "markt"
-    ],
-    "zusammenfassung": "Veröffentlichung des Versorgungssicherheitsmonitorings sowie des Gesamtbedarfs nach StromVKG",
-    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_VSM.html",
+    "datum": "Heute, 13:00",
+    "tags": [],
+    "zusammenfassung": "Stan­dard­brief der Post kos­tet ab 2027 1,15 Euro",
+    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_Porto.html",
     "gelesen": false
   },
   {
     "id": "news-3",
-    "titel": "Weichenstellung für digitale Datenplattform im Strommarkt",
-    "quelle": "Bundesnetzagentur",
-    "quelleColor": "#004B87",
-    "datum": "Gestern, 13:00",
-    "tags": [
-      "markt"
-    ],
-    "zusammenfassung": "Weichenstellung für digitale Datenplattform im Strommarkt",
-    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_MABIS.html",
+    "titel": "Bundestag beschließt Investitionspflicht für Netflix & Co. – Staatsminister Weimer: „Wir zünden die nächste Stufe des Filmboosters und erwa…",
+    "quelle": "Bundesregierung",
+    "quelleColor": "#444",
+    "datum": "Gestern, 17:05",
+    "tags": [],
+    "zusammenfassung": "Der Deutsche Bundestag hat heute das Mediendienste-Investitionsverpflichtungs-Gesetz (MedienInvestVG) in 2. und 3. Lesung beschlossen. Streamingdienste und Fernsehsender sind damit ab dem kommenden Jahr zu angemessenen Investitionen in deutsche und europäische Produktionen verpflichtet. Für die kommenden fünf Jahre re…",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/bundestag-beschliesst-investitionspflicht-fuer-netflix-co-staatsminister-weimer-wir-zuenden-die-naechste-stufe-des-filmboosters-und-erwarten-milliardeninvestitionen--2467450",
     "gelesen": false
   },
   {
     "id": "news-4",
-    "titel": "Konsultation zur Neubescheidung der 5G-Frequenzvergabe in den Bereichen 2 GHz und 3,6 GHz",
-    "quelle": "Bundesnetzagentur",
-    "quelleColor": "#004B87",
-    "datum": "Gestern, 13:00",
-    "tags": [],
-    "zusammenfassung": "Konsultation zur Neubescheidung der 5G-Frequenzvergabe in den Bereichen 2 GHz und 3,6 GHz",
-    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_5G.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-5",
     "titel": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
-    "datum": "Gestern, 11:19",
+    "datum": "Gestern, 13:11",
     "tags": [
       "eeg"
     ],
@@ -584,42 +568,103 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-6",
-    "titel": "KWKG-Novelle setzt wichtige Impulse für Flexibilität, Effizienz und Marktintegration der KWK",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "Gestern, 01:30",
-    "tags": [],
-    "zusammenfassung": "KWKG-Novelle setzt wichtige Impulse für Flexibilität, Effizienz und Marktintegration der KWK",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261216-kwkg-novelle.html",
+    "id": "news-5",
+    "titel": "Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt weiteren Kabeltunnel unter der Elbe",
+    "quelle": "Bundesnetzagentur",
+    "quelleColor": "#004B87",
+    "datum": "Gestern, 13:00",
+    "tags": [
+      "netz"
+    ],
+    "zusammenfassung": "Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt weiteren Kabeltunnel unter der Elbe",
+    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261217_V48.html",
     "gelesen": false
+  },
+  {
+    "id": "news-6",
+    "titel": "Zukunftsprojekt „DDBnext“: Bund investiert vier Millionen Euro in KI für die Deutsche Digitale Bibliothek - Bundesminister Wildberger und K…",
+    "quelle": "Bundesregierung",
+    "quelleColor": "#444",
+    "datum": "16.12.2026",
+    "tags": [],
+    "zusammenfassung": "Bundesdigitalminister Dr. Karsten Wildberger und Kulturstaatsminister Dr. Wolfram Weimer haben heute die Vereinbarung über die Finanzierung des Projekts „DDBnext“ unterzeichnet. Sie ist die Grundlage für eine Förderung in Höhe von vier Millionen Euro für die Weiterentwicklung der Deutschen Digitalen Bibliothek (DDB) z…",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/zukunftsprojekt-ddbnext-bund-investiert-vier-millionen-euro-in-ki-fuer-die-deutsche-digitale-bibliothek-bundesminister-wildberger-und-kulturstaatsminister-weimer-staerken-die-digitale-souveraenitaet-2467188",
+    "gelesen": true
   },
   {
     "id": "news-7",
-    "titel": "Kabinett stimmt Berufung der vier Mitglieder der Expertenkommission zum Energiewende-Monitoring zu",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "Gestern, 01:00",
-    "tags": [],
-    "zusammenfassung": "Kabinett stimmt Berufung der vier Mitglieder der Expertenkommission zum Energiewende-Monitoring zu",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261216-berufung-expertenkommission.html",
-    "gelesen": false
+    "titel": "Veröffentlichung des Versorgungssicherheitsmonitorings sowie des Gesamtbedarfs nach StromVKG",
+    "quelle": "Bundesnetzagentur",
+    "quelleColor": "#004B87",
+    "datum": "16.12.2026",
+    "tags": [
+      "markt"
+    ],
+    "zusammenfassung": "Veröffentlichung des Versorgungssicherheitsmonitorings sowie des Gesamtbedarfs nach StromVKG",
+    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_VSM.html",
+    "gelesen": true
   },
   {
     "id": "news-8",
+    "titel": "Weichenstellung für digitale Datenplattform im Strommarkt",
+    "quelle": "Bundesnetzagentur",
+    "quelleColor": "#004B87",
+    "datum": "16.12.2026",
+    "tags": [
+      "markt"
+    ],
+    "zusammenfassung": "Weichenstellung für digitale Datenplattform im Strommarkt",
+    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_MABIS.html",
+    "gelesen": true
+  },
+  {
+    "id": "news-9",
+    "titel": "Konsultation zur Neubescheidung der 5G-Frequenzvergabe in den Bereichen 2 GHz und 3,6 GHz",
+    "quelle": "Bundesnetzagentur",
+    "quelleColor": "#004B87",
+    "datum": "16.12.2026",
+    "tags": [],
+    "zusammenfassung": "Konsultation zur Neubescheidung der 5G-Frequenzvergabe in den Bereichen 2 GHz und 3,6 GHz",
+    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_5G.html",
+    "gelesen": true
+  },
+  {
+    "id": "news-10",
+    "titel": "KWKG-Novelle setzt wichtige Impulse für Flexibilität, Effizienz und Marktintegration der KWK",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "16.12.2026",
+    "tags": [],
+    "zusammenfassung": "KWKG-Novelle setzt wichtige Impulse für Flexibilität, Effizienz und Marktintegration der KWK",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261216-kwkg-novelle.html",
+    "gelesen": true
+  },
+  {
+    "id": "news-11",
+    "titel": "Kabinett stimmt Berufung der vier Mitglieder der Expertenkommission zum Energiewende-Monitoring zu",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "16.12.2026",
+    "tags": [],
+    "zusammenfassung": "Kabinett stimmt Berufung der vier Mitglieder der Expertenkommission zum Energiewende-Monitoring zu",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261216-berufung-expertenkommission.html",
+    "gelesen": true
+  },
+  {
+    "id": "news-12",
     "titel": "Kabinettsbeschluss zum Versorgungssicherheitsmonitoring der Bundesnetzagentur",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Gestern, 01:00",
+    "datum": "16.12.2026",
     "tags": [
       "markt"
     ],
     "zusammenfassung": "Kabinettsbeschluss zum Versorgungssicherheitsmonitoring der Bundesnetzagentur",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261216-versorgungssicherheitsmonitoring.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
-    "id": "news-9",
+    "id": "news-13",
     "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Was…",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
@@ -630,10 +675,10 @@ const NEWS = [
     ],
     "zusammenfassung": "Verabschiedet — Umsetzung EU-rechtlicher Vorgaben betr. Wasserstoff- und Erdgasinfrastrukturen, u.a. Regelungen zur Netzentwicklungsplanung Gas und Wasserstoff, Einführung einer Netzentwicklungsplanung für Wasserstoffverteilernetze sowie von Planungsinstrumenten für die Transformation der Gasnetze auf Verteilernetzebe…",
     "link": "https://dip.bundestag.de/vorgang/333129",
-    "gelesen": false
+    "gelesen": true
   },
   {
-    "id": "news-10",
+    "id": "news-14",
     "titel": "Weiterer Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt ersten Abschnitt der Fulda-Main-Leitung",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -643,10 +688,10 @@ const NEWS = [
     ],
     "zusammenfassung": "Weiterer Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt ersten Abschnitt der Fulda-Main-Leitung",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261215_V17_A.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
-    "id": "news-11",
+    "id": "news-15",
     "titel": "3,3 Millionen Euro für das Palais Schaumburg – Staatsminister Weimer: „Wir schaffen ein ‚Haus der Kanzler‘ als Lern- und Erinnerungsort der…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -654,10 +699,10 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Der Haushaltsausschuss des Deutschen Bundestages hat in seiner Bereinigungssitzung zum Bundeshaushalt 2027 beschlossen, 3,3 Millionen Euro für die Entwicklung und Umsetzung einer Dauerausstellung im Palais Schaumburg in Bonn zur Verfügung zu stellen. Staatsminister Weimer betonte: „Rund fünfzig Jahre war Bonn Bundesha…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/3-3-millionen-euro-fuer-das-palais-schaumburg-staatsminister-weimer-wir-schaffen-ein-haus-der-kanzler-als-lern-und-erinnerungsort-der-demokratie--2466414",
-    "gelesen": false
+    "gelesen": true
   },
   {
-    "id": "news-12",
+    "id": "news-16",
     "titel": "Unabhängige Expertenkommission zum Energiewende-Monitoring legt ihren neuen Bericht vor",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -665,10 +710,10 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Unabhängige Expertenkommission zum Energiewende-Monitoring legt ihren neuen Bericht vor",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261215-energiewende-monitoring.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
-    "id": "news-13",
+    "id": "news-17",
     "titel": "Kulturbauten-Initiative: 16,7 Millionen Euro für Kulturbauten von nationaler Bedeutung – Staatsminister Weimer: „Zukunft braucht Herkunft.…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -676,10 +721,10 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Im Rahmen der Kulturbauteninitiative hat Staatsminister Wolfram Weimer heute Förderbescheide in Höhe von 16,7 Millionen Euro für Bauvorhaben ausgewählter Kulturbauten übergeben. Bei einem Empfang im Bundeskanzleramt gratulierte er den anwesenden Projektbeteiligten und würdigte ihr Engagement für den Erhalt des kulture…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/kulturbauten-initiative-16-7-millionen-euro-fuer-kulturbauten-von-nationaler-bedeutung-staatsminister-weimer-zukunft-braucht-herkunft-wir-investieren-in-die-kulturellen-gehaeuse-unserer-identitaet--2466212",
-    "gelesen": false
+    "gelesen": true
   },
   {
-    "id": "news-14",
+    "id": "news-18",
     "titel": "Die wirtschaftliche Lage in Deutschland im Dezember 2026[1]",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -687,10 +732,10 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Die wirtschaftliche Lage in Deutschland im Dezember 2026[1]",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/Wirtschaftliche-Lage/2026/20261214-wirt-lage-deutschland-dez-2026.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
-    "id": "news-15",
+    "id": "news-19",
     "titel": "Veröffentlichungstermine der Pressemitteilungen",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -698,10 +743,10 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Veröffentlichungstermine der Pressemitteilungen",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261214-veroeffentlichungstermine-pm.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
-    "id": "news-16",
+    "id": "news-20",
     "titel": "CO₂-Differenzverträge: Bundeswirtschaftsministerium unterstützt 13 Projekte zur industriellen Modernisierung",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -709,10 +754,10 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "CO₂-Differenzverträge: Bundeswirtschaftsministerium unterstützt 13 Projekte zur industriellen Modernisierung",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261214-co2-differenzvertraege.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
-    "id": "news-17",
+    "id": "news-21",
     "titel": "Wettbewerb für das Denkmal für die polnischen Opfer des Zweiten Weltkriegs und der deutschen Besatzung in Polen von 1939 bis 1945 entschied…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -720,10 +765,10 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Am 11. Dezember hat ein unabhängiges, paritätisch mit Vertreterinnen und Vertretern aus Deutschland und Polen besetztes Preisgericht seine Entscheidung im Gestaltungswettbewerb für ein Denkmal für die polnischen Opfer des Zweiten Weltkriegs und der deutschen Besatzung in Polen von 1939 bis 1945 getroffen. Den ersten P…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/wettbewerb-fuer-das-denkmal-fuer-die-polnischen-opfer-des-zweiten-weltkriegs-und-der-deutschen-besatzung-in-polen-von-1939-bis-1945-entschieden-2466126",
-    "gelesen": false
+    "gelesen": true
   },
   {
-    "id": "news-18",
+    "id": "news-22",
     "titel": "Bundeskanzler Merz gratuliert dem Premierminister des Staates Israel, Gadi Eisenkot",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -731,10 +776,10 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Sehr geehrter Herr Premierminister, zu Ihrer Amtsübernahme als Premierminister des Staates Israel übermittle ich Ihnen meine herzlichsten Glückwünsche. Sie treten Ihr Amt in herausfordernden Zeiten an. Seien Sie versichert: Deutschland steht fest an der Seite Israels. Wir stehen für Israels Sicherheit und Existenzrech…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-gratuliert-dem-premierminister-des-staates-israel-gadi-eisenkot-2466124",
-    "gelesen": false
+    "gelesen": true
   },
   {
-    "id": "news-19",
+    "id": "news-23",
     "titel": "Bundeskanzler Merz telefoniert mit dem neu gewählten Premierminister von Israel, Gadi Eisenkot",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -742,10 +787,10 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Der Sprecher der Bundesregierung, Stefan Kornelius, teilt mit:",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-telefoniert-mit-dem-neu-gewaehlten-premierminister-von-israel-gadi-eisenkot-2466122",
-    "gelesen": false
+    "gelesen": true
   },
   {
-    "id": "news-20",
+    "id": "news-24",
     "titel": "Bundeskanzler Merz reist zum G20-Gipfel in die Vereinigten Staaten von Amerika",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -753,10 +798,10 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Der stellvertretende Sprecher der Bundesregierung, Steffen Meyer, teilt mit:",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-reist-zum-g20-gipfel-in-die-vereinigten-staaten-von-amerika-2466112",
-    "gelesen": false
+    "gelesen": true
   },
   {
-    "id": "news-21",
+    "id": "news-25",
     "titel": "Bundesnetzagentur unterstützt mehr Betriebsqualität auf der Schiene",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -764,10 +809,10 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Bundesnetzagentur unterstützt mehr Betriebsqualität auf der Schiene",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261211_Eisenbahn.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
-    "id": "news-22",
+    "id": "news-26",
     "titel": "Bundesministerin für Wirtschaft und Energie Katherina Reiche zu dem 12. Deutsch-Französischen Wirtschaftstag",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -775,10 +820,10 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Bundesministerin für Wirtschaft und Energie Katherina Reiche zu dem 12. Deutsch-Französischen Wirtschaftstag",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-zitat-reiche-wirtschaftstag.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
-    "id": "news-23",
+    "id": "news-27",
     "titel": "Kochel am See, Worpswede und Tecklenburg als Best Tourism Villages ausgezeichnet",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -786,10 +831,10 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Kochel am See, Worpswede und Tecklenburg als Best Tourism Villages ausgezeichnet",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-best-tourism-villages-ausgezeichnet.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
-    "id": "news-24",
+    "id": "news-28",
     "titel": "Beratung des Bundestags zu wesentlichen Novellierungen des Energierechts",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -797,10 +842,10 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Beratung des Bundestags zu wesentlichen Novellierungen des Energierechts",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-novellierungen-des-energierechts.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
-    "id": "news-25",
+    "id": "news-29",
     "titel": "Kulturbauten-Initiative: 50 Millionen Euro für den Erhalt des kulturellen Erbes – Staatsminister Weimer: „Denkmäler sind das Gedächtnis uns…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -808,10 +853,10 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Rund 50 Millionen Euro stellt der Bund für die 15. Auflage des Denkmalschutz-Sonderprogramms bereit. Die Fördermittel kommen zahlreichen dringend erforderlichen Sanierungsmaßnahmen an kulturell bedeutsamen Denkmälern und historischen Orgeln in ganz Deutschland zugute. Die Vorhabenauswahl erfolgte durch den Haushaltsau…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/kulturbauten-initiative-50-millionen-euro-fuer-den-erhalt-des-kulturellen-erbes-staatsminister-weimer-denkmaeler-sind-das-gedaechtnis-unserer-nation--2465958",
-    "gelesen": false
+    "gelesen": true
   },
   {
-    "id": "news-26",
+    "id": "news-30",
     "titel": "Bundeskanzler Merz zur Verschiebung des Europäischen Rates:",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -819,55 +864,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "„Ich bedauere die Verschiebung des Europäischen Rates. Wir werden jetzt im neuen Jahr zu einem guten Abschluss kommen, da bin ich mir sicher. Unser Ziel bleibt ein modernisierter, realistischer und bezahlbarer Haushalt – dafür setze ich mich ein. Dieser Haushalt muss Europa souverän, wettbewerbsfähig und sicher machen…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-zur-verschiebung-des-europaeischen-rates--2464676",
-    "gelesen": false
-  },
-  {
-    "id": "news-27",
-    "titel": "Bundesnetzagentur bestätigt Netzentwicklungsplan Strom 2025-2037/2045",
-    "quelle": "Bundesnetzagentur",
-    "quelleColor": "#004B87",
-    "datum": "10.12.2026",
-    "tags": [],
-    "zusammenfassung": "Präsident Müller: \"Mit der Bestätigung des Netzentwicklungsplans kann nun der Gesetzgeber den Bundesbedarfsplan sinnvoll ergänzen.\"",
-    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_NEP.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-28",
-    "titel": "Bundesnetzagentur konsultiert Festlegungsentwurf für Wasserstoffnetze",
-    "quelle": "Bundesnetzagentur",
-    "quelleColor": "#004B87",
-    "datum": "10.12.2026",
-    "tags": [
-      "markt"
-    ],
-    "zusammenfassung": "Bundesnetzagentur konsultiert Festlegungsentwurf für Wasserstoffnetze",
-    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261210_Wonka.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-29",
-    "titel": "Ideen erproben, Zukunft gestalten – Bundeswirtschaftsministerium startet Wettbewerb für dritten „Innovationspreis Reallabore“",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "10.12.2026",
-    "tags": [],
-    "zusammenfassung": "Ideen erproben, Zukunft gestalten – Bundeswirtschaftsministerium startet Wettbewerb für dritten „Innovationspreis Reallabore“",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261210-innovationspreis-reallabore.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-30",
-    "titel": "EU-Mitgliedstaaten einigen sich auf gemeinsame Position beim EU-Netzentgeltrahmen und beraten über eine resiliente Energieversorgung in Eur…",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "10.12.2026",
-    "tags": [
-      "netz"
-    ],
-    "zusammenfassung": "EU-Mitgliedstaaten einigen sich auf gemeinsame Position beim EU-Netzentgeltrahmen und beraten über eine resiliente Energieversorgung in Europa",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261210-gemeinsame-position-eu-netzentgeltrahmen.html",
-    "gelesen": false
+    "gelesen": true
   }
 ];
 
