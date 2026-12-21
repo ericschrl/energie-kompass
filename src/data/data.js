@@ -134,7 +134,7 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-7"
+      "news-9"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btp/21/21083.pdf#P.10051",
@@ -255,9 +255,9 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-1",
-      "news-8",
-      "news-17"
+      "news-2",
+      "news-10",
+      "news-19"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btd/21/077/2107734.pdf",
@@ -510,7 +510,7 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-1"
+      "news-2"
     ],
     "quelle": {
       "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260527_Agnes.html",
@@ -523,10 +523,21 @@ const GESETZE = [
 const NEWS = [
   {
     "id": "news-1",
+    "titel": "Bundesnetzagentur veröffentlicht Marktuntersuchung Eisenbahnen",
+    "quelle": "Bundesnetzagentur",
+    "quelleColor": "#004B87",
+    "datum": "Heute, 13:00",
+    "tags": [],
+    "zusammenfassung": "Bundesnetzagentur veröffentlicht Marktuntersuchung Eisenbahnen",
+    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261221_Eisenbahn.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-2",
     "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Was…",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
-    "datum": "18.12.2026",
+    "datum": "Heute, 10:59",
     "tags": [
       "eeg",
       "netz"
@@ -536,7 +547,18 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-2",
+    "id": "news-3",
+    "titel": "Weniger Bürokratie und gezielterer Wettbewerbsschutz: 12. GWB-Novelle passiert den Bundesrat",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Heute, 08:00",
+    "tags": [],
+    "zusammenfassung": "Weniger Bürokratie und gezielterer Wettbewerbsschutz: 12. GWB-Novelle passiert den Bundesrat",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261221-gwb-novelle-passiert-bundesrat.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-4",
     "titel": "Digital Services Coordinator in der Bundesnetzagentur hat ein Verfahren gegen eBay abgeschlossen",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -547,7 +569,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-3",
+    "id": "news-5",
     "titel": "Stan­dard­brief der Post kos­tet ab 2027 1,15 Euro",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -558,7 +580,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-4",
+    "id": "news-6",
     "titel": "Die Bundesregierung lädt ein: Tag der offenen Tür am 26. und 27. Juni 2027",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -569,7 +591,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-5",
+    "id": "news-7",
     "titel": "Vertragsunterzeichnung zum Einstieg des Bundes bei der KNDS N.V. – Deutschland und Frankreich stärken die europäische Verteidigungsfähigkeit",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -580,7 +602,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-6",
+    "id": "news-8",
     "titel": "Bundestag beschließt Investitionspflicht für Netflix & Co. – Staatsminister Weimer: „Wir zünden die nächste Stufe des Filmboosters und erwa…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -591,7 +613,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-7",
+    "id": "news-9",
     "titel": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
@@ -604,7 +626,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-8",
+    "id": "news-10",
     "titel": "Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt weiteren Kabeltunnel unter der Elbe",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -617,7 +639,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-9",
+    "id": "news-11",
     "titel": "Bundeswirtschaftsministerium, niederländisches Wirtschaftsministerium, europäische Unternehmen und US-Unternehmen Energy Fuels einigen sich…",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -628,7 +650,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-10",
+    "id": "news-12",
     "titel": "Zukunftsprojekt „DDBnext“: Bund investiert vier Millionen Euro in KI für die Deutsche Digitale Bibliothek - Bundesminister Wildberger und K…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -639,7 +661,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-11",
+    "id": "news-13",
     "titel": "Veröffentlichung des Versorgungssicherheitsmonitorings sowie des Gesamtbedarfs nach StromVKG",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -652,7 +674,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-12",
+    "id": "news-14",
     "titel": "Weichenstellung für digitale Datenplattform im Strommarkt",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -665,7 +687,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-13",
+    "id": "news-15",
     "titel": "Konsultation zur Neubescheidung der 5G-Frequenzvergabe in den Bereichen 2 GHz und 3,6 GHz",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -676,7 +698,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-14",
+    "id": "news-16",
     "titel": "KWKG-Novelle setzt wichtige Impulse für Flexibilität, Effizienz und Marktintegration der KWK",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -687,7 +709,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-15",
+    "id": "news-17",
     "titel": "Kabinett stimmt Berufung der vier Mitglieder der Expertenkommission zum Energiewende-Monitoring zu",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -698,7 +720,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-16",
+    "id": "news-18",
     "titel": "Kabinettsbeschluss zum Versorgungssicherheitsmonitoring der Bundesnetzagentur",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -711,7 +733,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-17",
+    "id": "news-19",
     "titel": "Weiterer Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt ersten Abschnitt der Fulda-Main-Leitung",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -724,7 +746,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-18",
+    "id": "news-20",
     "titel": "3,3 Millionen Euro für das Palais Schaumburg – Staatsminister Weimer: „Wir schaffen ein ‚Haus der Kanzler‘ als Lern- und Erinnerungsort der…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -735,7 +757,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-19",
+    "id": "news-21",
     "titel": "Unabhängige Expertenkommission zum Energiewende-Monitoring legt ihren neuen Bericht vor",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -746,7 +768,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-20",
+    "id": "news-22",
     "titel": "Kulturbauten-Initiative: 16,7 Millionen Euro für Kulturbauten von nationaler Bedeutung – Staatsminister Weimer: „Zukunft braucht Herkunft.…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -757,7 +779,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-21",
+    "id": "news-23",
     "titel": "Die wirtschaftliche Lage in Deutschland im Dezember 2026[1]",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -768,7 +790,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-22",
+    "id": "news-24",
     "titel": "Veröffentlichungstermine der Pressemitteilungen",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -779,7 +801,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-23",
+    "id": "news-25",
     "titel": "CO₂-Differenzverträge: Bundeswirtschaftsministerium unterstützt 13 Projekte zur industriellen Modernisierung",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -790,7 +812,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-24",
+    "id": "news-26",
     "titel": "Wettbewerb für das Denkmal für die polnischen Opfer des Zweiten Weltkriegs und der deutschen Besatzung in Polen von 1939 bis 1945 entschied…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -801,7 +823,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-25",
+    "id": "news-27",
     "titel": "Bundeskanzler Merz gratuliert dem Premierminister des Staates Israel, Gadi Eisenkot",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -812,7 +834,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-26",
+    "id": "news-28",
     "titel": "Bundeskanzler Merz telefoniert mit dem neu gewählten Premierminister von Israel, Gadi Eisenkot",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -823,7 +845,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-27",
+    "id": "news-29",
     "titel": "Bundeskanzler Merz reist zum G20-Gipfel in die Vereinigten Staaten von Amerika",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -834,7 +856,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-28",
+    "id": "news-30",
     "titel": "Bundesnetzagentur unterstützt mehr Betriebsqualität auf der Schiene",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -842,28 +864,6 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Bundesnetzagentur unterstützt mehr Betriebsqualität auf der Schiene",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261211_Eisenbahn.html",
-    "gelesen": true
-  },
-  {
-    "id": "news-29",
-    "titel": "Bundesministerin für Wirtschaft und Energie Katherina Reiche zu dem 12. Deutsch-Französischen Wirtschaftstag",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "11.12.2026",
-    "tags": [],
-    "zusammenfassung": "Bundesministerin für Wirtschaft und Energie Katherina Reiche zu dem 12. Deutsch-Französischen Wirtschaftstag",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-zitat-reiche-wirtschaftstag.html",
-    "gelesen": true
-  },
-  {
-    "id": "news-30",
-    "titel": "Kochel am See, Worpswede und Tecklenburg als Best Tourism Villages ausgezeichnet",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "11.12.2026",
-    "tags": [],
-    "zusammenfassung": "Kochel am See, Worpswede und Tecklenburg als Best Tourism Villages ausgezeichnet",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261211-best-tourism-villages-ausgezeichnet.html",
     "gelesen": true
   }
 ];
