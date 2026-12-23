@@ -134,7 +134,7 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-18"
+      "news-21"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btp/21/21083.pdf#P.10051",
@@ -255,9 +255,8 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-5",
-      "news-19",
-      "news-28"
+      "news-6",
+      "news-22"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btd/21/077/2107734.pdf",
@@ -510,7 +509,8 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-5"
+      "news-1",
+      "news-6"
     ],
     "quelle": {
       "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260527_Agnes.html",
@@ -523,21 +523,34 @@ const GESETZE = [
 const NEWS = [
   {
     "id": "news-1",
-    "titel": "DSC in der Bundesnetzagentur fordert Twitch zur Einhaltung von Nutzerrechten nach dem Digital Services Act auf",
+    "titel": "Bundesnetzagentur legt die Allgemeine Netzentgeltsystematik Strom („AgNes“) fest",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
     "datum": "Heute, 13:00",
+    "tags": [
+      "netz"
+    ],
+    "zusammenfassung": "Präsident Müller: „Mit AgNes setzen wir einen wichtigen Baustein für die Hebung von Flexibilitäten und Effizienzen im Stromsystem.“",
+    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261223_Agnes.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-2",
+    "titel": "DSC in der Bundesnetzagentur fordert Twitch zur Einhaltung von Nutzerrechten nach dem Digital Services Act auf",
+    "quelle": "Bundesnetzagentur",
+    "quelleColor": "#004B87",
+    "datum": "Gestern, 13:00",
     "tags": [],
     "zusammenfassung": "DSC in der Bundesnetzagentur fordert Twitch zur Einhaltung von Nutzerrechten nach dem Digital Services Act auf",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261222_DSC_twitch.html",
     "gelesen": false
   },
   {
-    "id": "news-2",
+    "id": "news-3",
     "titel": "Hohes Wettbewerbsniveau bei der Ausschreibung für PV-Freiflächenanlagen zum Gebotstermin 1. Dezember 2026",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
-    "datum": "Heute, 13:00",
+    "datum": "Gestern, 13:00",
     "tags": [
       "eeg"
     ],
@@ -546,33 +559,33 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-3",
+    "id": "news-4",
     "titel": "Digital Services Coordinator in der Bundesnetzagentur zertifiziert weiteren Trusted Flagger",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
-    "datum": "Gestern, 13:00",
+    "datum": "21.12.2026",
     "tags": [],
     "zusammenfassung": "Digital Services Coordinator in der Bundesnetzagentur zertifiziert weiteren Trusted Flagger",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261221_DSC.html",
     "gelesen": false
   },
   {
-    "id": "news-4",
+    "id": "news-5",
     "titel": "Bundesnetzagentur veröffentlicht Marktuntersuchung Eisenbahnen",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
-    "datum": "Gestern, 13:00",
+    "datum": "21.12.2026",
     "tags": [],
     "zusammenfassung": "Bundesnetzagentur veröffentlicht Marktuntersuchung Eisenbahnen",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261221_Eisenbahn.html",
     "gelesen": false
   },
   {
-    "id": "news-5",
+    "id": "news-6",
     "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Was…",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
-    "datum": "Gestern, 10:59",
+    "datum": "21.12.2026",
     "tags": [
       "eeg",
       "netz"
@@ -582,29 +595,29 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-6",
+    "id": "news-7",
     "titel": "Weniger Bürokratie und gezielterer Wettbewerbsschutz: 12. GWB-Novelle passiert den Bundesrat",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Gestern, 08:00",
+    "datum": "21.12.2026",
     "tags": [],
     "zusammenfassung": "Weniger Bürokratie und gezielterer Wettbewerbsschutz: 12. GWB-Novelle passiert den Bundesrat",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261221-gwb-novelle-passiert-bundesrat.html",
     "gelesen": false
   },
   {
-    "id": "news-7",
-    "titel": "Großauftrag perfekt: MSC und MEYER WERFT unterzeichnen endgültige Verträge über den Bau von vier Kreuzfahrtschiffen",
+    "id": "news-8",
+    "titel": "Großauftrag perfekt: MSC Cruises und MEYER WERFT unterzeichnen endgültige Verträge über den Bau von vier Kreuzfahrtschiffen",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Gestern, 01:00",
+    "datum": "21.12.2026",
     "tags": [],
-    "zusammenfassung": "Großauftrag perfekt: MSC und MEYER WERFT unterzeichnen endgültige Verträge über den Bau von vier Kreuzfahrtschiffen",
+    "zusammenfassung": "Großauftrag perfekt: MSC Cruises und MEYER WERFT unterzeichnen endgültige Verträge über den Bau von vier Kreuzfahrtschiffen",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261221-grossauftrag-perfekt.html",
     "gelesen": false
   },
   {
-    "id": "news-8",
+    "id": "news-9",
     "titel": "Digital Services Coordinator in der Bundesnetzagentur hat ein Verfahren gegen eBay abgeschlossen",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -615,7 +628,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-9",
+    "id": "news-10",
     "titel": "Stan­dard­brief der Post kos­tet ab 2027 1,15 Euro",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -626,7 +639,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-10",
+    "id": "news-11",
     "titel": "Ausweitung des Industriestrompreises – Weiterer Entlastungsbaustein für die energieintensive Industrie",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -636,17 +649,6 @@ const NEWS = [
     ],
     "zusammenfassung": "Ausweitung des Industriestrompreises – Weiterer Entlastungsbaustein für die energieintensive Industrie",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2027/01/06-ausweitung-des-industriestrompreises.html",
-    "gelesen": false
-  },
-  {
-    "id": "news-11",
-    "titel": "Im Fokus: Das Maritime Forschungsprogramm des BMWE - Ein Werkzeug für Innovation, Technologieführerschaft und Exportstärke",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "18.12.2026",
-    "tags": [],
-    "zusammenfassung": "Im Fokus: Das Maritime Forschungsprogramm des BMWE - Ein Werkzeug für Innovation, Technologieführerschaft und Exportstärke",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2027/01/02-maritimes-forschungsprogramm.html",
     "gelesen": false
   },
   {
@@ -673,6 +675,39 @@ const NEWS = [
   },
   {
     "id": "news-14",
+    "titel": "BIP Nowcast für das vierte Quartal 2026",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "18.12.2026",
+    "tags": [],
+    "zusammenfassung": "BIP Nowcast für das vierte Quartal 2026",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2027/01/10-bip-nowcast.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-15",
+    "titel": "Die wirtschaftliche Lage in Deutschland im Dezember 2026",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "18.12.2026",
+    "tags": [],
+    "zusammenfassung": "Die wirtschaftliche Lage in Deutschland im Dezember 2026",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2027/01/09-wirtschaftliche-lage.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-16",
+    "titel": "Im Fokus: Das Maritime Forschungsprogramm des BMWE - Ein Werkzeug für Innovation, Technologieführerschaft und Exportstärke",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "18.12.2026",
+    "tags": [],
+    "zusammenfassung": "Im Fokus: Das Maritime Forschungsprogramm des BMWE - Ein Werkzeug für Innovation, Technologieführerschaft und Exportstärke",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2027/01/02-maritimes-forschungsprogramm.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-17",
     "titel": "Die Bundesregierung lädt ein: Tag der offenen Tür am 26. und 27. Juni 2027",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -683,7 +718,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-15",
+    "id": "news-18",
     "titel": "Bundeskabinett stärkt Pharmastandort Deutschland mit erweiterter Standortklausel",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -694,7 +729,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-16",
+    "id": "news-19",
     "titel": "Vertragsunterzeichnung zum Einstieg des Bundes bei der KNDS N.V. – Deutschland und Frankreich stärken die europäische Verteidigungsfähigkeit",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -705,7 +740,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-17",
+    "id": "news-20",
     "titel": "Bundestag beschließt Investitionspflicht für Netflix & Co. – Staatsminister Weimer: „Wir zünden die nächste Stufe des Filmboosters und erwa…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -716,7 +751,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-18",
+    "id": "news-21",
     "titel": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
@@ -729,7 +764,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-19",
+    "id": "news-22",
     "titel": "Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt weiteren Kabeltunnel unter der Elbe",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -742,7 +777,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-20",
+    "id": "news-23",
     "titel": "Bundeswirtschaftsministerium, niederländisches Wirtschaftsministerium, europäische Unternehmen und US-Unternehmen Energy Fuels einigen sich…",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -753,7 +788,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-21",
+    "id": "news-24",
     "titel": "Zukunftsprojekt „DDBnext“: Bund investiert vier Millionen Euro in KI für die Deutsche Digitale Bibliothek - Bundesminister Wildberger und K…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -764,7 +799,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-22",
+    "id": "news-25",
     "titel": "Veröffentlichung des Versorgungssicherheitsmonitorings sowie des Gesamtbedarfs nach StromVKG",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -777,7 +812,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-23",
+    "id": "news-26",
     "titel": "Weichenstellung für digitale Datenplattform im Strommarkt",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -790,7 +825,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-24",
+    "id": "news-27",
     "titel": "Konsultation zur Neubescheidung der 5G-Frequenzvergabe in den Bereichen 2 GHz und 3,6 GHz",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -801,7 +836,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-25",
+    "id": "news-28",
     "titel": "KWKG-Novelle setzt wichtige Impulse für Flexibilität, Effizienz und Marktintegration der KWK",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -812,7 +847,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-26",
+    "id": "news-29",
     "titel": "Kabinett stimmt Berufung der vier Mitglieder der Expertenkommission zum Energiewende-Monitoring zu",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -823,7 +858,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-27",
+    "id": "news-30",
     "titel": "Kabinettsbeschluss zum Versorgungssicherheitsmonitoring der Bundesnetzagentur",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -833,41 +868,6 @@ const NEWS = [
     ],
     "zusammenfassung": "Kabinettsbeschluss zum Versorgungssicherheitsmonitoring der Bundesnetzagentur",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261216-versorgungssicherheitsmonitoring.html",
-    "gelesen": true
-  },
-  {
-    "id": "news-28",
-    "titel": "Weiterer Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt ersten Abschnitt der Fulda-Main-Leitung",
-    "quelle": "Bundesnetzagentur",
-    "quelleColor": "#004B87",
-    "datum": "15.12.2026",
-    "tags": [
-      "netz"
-    ],
-    "zusammenfassung": "Weiterer Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt ersten Abschnitt der Fulda-Main-Leitung",
-    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261215_V17_A.html",
-    "gelesen": true
-  },
-  {
-    "id": "news-29",
-    "titel": "3,3 Millionen Euro für das Palais Schaumburg – Staatsminister Weimer: „Wir schaffen ein ‚Haus der Kanzler‘ als Lern- und Erinnerungsort der…",
-    "quelle": "Bundesregierung",
-    "quelleColor": "#444",
-    "datum": "15.12.2026",
-    "tags": [],
-    "zusammenfassung": "Der Haushaltsausschuss des Deutschen Bundestages hat in seiner Bereinigungssitzung zum Bundeshaushalt 2027 beschlossen, 3,3 Millionen Euro für die Entwicklung und Umsetzung einer Dauerausstellung im Palais Schaumburg in Bonn zur Verfügung zu stellen. Staatsminister Weimer betonte: „Rund fünfzig Jahre war Bonn Bundesha…",
-    "link": "https://www.bundesregierung.de/breg-de/aktuelles/3-3-millionen-euro-fuer-das-palais-schaumburg-staatsminister-weimer-wir-schaffen-ein-haus-der-kanzler-als-lern-und-erinnerungsort-der-demokratie--2466414",
-    "gelesen": true
-  },
-  {
-    "id": "news-30",
-    "titel": "Unabhängige Expertenkommission zum Energiewende-Monitoring legt ihren neuen Bericht vor",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "15.12.2026",
-    "tags": [],
-    "zusammenfassung": "Unabhängige Expertenkommission zum Energiewende-Monitoring legt ihren neuen Bericht vor",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261215-energiewende-monitoring.html",
     "gelesen": true
   }
 ];

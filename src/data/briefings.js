@@ -3,6 +3,422 @@
 const BRIEFINGS = {
   "all": [
     {
+      "date": "2026-12-23",
+      "title": "Energie-Kompass Briefing — 23.12.2026",
+      "sections": [
+        {
+          "heading": "Neu seit gestern",
+          "level": 2,
+          "blocks": []
+        },
+        {
+          "heading": "BMWE",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Weniger Bürokratie und gezielterer Wettbewerbsschutz: 12. GWB-Novelle passiert den Bundesrat",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261221-gwb-novelle-passiert-bundesrat.html"
+                },
+                {
+                  "text": " — 21.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Großauftrag perfekt: MSC Cruises und MEYER WERFT unterzeichnen endgültige Verträge über den Bau von vier Kreuzfahrtschiffen",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261221-grossauftrag-perfekt.html"
+                },
+                {
+                  "text": " — 21.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Ausweitung des Industriestrompreises – Weiterer Entlastungsbaustein für die energieintensive Industrie",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2027/01/06-ausweitung-des-industriestrompreises.html"
+                },
+                {
+                  "text": " — 18.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "„Es ist die große Aufgabe dieser Bundesregierung, strukturelle Reformen auf den Weg zu bringen“ – im Gespräch mit Johannes Steiniger, Parlamentarischer Staatssekretär bei der Bundesministerin für Wirtschaft und Energie",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2027/01/03-gespraech-johannes-steiniger.html"
+                },
+                {
+                  "text": " — 18.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Ideen erproben, Zukunft gestalten – Bundeswirtschaftsministerium startet Wettbewerb für dritten „Innovationspreis Reallabore“",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2027/01/08-innovationspreis-reallabore.html"
+                },
+                {
+                  "text": " — 18.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "BIP Nowcast für das vierte Quartal 2026",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2027/01/10-bip-nowcast.html"
+                },
+                {
+                  "text": " — 18.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Die wirtschaftliche Lage in Deutschland im Dezember 2026",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2027/01/09-wirtschaftliche-lage.html"
+                },
+                {
+                  "text": " — 18.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Im Fokus: Das Maritime Forschungsprogramm des BMWE - Ein Werkzeug für Innovation, Technologieführerschaft und Exportstärke",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2027/01/02-maritimes-forschungsprogramm.html"
+                },
+                {
+                  "text": " — 18.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundeskabinett stärkt Pharmastandort Deutschland mit erweiterter Standortklausel",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261218-pharmastandort-gestaerkt.html"
+                },
+                {
+                  "text": " — 18.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Vertragsunterzeichnung zum Einstieg des Bundes bei der KNDS N.V. – Deutschland und Frankreich stärken die europäische Verteidigungsfähigkeit",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261218-einstieg-bund-knds.html"
+                },
+                {
+                  "text": " — 18.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundeswirtschaftsministerium, niederländisches Wirtschaftsministerium, europäische Unternehmen und US-Unternehmen Energy Fuels einigen sich auf MoU",
+                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261217-mou-mit-us-unternehmen-energy-fuels.html"
+                },
+                {
+                  "text": " — 17.12.2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Bundesnetzagentur",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundesnetzagentur legt die Allgemeine Netzentgeltsystematik Strom („AgNes“) fest",
+                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261223_Agnes.html"
+                },
+                {
+                  "text": " — Heute, 13:00"
+                }
+              ],
+              "sub": "Präsident Müller: „Mit AgNes setzen wir einen wichtigen Baustein für die Hebung von Flexibilitäten und Effizienzen im Stromsystem.“"
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "03.11.2026 - Solar Aufdach: Gebotstermin",
+                  "href": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Solaranlagen2/BeendeteAusschreibungen/2026/Okt2026/artikel.html"
+                },
+                {
+                  "text": " — heute eingesammelt"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "22.12.2026 - Solaranlagen (Photovoltaik, erstes Segment): Ausschreibung 1. März 2024",
+                  "href": "http://www.bundesnetzagentur.de/DE/Fachthemen/ElektrizitaetundGas/Ausschreibungen/Solaranlagen1/01122026/artikel.html"
+                },
+                {
+                  "text": " — heute eingesammelt"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "DSC in der Bundesnetzagentur fordert Twitch zur Einhaltung von Nutzerrechten nach dem Digital Services Act auf",
+                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261222_DSC_twitch.html"
+                },
+                {
+                  "text": " — Gestern, 13:00"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Hohes Wettbewerbsniveau bei der Ausschreibung für PV-Freiflächenanlagen zum Gebotstermin 1. Dezember 2026",
+                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261222_Solar.html"
+                },
+                {
+                  "text": " — Gestern, 13:00"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Digital Services Coordinator in der Bundesnetzagentur zertifiziert weiteren Trusted Flagger",
+                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261221_DSC.html"
+                },
+                {
+                  "text": " — 21.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundesnetzagentur veröffentlicht Marktuntersuchung Eisenbahnen",
+                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261221_Eisenbahn.html"
+                },
+                {
+                  "text": " — 21.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Digital Services Coordinator in der Bundesnetzagentur hat ein Verfahren gegen eBay abgeschlossen",
+                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_DSC_ebay.html"
+                },
+                {
+                  "text": " — 18.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Stan­dard­brief der Post kos­tet ab 2027 1,15 Euro",
+                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_Porto.html"
+                },
+                {
+                  "text": " — 18.12.2026"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt weiteren Kabeltunnel unter der Elbe",
+                  "href": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261217_V48.html"
+                },
+                {
+                  "text": " — 17.12.2026"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Bundesregierung",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Die Bundesregierung lädt ein: Tag der offenen Tür am 26. und 27. Juni 2027",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/die-bundesregierung-laedt-ein-tag-der-offenen-tuer-am-26-und-27-juni-2027-2467474"
+                },
+                {
+                  "text": " — 18.12.2026"
+                }
+              ],
+              "sub": "Am Samstag, dem 26. Juni, und Sonntag, dem 27. Juni 2027, laden Bundeskanzler Friedrich Merz sowie die Mitglieder der Bundesregierung zum Tag der offenen Tür ein. Das Wochenende steht ganz im Zeichen der Begegnung und des persönlichen Austauschs mit den Bürgerinnen und Bürgern. Die Besucher haben Gelegenheit, einen Blick hinter die Kulissen der Regierungsarbeit zu werfen, sich über aktuelle politische Vorhaben zu informieren und mit den Verantwortlichen ins Gespräch zu kommen. Die Mitglieder der Bundesregierung sowie die Mitarbeiterinnen und Mitarbeiter der Ministerien und des Bundespresseamts freuen sich auf Fragen, Anregungen und Gespräche. Im Bundespresseamt erwartet die Gäste zudem ein abwechslungsreiches Bühnenprogramm mit Ministerinnen und Ministern sowie weiteren interessanten Gästen. Über das genaue Programm und die Öffnungszeiten informieren wir rechtzeitig vorab auf der Website der Bundesregierung ."
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Bundestag beschließt Investitionspflicht für Netflix & Co. – Staatsminister Weimer: „Wir zünden die nächste Stufe des Filmboosters und erwarten Milliardeninvestitionen“",
+                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundestag-beschliesst-investitionspflicht-fuer-netflix-co-staatsminister-weimer-wir-zuenden-die-naechste-stufe-des-filmboosters-und-erwarten-milliardeninvestitionen--2467450"
+                },
+                {
+                  "text": " — 17.12.2026"
+                }
+              ],
+              "sub": "Der Deutsche Bundestag hat heute das Mediendienste-Investitionsverpflichtungs-Gesetz (MedienInvestVG) in 2. und 3. Lesung beschlossen. Streamingdienste und Fernsehsender sind damit ab dem kommenden Jahr zu angemessenen Investitionen in deutsche und europäische Produktionen verpflichtet. Für die kommenden fünf Jahre rechnet der Bund mit Investitionen in Höhe eines zweistelligen Milliardenbetrags. Hinzu kommen die gegenüber vorherigen Legislaturen massiv aufgestockten wirtschaftlichen Filmfördermittel der Bundesregierung von gut 200 Millionen Euro im Jahr 2027. Medienstaatsminister Wolfram Weimer: „Mit dem heutigen Bundestagbeschluss mobilisieren wir dauerhaft privates Kapital in erheblichem Umfang für den Produktionsstandort Deutschland. Neben den Bundesmitteln fließen damit jetzt verlässlich auch privatwirtschaftliche Investitionen in den Zuschauermarkt, von dem die Streamingdienste in Europa am meisten profitieren. Zusammen mit dem Filmbooster zündet damit ein Gesamtpaket, das hoc..."
+            }
+          ]
+        },
+        {
+          "heading": "Bundestag DIP",
+          "level": 3,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "2. Durchgang (BR): Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
+                  "href": "https://dserver.bundestag.de/brp/1071.pdf"
+                },
+                {
+                  "text": " — 18.12.2026"
+                }
+              ],
+              "sub": "Plenarprotokoll"
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Beschlussdrucksache (BR): Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Wasserstoff-Binnenmarktpakets",
+                  "href": "https://dserver.bundestag.de/brd/2026/0729-26B.pdf"
+                },
+                {
+                  "text": " — 18.12.2026"
+                }
+              ],
+              "sub": "Drucksache Beschluss"
+            }
+          ]
+        },
+        {
+          "heading": "Anstehende Termine",
+          "level": 2,
+          "blocks": [
+            {
+              "kind": "note",
+              "spans": [
+                {
+                  "text": "Keine bekannten Termine. Manuelle Termine in pipeline/curated/termine.manual.json pflegen."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "heading": "Gesetzgebungs-Tracker (Stand)",
+          "level": 2,
+          "blocks": [
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "EEG (eeg-2024): Phase „1. Lesung\" — nächster Schritt: Weitere Beratung im federführenden Ausschuss"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Netzpaket (netzpaket): Phase „Ausschuss\" — nächster Schritt: Beratung in den Ausschüssen"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "GebMoG (gmodg): Phase „1. Lesung\" — nächster Schritt: Zuleitung an Bundestag, 1. Lesung steht aus"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "V2G (bidirektional): Phase „Referenten-entwurf\" — nächster Schritt: Kein terminierter nächster Schritt"
+                }
+              ]
+            },
+            {
+              "kind": "bullet",
+              "spans": [
+                {
+                  "text": "Netzentgelte (netzentgelte): Phase „Referenten-entwurf\" — nächster Schritt: BNetzA-Konsultation zur Netzentgeltsystematik läuft"
+                }
+              ]
+            },
+            {
+              "kind": "note",
+              "spans": [
+                {
+                  "text": "Automatisch generiert von der Energie-Kompass-Pipeline. Alle Meldungen mit Quellenlink;"
+                }
+              ]
+            },
+            {
+              "kind": "note",
+              "spans": [
+                {
+                  "text": "amtliche Quellen gemäß Quellenangabe (z. B. Bundesnetzagentur, BMWE)."
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
       "date": "2026-12-22",
       "title": "Energie-Kompass Briefing — 22.12.2026",
       "sections": [
@@ -9656,222 +10072,6 @@ const BRIEFINGS = {
                 },
                 {
                   "text": " — 20.11.2026"
-                }
-              ],
-              "sub": "Drucksache Beschluss"
-            }
-          ]
-        },
-        {
-          "heading": "Anstehende Termine",
-          "level": 2,
-          "blocks": [
-            {
-              "kind": "note",
-              "spans": [
-                {
-                  "text": "Keine bekannten Termine. Manuelle Termine in pipeline/curated/termine.manual.json pflegen."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Gesetzgebungs-Tracker (Stand)",
-          "level": 2,
-          "blocks": [
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "EEG (eeg-2024): Phase „1. Lesung\" — nächster Schritt: Weitere Beratung im federführenden Ausschuss"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Netzpaket (netzpaket): Phase „Ausschuss\" — nächster Schritt: Beratung in den Ausschüssen"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "GebMoG (gmodg): Phase „1. Lesung\" — nächster Schritt: Zuleitung an Bundestag, 1. Lesung steht aus"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "V2G (bidirektional): Phase „Referenten-entwurf\" — nächster Schritt: Kein terminierter nächster Schritt"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Netzentgelte (netzentgelte): Phase „Referenten-entwurf\" — nächster Schritt: BNetzA-Konsultation zur Netzentgeltsystematik läuft"
-                }
-              ]
-            },
-            {
-              "kind": "note",
-              "spans": [
-                {
-                  "text": "Automatisch generiert von der Energie-Kompass-Pipeline. Alle Meldungen mit Quellenlink;"
-                }
-              ]
-            },
-            {
-              "kind": "note",
-              "spans": [
-                {
-                  "text": "amtliche Quellen gemäß Quellenangabe (z. B. Bundesnetzagentur, BMWE)."
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "date": "2026-11-21",
-      "title": "Energie-Kompass Briefing — 21.11.2026",
-      "sections": [
-        {
-          "heading": "Neu seit gestern",
-          "level": 2,
-          "blocks": []
-        },
-        {
-          "heading": "BMWE",
-          "level": 3,
-          "blocks": [
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Bundesministerin Reiche auf dem 9. Deutsch-Ukrainischen Wirtschaftsforum",
-                  "href": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/11/20261120-deutsch-ukrainisches-wirtschaftsforum.html"
-                },
-                {
-                  "text": " — Gestern, 01:30"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "heading": "Bundesregierung",
-          "level": 3,
-          "blocks": [
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Nach Beitritt Spaniens: Europäisierung von ARTE entschlossen voranbringen – Staatsminister Weimer: „Eine Blaupause für weitere europäische Senderzusammenarbeit\"",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/nach-beitritt-spaniens-europaeisierung-von-arte-entschlossen-voranbringen-staatsminister-weimer-eine-blaupause-fuer-weitere-europaeische-senderzusammenarbeit--2462244"
-                },
-                {
-                  "text": " — Heute, 11:50"
-                }
-              ],
-              "sub": "Staatsminister Wolfram Weimer hat gemeinsam mit dem spanischen Kulturminister, Ernest Urtasun, und der französischen Kulturministerin, Catherine Pégard, die Europäisierung von ARTE in Spanien im Kreise der europäischen Kultur- und Medienministerinnen und -minister vorgestellt. ARTE und der spanische öffentlich-rechtliche Medienanbieter, Radio Televisión Espanola (RTVE), hatten Ende September eine neue bilaterale Kooperationsvereinbarung geschlossen. Damit wird das Angebot von ARTE für ein spanisches Publikum geöffnet. Inhalte des europäischen Kulturkanals ARTE können demnach künftig über einen eigenen ARTE-Bereich in der Video-on-Demand-Plattform „RTVE Play\" geschaut werden. Durch Untertitelung und Synchronisierung soll das spanische Publikum einen leichteren Zugang zu einer Auswahl europäischer Produktionen haben. „Mit dieser Europäisierung tragen wir gemeinsam ganz wesentlich zur Gestaltung einer sachlich demokratischen Debatte bei\", sagte Staatminister Weimer an Rande des Rates ..."
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Bundeskanzler Friedrich Merz zur Erklärung der dänischen Ministerpräsidentin Mette Frederiksen",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-friedrich-merz-zur-erklaerung-der-daenischen-ministerpraesidentin-mette-frederiksen-2462242"
-                },
-                {
-                  "text": " — Gestern, 18:25"
-                }
-              ],
-              "sub": "Unsere dänischen Freunde haben heute einen versuchten Anschlag auf einen US-amerikanisch-ukrainischen Staatsangehörigen in Dänemark den russischen Sicherheitsbehörden zugeordnet. Wir stehen solidarisch an der Seite Dänemarks. Wir werden jeden Versuch Russlands unterbinden, Europa durch Attentate, Anschläge oder Sabotageakte einzuschüchtern. Unsere Unterstützung der Ukraine ist unerschütterlich. Höflichkeitsübersetzung: Federal Chancellor Friedrich Merz on the statement by Danish Prime Minister Mette Frederiksen Today, our Danish friends attributed an attempted attack on a U.S.-Ukrainian citizen in Denmark to the Russian security authorities. We stand in solidarity with Denmark. We will prevent any Russian attempt to intimidate Europe through assassinations, attacks, or acts of sabotage. Our support for Ukraine is unwavering."
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Bundeskanzler Merz empfängt den Emir von Katar: 15 Milliarden Euro Investitionen in Deutschland",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/bundeskanzler-merz-empfaengt-den-emir-von-katar-15-milliarden-euro-investitionen-in-deutschland-2462194"
-                },
-                {
-                  "text": " — Gestern, 16:20"
-                }
-              ],
-              "sub": "Bundeskanzler Friedrich Merz hat heute den Emir von Katar, Scheich Tamim bin Hamad Al Thani, anlässlich seines Staatsbesuchs in Deutschland im Bundeskanzleramt empfangen. Zentrales Ergebnis des Treffens ist eine gemeinsame Erklärung, in der Katar Investitionen in Höhe von 15 Milliarden Euro in Deutschland in den nächsten fünf Jahren ankündigt. Mit den Investitionen sollen das Wachstum deutscher Unternehmen gefördert und ihre Wettbewerbsfähigkeit auf den globalen Märkten gestärkt werden – insbesondere in Schlüsselindustrien und im Rüstungsbereich. Darüber hinaus vereinbarten der Bundeskanzler und der Emir weitere Absichtserklärungen und Kooperationen. Deutschland und Katar werden bei Sicherheit und Verteidigung enger zusammenarbeiten – mit Kooperationen in der Verteidigungsindustrie sowie einem besseren Austausch der Sicherheitsbehörden zur Gefahrenabwehr, beispielsweise im Cyberraum. Der Bundeskanzler und der Emir betonten die guten Verbindungen beider Länder und den strategisch..."
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "14 EU-Staaten schließen sich deutscher Initiative zum Schutz des digitalen Raums an – Staatsminister Weimer: „Starkes Urheberrecht und Jugendmedienschutz haben höchste Priorität.“",
-                  "href": "https://www.bundesregierung.de/breg-de/aktuelles/14-eu-staaten-schliessen-sich-deutscher-initiative-zum-schutz-des-digitalen-raums-an-staatsminister-weimer-starkes-urheberrecht-und-jugendmedienschutz-haben-hoechste-prioritaet--2462122"
-                },
-                {
-                  "text": " — Gestern, 13:30"
-                }
-              ],
-              "sub": "Kulturstaatsminister Wolfram Weimer hat sich heute beim Rat der Europäischen Union für Bildung, Jugend, Sport und Kultur in Brüssel als Vertreter Deutschlands mit den europäischen Kultur- und Medienministerinnen und -ministern über die Stärkung des Urheberrechts und den Schutz junger Menschen im digitalen Raum ausgetauscht. Von deutscher Seite angestoßen, haben sich vierzehn weitere Mitgliedstaaten, darunter Frankreich, Polen und Spanien, an die Europäische Kommission gewandt, so bald wie möglich einen Legislativvorschlag zur Stärkung des Urheberrechts im KI-Zeitalter vorzulegen. Die „Gezielte Initiative für eine besseres urheberrechtliches Umfeld für Kreativität und Innovation in Europa“ der EU-Kommission ist ein entscheidender und wichtiger Schritt hin zu einem europäischen Regulierungsrahmen. Dieser müsse Kreativen im Zeitalter von KI den notwendigen Schutz bieten und gleichzeitig KI-Unternehmen nachhaltige Innovation durch rechtmäßigen Zugang zu geschützten Inhalten ermöglichen..."
-            }
-          ]
-        },
-        {
-          "heading": "Bundestag DIP",
-          "level": 3,
-          "blocks": [
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Gesetz zur Änderung des Energiewirtschaftsgesetzes zur Gewährung eines Zuschusses zu den Übertragungsnetzkosten für die Jahre 2027 bis 2029",
-                  "href": "https://dip.bundestag.de/vorgang/338789"
-                },
-                {
-                  "text": " — Gestern, 16:09"
-                }
-              ],
-              "sub": "Bundesrat hat Vermittlungsausschuss nicht angerufen — Dämpfung der Kostenbelastungen für stromverbrauchende Unternehmen und Haushalte durch die ansteigenden Übertragungsnetzentgelte und Verteilernetzentgelte infolge der Maßnahmen zur Integration der Erneuerbaren Energien sowie vor dem Hintergrund der steigenden Energiepreise infolge des Iran-Krieges: Fortschreibung der für 2026 getroffenen Regelungen und Gewährung eines Zuschusses zur anteiligen Finanzierung der Übertragungsnetzkosten in Höhe von insgesamt 5,525 Mrd Euro aus dem Klima- und Transformationsfonds an die Übertragungsnetzbetreiber mit Regelzonenverantwortung auf Grundlage ihrer Plankostenprognose für die Jahre 2027 bis 2029;<br />"
-            },
-            {
-              "kind": "para",
-              "spans": [
-                {
-                  "text": "Einfügung § 24d und Änderung § 118 Energiewirtschaftsgesetz"
-                }
-              ]
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "2. Durchgang (BR): Gesetz zur Änderung des Energiewirtschaftsgesetzes zur Gewährung eines Zuschusses zu den Übertragungsnetzkosten für die Jahre 2027 bis 2029",
-                  "href": "https://dserver.bundestag.de/brp/1070.pdf"
-                },
-                {
-                  "text": " — Gestern, 01:00"
-                }
-              ],
-              "sub": "Plenarprotokoll"
-            },
-            {
-              "kind": "bullet",
-              "spans": [
-                {
-                  "text": "Beschlussdrucksache (BR): Gesetz zur Änderung des Energiewirtschaftsgesetzes zur Gewährung eines Zuschusses zu den Übertragungsnetzkosten für die Jahre 2027 bis 2029",
-                  "href": "https://dserver.bundestag.de/brd/2026/0656-26B.pdf"
-                },
-                {
-                  "text": " — Gestern, 01:00"
                 }
               ],
               "sub": "Drucksache Beschluss"
