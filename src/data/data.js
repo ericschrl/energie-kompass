@@ -134,7 +134,7 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-21"
+      "news-23"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btp/21/21083.pdf#P.10051",
@@ -255,8 +255,8 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-6",
-      "news-22"
+      "news-8",
+      "news-24"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btd/21/077/2107734.pdf",
@@ -509,8 +509,8 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-1",
-      "news-6"
+      "news-2",
+      "news-8"
     ],
     "quelle": {
       "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260527_Agnes.html",
@@ -523,10 +523,21 @@ const GESETZE = [
 const NEWS = [
   {
     "id": "news-1",
+    "titel": "Statement by the President of the French Republic, the Federal Chancellor of Germany, the President of the Council of Ministers of the Ital…",
+    "quelle": "Bundesregierung",
+    "quelleColor": "#444",
+    "datum": "Heute, 09:15",
+    "tags": [],
+    "zusammenfassung": "We welcome the holiday ceasefires in Ukraine announced by President Trump from December 24th through December 26th, from December 31st through January 2nd and from January 6th to January 8th. We hope that they will bring an end to the appalling Russian strikes which have yet again, yesterday, killed civilians and targ…",
+    "link": "https://www.bundesregierung.de/breg-de/aktuelles/statement-by-the-president-of-the-french-republic-the-federal-chancellor-of-germany-the-president-of-the-council-of-ministers-of-the-italian-republic-the-prime-minister-of-poland-the-prime-minister-of-the-united-kingdom-the-president-of-the-european-council-and-the-president-of-the-european-commission-2467724",
+    "gelesen": false
+  },
+  {
+    "id": "news-2",
     "titel": "Bundesnetzagentur legt die Allgemeine Netzentgeltsystematik Strom („AgNes“) fest",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
-    "datum": "Heute, 13:00",
+    "datum": "Gestern, 13:00",
     "tags": [
       "netz"
     ],
@@ -535,22 +546,22 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-2",
+    "id": "news-3",
     "titel": "DSC in der Bundesnetzagentur fordert Twitch zur Einhaltung von Nutzerrechten nach dem Digital Services Act auf",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
-    "datum": "Gestern, 13:00",
+    "datum": "22.12.2026",
     "tags": [],
     "zusammenfassung": "DSC in der Bundesnetzagentur fordert Twitch zur Einhaltung von Nutzerrechten nach dem Digital Services Act auf",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261222_DSC_twitch.html",
     "gelesen": false
   },
   {
-    "id": "news-3",
+    "id": "news-4",
     "titel": "Hohes Wettbewerbsniveau bei der Ausschreibung für PV-Freiflächenanlagen zum Gebotstermin 1. Dezember 2026",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
-    "datum": "Gestern, 13:00",
+    "datum": "22.12.2026",
     "tags": [
       "eeg"
     ],
@@ -559,7 +570,20 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-4",
+    "id": "news-5",
+    "titel": "Sichere Gasversorgung in Deutschland",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "22.12.2026",
+    "tags": [
+      "markt"
+    ],
+    "zusammenfassung": "Gasspeicher spielen eine wichtige Rolle, um die Gasversorgung zu sichern – vor allem im Winter bei hohem Verbrauch. Anders als in den Vorjahren stehen uns aber inzwischen schwimmende Flüssigerdgas (LNG)-Terminals für die Versorgung zur Verfügung. Mit dieser gut ausgebauten LNG-Infrastruktur wird zusätzlich die Gasvers…",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Energie/sichere-gasversorgung-in-deutschland.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-6",
     "titel": "Digital Services Coordinator in der Bundesnetzagentur zertifiziert weiteren Trusted Flagger",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -570,7 +594,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-5",
+    "id": "news-7",
     "titel": "Bundesnetzagentur veröffentlicht Marktuntersuchung Eisenbahnen",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -581,7 +605,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-6",
+    "id": "news-8",
     "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Was…",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
@@ -595,7 +619,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-7",
+    "id": "news-9",
     "titel": "Weniger Bürokratie und gezielterer Wettbewerbsschutz: 12. GWB-Novelle passiert den Bundesrat",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -606,7 +630,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-8",
+    "id": "news-10",
     "titel": "Großauftrag perfekt: MSC Cruises und MEYER WERFT unterzeichnen endgültige Verträge über den Bau von vier Kreuzfahrtschiffen",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -617,7 +641,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-9",
+    "id": "news-11",
     "titel": "Digital Services Coordinator in der Bundesnetzagentur hat ein Verfahren gegen eBay abgeschlossen",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -628,7 +652,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-10",
+    "id": "news-12",
     "titel": "Stan­dard­brief der Post kos­tet ab 2027 1,15 Euro",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -639,7 +663,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-11",
+    "id": "news-13",
     "titel": "Ausweitung des Industriestrompreises – Weiterer Entlastungsbaustein für die energieintensive Industrie",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -652,7 +676,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-12",
+    "id": "news-14",
     "titel": "„Es ist die große Aufgabe dieser Bundesregierung, strukturelle Reformen auf den Weg zu bringen“ – im Gespräch mit Johannes Steiniger, Parla…",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -663,7 +687,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-13",
+    "id": "news-15",
     "titel": "Ideen erproben, Zukunft gestalten – Bundeswirtschaftsministerium startet Wettbewerb für dritten „Innovationspreis Reallabore“",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -674,7 +698,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-14",
+    "id": "news-16",
     "titel": "BIP Nowcast für das vierte Quartal 2026",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -685,7 +709,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-15",
+    "id": "news-17",
     "titel": "Die wirtschaftliche Lage in Deutschland im Dezember 2026",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -696,7 +720,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-16",
+    "id": "news-18",
     "titel": "Im Fokus: Das Maritime Forschungsprogramm des BMWE - Ein Werkzeug für Innovation, Technologieführerschaft und Exportstärke",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -707,7 +731,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-17",
+    "id": "news-19",
     "titel": "Die Bundesregierung lädt ein: Tag der offenen Tür am 26. und 27. Juni 2027",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -718,7 +742,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-18",
+    "id": "news-20",
     "titel": "Bundeskabinett stärkt Pharmastandort Deutschland mit erweiterter Standortklausel",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -729,7 +753,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-19",
+    "id": "news-21",
     "titel": "Vertragsunterzeichnung zum Einstieg des Bundes bei der KNDS N.V. – Deutschland und Frankreich stärken die europäische Verteidigungsfähigkeit",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -740,7 +764,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-20",
+    "id": "news-22",
     "titel": "Bundestag beschließt Investitionspflicht für Netflix & Co. – Staatsminister Weimer: „Wir zünden die nächste Stufe des Filmboosters und erwa…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -751,7 +775,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-21",
+    "id": "news-23",
     "titel": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
@@ -764,7 +788,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-22",
+    "id": "news-24",
     "titel": "Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt weiteren Kabeltunnel unter der Elbe",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -777,7 +801,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-23",
+    "id": "news-25",
     "titel": "Bundeswirtschaftsministerium, niederländisches Wirtschaftsministerium, europäische Unternehmen und US-Unternehmen Energy Fuels einigen sich…",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -788,7 +812,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-24",
+    "id": "news-26",
     "titel": "Zukunftsprojekt „DDBnext“: Bund investiert vier Millionen Euro in KI für die Deutsche Digitale Bibliothek - Bundesminister Wildberger und K…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -799,7 +823,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-25",
+    "id": "news-27",
     "titel": "Veröffentlichung des Versorgungssicherheitsmonitorings sowie des Gesamtbedarfs nach StromVKG",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -812,7 +836,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-26",
+    "id": "news-28",
     "titel": "Weichenstellung für digitale Datenplattform im Strommarkt",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -825,7 +849,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-27",
+    "id": "news-29",
     "titel": "Konsultation zur Neubescheidung der 5G-Frequenzvergabe in den Bereichen 2 GHz und 3,6 GHz",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -836,7 +860,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-28",
+    "id": "news-30",
     "titel": "KWKG-Novelle setzt wichtige Impulse für Flexibilität, Effizienz und Marktintegration der KWK",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -844,30 +868,6 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "KWKG-Novelle setzt wichtige Impulse für Flexibilität, Effizienz und Marktintegration der KWK",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261216-kwkg-novelle.html",
-    "gelesen": true
-  },
-  {
-    "id": "news-29",
-    "titel": "Kabinett stimmt Berufung der vier Mitglieder der Expertenkommission zum Energiewende-Monitoring zu",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "16.12.2026",
-    "tags": [],
-    "zusammenfassung": "Kabinett stimmt Berufung der vier Mitglieder der Expertenkommission zum Energiewende-Monitoring zu",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261216-berufung-expertenkommission.html",
-    "gelesen": true
-  },
-  {
-    "id": "news-30",
-    "titel": "Kabinettsbeschluss zum Versorgungssicherheitsmonitoring der Bundesnetzagentur",
-    "quelle": "BMWE",
-    "quelleColor": "#1d4ed8",
-    "datum": "16.12.2026",
-    "tags": [
-      "markt"
-    ],
-    "zusammenfassung": "Kabinettsbeschluss zum Versorgungssicherheitsmonitoring der Bundesnetzagentur",
-    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261216-versorgungssicherheitsmonitoring.html",
     "gelesen": true
   }
 ];
