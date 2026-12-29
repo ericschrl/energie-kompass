@@ -134,7 +134,7 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-25"
+      "news-27"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btp/21/21083.pdf#P.10051",
@@ -255,8 +255,8 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-10",
-      "news-26"
+      "news-12",
+      "news-28"
     ],
     "quelle": {
       "url": "https://dserver.bundestag.de/btd/21/077/2107734.pdf",
@@ -509,8 +509,8 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-4",
-      "news-10"
+      "news-6",
+      "news-12"
     ],
     "quelle": {
       "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260527_Agnes.html",
@@ -523,28 +523,50 @@ const GESETZE = [
 const NEWS = [
   {
     "id": "news-1",
+    "titel": "Jahresbilanz 2026 und Ausblick 2027: Nationale Tourismusstrategie stärkt den Standort Deutschland",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Heute, 10:00",
+    "tags": [],
+    "zusammenfassung": "Jahresbilanz 2026 und Ausblick 2027: Nationale Tourismusstrategie stärkt den Standort Deutschland",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261229-nationale-tourismusstrategie.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-2",
     "titel": "Zu dem Luftschlag der USA gegen Kuba",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
-    "datum": "Heute, 12:45",
+    "datum": "Gestern, 12:45",
     "tags": [],
     "zusammenfassung": "Der Sprecher der Bundesregierung, Stefan Kornelius, teilt mit:",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/zu-dem-luftschlag-der-usa-gegen-kuba-2467748",
     "gelesen": false
   },
   {
-    "id": "news-2",
+    "id": "news-3",
     "titel": "„Gauckeltasche“ ist das Literarische Wort des Jahres 2026 — Neue Auszeichnung soll Wahrnehmung von Literatur stärken und Denkanstöße für De…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
-    "datum": "Heute, 10:14",
+    "datum": "Gestern, 10:14",
     "tags": [],
     "zusammenfassung": "Erstmals wird das Literarische Wort des Jahres gekürt. Die Wahl der Jury der Grimmelshausen-Gesellschaft fiel auf ein Wort aus dem 17. Jahrhundert, das von Täuschung und Blendwerk erzählt und daher für die heutige Zeit der Fake News, Deepfakes und Troll-Fabriken große Aktualität entwickelt. Der ungewöhnliche Begriff s…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/-gauckeltasche-ist-das-literarische-wort-des-jahres-2026-neue-auszeichnung-soll-wahrnehmung-von-literatur-staerken-und-denkanstoesse-fuer-debatten-liefern-2467744",
     "gelesen": false
   },
   {
-    "id": "news-3",
+    "id": "news-4",
+    "titel": "Bundeswirtschaftsministerium fördert privates Wagniskapital für Start-Ups weiter",
+    "quelle": "BMWE",
+    "quelleColor": "#1d4ed8",
+    "datum": "Gestern, 01:00",
+    "tags": [],
+    "zusammenfassung": "Bundeswirtschaftsministerium fördert privates Wagniskapital für Start-Ups weiter",
+    "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261228-bmwe-foerdert-wagniskapital-start-ups.html",
+    "gelesen": false
+  },
+  {
+    "id": "news-5",
     "titel": "Statement by the President of the French Republic, the Federal Chancellor of Germany, the President of the Council of Ministers of the Ital…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -555,7 +577,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-4",
+    "id": "news-6",
     "titel": "Bundesnetzagentur legt die Allgemeine Netzentgeltsystematik Strom („AgNes“) fest",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -568,7 +590,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-5",
+    "id": "news-7",
     "titel": "DSC in der Bundesnetzagentur fordert Twitch zur Einhaltung von Nutzerrechten nach dem Digital Services Act auf",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -579,7 +601,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-6",
+    "id": "news-8",
     "titel": "Hohes Wettbewerbsniveau bei der Ausschreibung für PV-Freiflächenanlagen zum Gebotstermin 1. Dezember 2026",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -592,7 +614,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-7",
+    "id": "news-9",
     "titel": "Sichere Gasversorgung in Deutschland",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -605,7 +627,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-8",
+    "id": "news-10",
     "titel": "Digital Services Coordinator in der Bundesnetzagentur zertifiziert weiteren Trusted Flagger",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -616,7 +638,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-9",
+    "id": "news-11",
     "titel": "Bundesnetzagentur veröffentlicht Marktuntersuchung Eisenbahnen",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -627,7 +649,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-10",
+    "id": "news-12",
     "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Was…",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
@@ -641,7 +663,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-11",
+    "id": "news-13",
     "titel": "Weniger Bürokratie und gezielterer Wettbewerbsschutz: 12. GWB-Novelle passiert den Bundesrat",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -652,7 +674,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-12",
+    "id": "news-14",
     "titel": "Großauftrag perfekt: MSC Cruises und MEYER WERFT unterzeichnen endgültige Verträge über den Bau von vier Kreuzfahrtschiffen",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -663,7 +685,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-13",
+    "id": "news-15",
     "titel": "Digital Services Coordinator in der Bundesnetzagentur hat ein Verfahren gegen eBay abgeschlossen",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -674,7 +696,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-14",
+    "id": "news-16",
     "titel": "Stan­dard­brief der Post kos­tet ab 2027 1,15 Euro",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -685,7 +707,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-15",
+    "id": "news-17",
     "titel": "Ausweitung des Industriestrompreises – Weiterer Entlastungsbaustein für die energieintensive Industrie",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -698,7 +720,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-16",
+    "id": "news-18",
     "titel": "„Es ist die große Aufgabe dieser Bundesregierung, strukturelle Reformen auf den Weg zu bringen“ – im Gespräch mit Johannes Steiniger, Parla…",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -709,7 +731,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-17",
+    "id": "news-19",
     "titel": "Ideen erproben, Zukunft gestalten – Bundeswirtschaftsministerium startet Wettbewerb für dritten „Innovationspreis Reallabore“",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -720,7 +742,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-18",
+    "id": "news-20",
     "titel": "BIP Nowcast für das vierte Quartal 2026",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -731,7 +753,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-19",
+    "id": "news-21",
     "titel": "Die wirtschaftliche Lage in Deutschland im Dezember 2026",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -742,7 +764,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-20",
+    "id": "news-22",
     "titel": "Im Fokus: Das Maritime Forschungsprogramm des BMWE - Ein Werkzeug für Innovation, Technologieführerschaft und Exportstärke",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -753,7 +775,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-21",
+    "id": "news-23",
     "titel": "Die Bundesregierung lädt ein: Tag der offenen Tür am 26. und 27. Juni 2027",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -764,7 +786,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-22",
+    "id": "news-24",
     "titel": "Bundeskabinett stärkt Pharmastandort Deutschland mit erweiterter Standortklausel",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -775,7 +797,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-23",
+    "id": "news-25",
     "titel": "Vertragsunterzeichnung zum Einstieg des Bundes bei der KNDS N.V. – Deutschland und Frankreich stärken die europäische Verteidigungsfähigkeit",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -786,7 +808,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-24",
+    "id": "news-26",
     "titel": "Bundestag beschließt Investitionspflicht für Netflix & Co. – Staatsminister Weimer: „Wir zünden die nächste Stufe des Filmboosters und erwa…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -797,7 +819,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-25",
+    "id": "news-27",
     "titel": "Gesetz zur Abschaffung des Gesetzes für den Ausbau erneuerbarer Energien (Erneuerbare-Energien-Gesetz-Abschaffungsgesetz - EEGAG)",
     "quelle": "Bundestag DIP",
     "quelleColor": "#3f6e8c",
@@ -810,7 +832,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-26",
+    "id": "news-28",
     "titel": "Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt weiteren Kabeltunnel unter der Elbe",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -823,7 +845,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-27",
+    "id": "news-29",
     "titel": "Bundeswirtschaftsministerium, niederländisches Wirtschaftsministerium, europäische Unternehmen und US-Unternehmen Energy Fuels einigen sich…",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -834,7 +856,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-28",
+    "id": "news-30",
     "titel": "Zukunftsprojekt „DDBnext“: Bund investiert vier Millionen Euro in KI für die Deutsche Digitale Bibliothek - Bundesminister Wildberger und K…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -842,32 +864,6 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Bundesdigitalminister Dr. Karsten Wildberger und Kulturstaatsminister Dr. Wolfram Weimer haben heute die Vereinbarung über die Finanzierung des Projekts „DDBnext“ unterzeichnet. Sie ist die Grundlage für eine Förderung in Höhe von vier Millionen Euro für die Weiterentwicklung der Deutschen Digitalen Bibliothek (DDB) z…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/zukunftsprojekt-ddbnext-bund-investiert-vier-millionen-euro-in-ki-fuer-die-deutsche-digitale-bibliothek-bundesminister-wildberger-und-kulturstaatsminister-weimer-staerken-die-digitale-souveraenitaet-2467188",
-    "gelesen": true
-  },
-  {
-    "id": "news-29",
-    "titel": "Veröffentlichung des Versorgungssicherheitsmonitorings sowie des Gesamtbedarfs nach StromVKG",
-    "quelle": "Bundesnetzagentur",
-    "quelleColor": "#004B87",
-    "datum": "16.12.2026",
-    "tags": [
-      "markt"
-    ],
-    "zusammenfassung": "Veröffentlichung des Versorgungssicherheitsmonitorings sowie des Gesamtbedarfs nach StromVKG",
-    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_VSM.html",
-    "gelesen": true
-  },
-  {
-    "id": "news-30",
-    "titel": "Weichenstellung für digitale Datenplattform im Strommarkt",
-    "quelle": "Bundesnetzagentur",
-    "quelleColor": "#004B87",
-    "datum": "16.12.2026",
-    "tags": [
-      "markt"
-    ],
-    "zusammenfassung": "Weichenstellung für digitale Datenplattform im Strommarkt",
-    "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261216_MABIS.html",
     "gelesen": true
   }
 ];
