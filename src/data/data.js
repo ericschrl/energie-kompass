@@ -526,7 +526,7 @@ const NEWS = [
     "titel": "Jahresbilanz 2026 und Ausblick 2027: Nationale Tourismusstrategie stärkt den Standort Deutschland",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Heute, 10:00",
+    "datum": "Gestern, 10:00",
     "tags": [],
     "zusammenfassung": "Jahresbilanz 2026 und Ausblick 2027: Nationale Tourismusstrategie stärkt den Standort Deutschland",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261229-nationale-tourismusstrategie.html",
@@ -537,29 +537,29 @@ const NEWS = [
     "titel": "Zu dem Luftschlag der USA gegen Kuba",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
-    "datum": "Gestern, 12:45",
+    "datum": "28.12.2026",
     "tags": [],
     "zusammenfassung": "Der Sprecher der Bundesregierung, Stefan Kornelius, teilt mit:",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/zu-dem-luftschlag-der-usa-gegen-kuba-2467748",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-3",
     "titel": "„Gauckeltasche“ ist das Literarische Wort des Jahres 2026 — Neue Auszeichnung soll Wahrnehmung von Literatur stärken und Denkanstöße für De…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
-    "datum": "Gestern, 10:14",
+    "datum": "28.12.2026",
     "tags": [],
     "zusammenfassung": "Erstmals wird das Literarische Wort des Jahres gekürt. Die Wahl der Jury der Grimmelshausen-Gesellschaft fiel auf ein Wort aus dem 17. Jahrhundert, das von Täuschung und Blendwerk erzählt und daher für die heutige Zeit der Fake News, Deepfakes und Troll-Fabriken große Aktualität entwickelt. Der ungewöhnliche Begriff s…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/-gauckeltasche-ist-das-literarische-wort-des-jahres-2026-neue-auszeichnung-soll-wahrnehmung-von-literatur-staerken-und-denkanstoesse-fuer-debatten-liefern-2467744",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-4",
     "titel": "Bundeswirtschaftsministerium fördert privates Wagniskapital für Start-Ups weiter",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Gestern, 01:00",
+    "datum": "28.12.2026",
     "tags": [],
     "zusammenfassung": "Bundeswirtschaftsministerium fördert privates Wagniskapital für Start-Ups weiter",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261228-bmwe-foerdert-wagniskapital-start-ups.html",
@@ -574,7 +574,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "We welcome the holiday ceasefires in Ukraine announced by President Trump from December 24th through December 26th, from December 31st through January 2nd and from January 6th to January 8th. We hope that they will bring an end to the appalling Russian strikes which have yet again, yesterday, killed civilians and targ…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/statement-by-the-president-of-the-french-republic-the-federal-chancellor-of-germany-the-president-of-the-council-of-ministers-of-the-italian-republic-the-prime-minister-of-poland-the-prime-minister-of-the-united-kingdom-the-president-of-the-european-council-and-the-president-of-the-european-commission-2467724",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-6",
@@ -587,7 +587,7 @@ const NEWS = [
     ],
     "zusammenfassung": "Präsident Müller: „Mit AgNes setzen wir einen wichtigen Baustein für die Hebung von Flexibilitäten und Effizienzen im Stromsystem.“",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261223_Agnes.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-7",
@@ -598,7 +598,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "DSC in der Bundesnetzagentur fordert Twitch zur Einhaltung von Nutzerrechten nach dem Digital Services Act auf",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261222_DSC_twitch.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-8",
@@ -611,7 +611,7 @@ const NEWS = [
     ],
     "zusammenfassung": "Hohes Wettbewerbsniveau bei der Ausschreibung für PV-Freiflächenanlagen zum Gebotstermin 1. Dezember 2026",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261222_Solar.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-9",
@@ -624,7 +624,7 @@ const NEWS = [
     ],
     "zusammenfassung": "Gasspeicher spielen eine wichtige Rolle, um die Gasversorgung zu sichern – vor allem im Winter bei hohem Verbrauch. Anders als in den Vorjahren stehen uns aber inzwischen schwimmende Flüssigerdgas (LNG)-Terminals für die Versorgung zur Verfügung. Mit dieser gut ausgebauten LNG-Infrastruktur wird zusätzlich die Gasvers…",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Artikel/Energie/sichere-gasversorgung-in-deutschland.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-10",
@@ -635,7 +635,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Digital Services Coordinator in der Bundesnetzagentur zertifiziert weiteren Trusted Flagger",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261221_DSC.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-11",
@@ -646,7 +646,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Bundesnetzagentur veröffentlicht Marktuntersuchung Eisenbahnen",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261221_Eisenbahn.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-12",
@@ -671,7 +671,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Weniger Bürokratie und gezielterer Wettbewerbsschutz: 12. GWB-Novelle passiert den Bundesrat",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261221-gwb-novelle-passiert-bundesrat.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-14",
@@ -682,7 +682,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Großauftrag perfekt: MSC Cruises und MEYER WERFT unterzeichnen endgültige Verträge über den Bau von vier Kreuzfahrtschiffen",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261221-grossauftrag-perfekt.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-15",
@@ -693,7 +693,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Digital Services Coordinator in der Bundesnetzagentur hat ein Verfahren gegen eBay abgeschlossen",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_DSC_ebay.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-16",
@@ -704,7 +704,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Stan­dard­brief der Post kos­tet ab 2027 1,15 Euro",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261218_Porto.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-17",
@@ -717,7 +717,7 @@ const NEWS = [
     ],
     "zusammenfassung": "Ausweitung des Industriestrompreises – Weiterer Entlastungsbaustein für die energieintensive Industrie",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2027/01/06-ausweitung-des-industriestrompreises.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-18",
@@ -728,7 +728,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "„Es ist die große Aufgabe dieser Bundesregierung, strukturelle Reformen auf den Weg zu bringen“ – im Gespräch mit Johannes Steiniger, Parlamentarischer Staatssekretär bei der Bundesministerin für Wirtschaft und Energie",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2027/01/03-gespraech-johannes-steiniger.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-19",
@@ -739,7 +739,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Ideen erproben, Zukunft gestalten – Bundeswirtschaftsministerium startet Wettbewerb für dritten „Innovationspreis Reallabore“",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2027/01/08-innovationspreis-reallabore.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-20",
@@ -750,7 +750,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "BIP Nowcast für das vierte Quartal 2026",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2027/01/10-bip-nowcast.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-21",
@@ -761,7 +761,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Die wirtschaftliche Lage in Deutschland im Dezember 2026",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2027/01/09-wirtschaftliche-lage.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-22",
@@ -772,7 +772,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Im Fokus: Das Maritime Forschungsprogramm des BMWE - Ein Werkzeug für Innovation, Technologieführerschaft und Exportstärke",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Schlaglichter-der-Wirtschaftspolitik/2027/01/02-maritimes-forschungsprogramm.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-23",
@@ -783,7 +783,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Am Samstag, dem 26. Juni, und Sonntag, dem 27. Juni 2027, laden Bundeskanzler Friedrich Merz sowie die Mitglieder der Bundesregierung zum Tag der offenen Tür ein. Das Wochenende steht ganz im Zeichen der Begegnung und des persönlichen Austauschs mit den Bürgerinnen und Bürgern. Die Besucher haben Gelegenheit, einen Bl…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/die-bundesregierung-laedt-ein-tag-der-offenen-tuer-am-26-und-27-juni-2027-2467474",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-24",
@@ -794,7 +794,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Bundeskabinett stärkt Pharmastandort Deutschland mit erweiterter Standortklausel",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261218-pharmastandort-gestaerkt.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-25",
@@ -805,7 +805,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Vertragsunterzeichnung zum Einstieg des Bundes bei der KNDS N.V. – Deutschland und Frankreich stärken die europäische Verteidigungsfähigkeit",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261218-einstieg-bund-knds.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-26",
@@ -816,7 +816,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Der Deutsche Bundestag hat heute das Mediendienste-Investitionsverpflichtungs-Gesetz (MedienInvestVG) in 2. und 3. Lesung beschlossen. Streamingdienste und Fernsehsender sind damit ab dem kommenden Jahr zu angemessenen Investitionen in deutsche und europäische Produktionen verpflichtet. Für die kommenden fünf Jahre re…",
     "link": "https://www.bundesregierung.de/breg-de/aktuelles/bundestag-beschliesst-investitionspflicht-fuer-netflix-co-staatsminister-weimer-wir-zuenden-die-naechste-stufe-des-filmboosters-und-erwarten-milliardeninvestitionen--2467450",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-27",
@@ -842,7 +842,7 @@ const NEWS = [
     ],
     "zusammenfassung": "Fortschritt beim Netzausbau: Bundesnetzagentur genehmigt weiteren Kabeltunnel unter der Elbe",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261217_V48.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-29",
@@ -853,7 +853,7 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Bundeswirtschaftsministerium, niederländisches Wirtschaftsministerium, europäische Unternehmen und US-Unternehmen Energy Fuels einigen sich auf MoU",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261217-mou-mit-us-unternehmen-energy-fuels.html",
-    "gelesen": false
+    "gelesen": true
   },
   {
     "id": "news-30",
