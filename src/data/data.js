@@ -526,7 +526,7 @@ const NEWS = [
     "titel": "Jahresbilanz 2026 und Ausblick 2027: Nationale Tourismusstrategie stärkt den Standort Deutschland",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
-    "datum": "Gestern, 10:00",
+    "datum": "29.12.2026",
     "tags": [],
     "zusammenfassung": "Jahresbilanz 2026 und Ausblick 2027: Nationale Tourismusstrategie stärkt den Standort Deutschland",
     "link": "https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Pressemitteilungen/2026/12/20261229-nationale-tourismusstrategie.html",
