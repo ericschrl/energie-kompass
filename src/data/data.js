@@ -255,7 +255,7 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-12",
+      "news-1",
       "news-28"
     ],
     "quelle": {
@@ -509,8 +509,8 @@ const GESETZE = [
       }
     ],
     "news": [
-      "news-6",
-      "news-12"
+      "news-1",
+      "news-7"
     ],
     "quelle": {
       "url": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20260527_Agnes.html",
@@ -523,6 +523,20 @@ const GESETZE = [
 const NEWS = [
   {
     "id": "news-1",
+    "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Was…",
+    "quelle": "Bundestag DIP",
+    "quelleColor": "#3f6e8c",
+    "datum": "Heute, 12:08",
+    "tags": [
+      "eeg",
+      "netz"
+    ],
+    "zusammenfassung": "Verkündet — Umsetzung EU-rechtlicher Vorgaben betr. Wasserstoff- und Erdgasinfrastrukturen, u.a. Regelungen zur Netzentwicklungsplanung Gas und Wasserstoff, Einführung einer Netzentwicklungsplanung für Wasserstoffverteilernetze sowie von Planungsinstrumenten für die Transformation der Gasnetze auf Verteilernetzebene (…",
+    "link": "https://dip.bundestag.de/vorgang/333129",
+    "gelesen": true
+  },
+  {
+    "id": "news-2",
     "titel": "Jahresbilanz 2026 und Ausblick 2027: Nationale Tourismusstrategie stärkt den Standort Deutschland",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -533,7 +547,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-2",
+    "id": "news-3",
     "titel": "Zu dem Luftschlag der USA gegen Kuba",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -544,7 +558,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-3",
+    "id": "news-4",
     "titel": "„Gauckeltasche“ ist das Literarische Wort des Jahres 2026 — Neue Auszeichnung soll Wahrnehmung von Literatur stärken und Denkanstöße für De…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -555,7 +569,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-4",
+    "id": "news-5",
     "titel": "Bundeswirtschaftsministerium fördert privates Wagniskapital für Start-Ups weiter",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -566,7 +580,7 @@ const NEWS = [
     "gelesen": false
   },
   {
-    "id": "news-5",
+    "id": "news-6",
     "titel": "Statement by the President of the French Republic, the Federal Chancellor of Germany, the President of the Council of Ministers of the Ital…",
     "quelle": "Bundesregierung",
     "quelleColor": "#444",
@@ -577,7 +591,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-6",
+    "id": "news-7",
     "titel": "Bundesnetzagentur legt die Allgemeine Netzentgeltsystematik Strom („AgNes“) fest",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -590,7 +604,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-7",
+    "id": "news-8",
     "titel": "DSC in der Bundesnetzagentur fordert Twitch zur Einhaltung von Nutzerrechten nach dem Digital Services Act auf",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -601,7 +615,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-8",
+    "id": "news-9",
     "titel": "Hohes Wettbewerbsniveau bei der Ausschreibung für PV-Freiflächenanlagen zum Gebotstermin 1. Dezember 2026",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -614,7 +628,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-9",
+    "id": "news-10",
     "titel": "Sichere Gasversorgung in Deutschland",
     "quelle": "BMWE",
     "quelleColor": "#1d4ed8",
@@ -627,7 +641,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-10",
+    "id": "news-11",
     "titel": "Digital Services Coordinator in der Bundesnetzagentur zertifiziert weiteren Trusted Flagger",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -638,7 +652,7 @@ const NEWS = [
     "gelesen": true
   },
   {
-    "id": "news-11",
+    "id": "news-12",
     "titel": "Bundesnetzagentur veröffentlicht Marktuntersuchung Eisenbahnen",
     "quelle": "Bundesnetzagentur",
     "quelleColor": "#004B87",
@@ -646,20 +660,6 @@ const NEWS = [
     "tags": [],
     "zusammenfassung": "Bundesnetzagentur veröffentlicht Marktuntersuchung Eisenbahnen",
     "link": "http://www.bundesnetzagentur.de/SharedDocs/Pressemitteilungen/DE/2026/20261221_Eisenbahn.html",
-    "gelesen": true
-  },
-  {
-    "id": "news-12",
-    "titel": "Gesetz zur Änderung des Energiewirtschaftsgesetzes und weiterer energierechtlicher Vorschriften zur Umsetzung des Europäischen Gas- und Was…",
-    "quelle": "Bundestag DIP",
-    "quelleColor": "#3f6e8c",
-    "datum": "21.12.2026",
-    "tags": [
-      "eeg",
-      "netz"
-    ],
-    "zusammenfassung": "Bundesrat hat Vermittlungsausschuss nicht angerufen — Umsetzung EU-rechtlicher Vorgaben betr. Wasserstoff- und Erdgasinfrastrukturen, u.a. Regelungen zur Netzentwicklungsplanung Gas und Wasserstoff, Einführung einer Netzentwicklungsplanung für Wasserstoffverteilernetze sowie von Planungsinstrumenten für die Transforma…",
-    "link": "https://dip.bundestag.de/vorgang/333129",
     "gelesen": true
   },
   {
